@@ -117,7 +117,7 @@
       <div class="recht__text">
         <h1>Datenschutzerklärung</h1>
         <h2>1. Verantwortlicher</h2>
-        <p>Ronald Markworth<br>Am Tempelgraben 17<br>13158 Berlin<br>Telefon: +49 30 4679 6443<br>E-Mail: <a class="mail" data-u="roncartoons" data-d="web.de">E-Mail-Adresse (JavaScript erforderlich)</a></p>
+        <p>Ronald Markworth<br>Am Tempelgraben 17<br>13158 Berlin<br>Telefon: +49 30 4679 6443<br>E-Mail: <a class="mail" data-m="283534393b282e353534291a2d3f38743e3f">E-Mail-Adresse (JavaScript erforderlich)</a></p>
         <h2>2. Kurzfassung</h2>
         <p>Diese Website setzt keine Cookies, nutzt keine Analyse- oder Tracking-Dienste, bindet keine Inhalte von Drittanbietern (Schriften, Karten, Videos, Social-Media-Buttons) ein und hat kein Kontaktformular. Schriftarten werden zusammen mit den Seiten selbst ausgeliefert. Wenn du die Sprache (Deutsch oder Englisch) wählst, merkt sich dein Browser diese Wahl auf deinem Gerät (Local Storage), damit du beim nächsten Besuch gleich die richtige Seite siehst. Dabei werden keine Daten an mich oder an Dritte übertragen.</p>
         <h2>3. Hosting (GitHub Pages) und Server-Logfiles</h2>
@@ -184,8 +184,10 @@ if (kopf && toggle) {
     else if (!e.shiftKey && document.activeElement === letztes) { e.preventDefault(); erstes.focus(); }
   });
 }
-document.querySelectorAll('a.mail[data-u][data-d]').forEach(a => {
-  const adresse = a.dataset.u + '@' + a.dataset.d;
+document.querySelectorAll('a.mail[data-m]').forEach(a => {
+  const h = a.dataset.m;
+  let adresse = '';
+  for (let i = 0; i < h.length; i += 2) adresse += String.fromCharCode(parseInt(h.slice(i, i + 2), 16) ^ 0x5a);
   a.href = 'mailto:' + adresse; a.textContent = adresse;
 });
 </script>
