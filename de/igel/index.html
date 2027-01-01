@@ -39,6 +39,8 @@
 <link rel="stylesheet" href="../../assets/motion/motion.css">
 <link rel="stylesheet" href="../../assets/layout/layout.css">
 <style>
+  :where(img[width][height]) { height: auto; }
+  @media (min-width: 768px) and (max-width: 1366px) { .nav__link, .nav__logo, footer a, a.rows__value { min-height: 44px; } .nav__link, .nav__logo, footer a, a.rows__value { display: inline-flex; align-items: center; } }
 /* Schrift selbst gehostet (kein Aufruf bei Google): Figtree für Text und Titel, Lizenz in fonts/LIZENZ.txt */
 @font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url(../../fonts/figtree-latin.woff2) format("woff2"); }
 :root {
@@ -59,7 +61,7 @@
 <link rel="modulepreload" href="../../assets/moments/moments.js">
 <link rel="modulepreload" href="../../assets/moments/lib.js">
 <link rel="modulepreload" href="../../assets/moments/word-highlight/moment.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/de/igel/","url":"https://eintagimlebendertiere.de/de/igel/","name":"Igel: Wie schützen ihn die Stacheln? Einfach erklärt","description":"Wie schützen die Stacheln den Igel? Geprüfte Fakten zum Igel mit Quellen und Antworten auf häufige Fragen, zur Folge „Ein Tag im Leben eines Igels“.","inLanguage":"de","isPartOf":{"@type":"WebSite","name":"Ein Tag im Leben der Tiere","url":"https://eintagimlebendertiere.de/de/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-igel-v2-de.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://eintagimlebendertiere.de/de/"},{"@type":"ListItem","position":2,"name":"Folgen","item":"https://eintagimlebendertiere.de/de/#folgen"},{"@type":"ListItem","position":3,"name":"Ein Tag im Leben eines Igels","item":"https://eintagimlebendertiere.de/de/igel/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Warum rollt sich ein Igel zusammen?","acceptedAnswer":{"@type":"Answer","text":"Zum Schutz: Bei Gefahr stellt er die Stacheln auf, zieht die Beine an und wird zur Stachelkugel. Viele Feinde kommen an ihr nicht vorbei, nur der Dachs schafft es manchmal."}},{"@type":"Question","name":"Wie viele Stacheln hat ein Igel?","acceptedAnswer":{"@type":"Answer","text":"Mehrere tausend, bei einem erwachsenen Tier bis zu etwa 8.000. Jeder davon ist ein umgebildetes, hartes Haar von etwa 2 bis 3 cm Länge."}},{"@type":"Question","name":"Was fressen Igel?","acceptedAnswer":{"@type":"Answer","text":"Vor allem kleine Tiere am Boden wie Käfer, Raupen, Ohrwürmer und Spinnen, mitunter auch Regenwürmer und Schnecken. Obst und Gemüse zählen nicht zu ihrer normalen Nahrung."}},{"@type":"Question","name":"Darf man Igeln Milch geben?","acceptedAnswer":{"@type":"Answer","text":"Nein. Igel vertragen Milch nicht, sie kann sie krank machen."}},{"@type":"Question","name":"Hat ein Igel mit Schaum am Maul Tollwut?","acceptedAnswer":{"@type":"Answer","text":"Nein. Der Schaum entsteht, wenn ein Igel etwas Unbekanntes beschnuppert und kaut. Das ist natürlich und harmlos."}},{"@type":"Question","name":"Wann sind Igel unterwegs, und wo schlafen sie?","acceptedAnswer":{"@type":"Answer","text":"Unterwegs sind sie in der Dämmerung und nachts. Tagsüber schlafen sie versteckt in einem selbst gebauten Nest, etwa in einer Hecke oder unter einem Laubhaufen."}},{"@type":"Question","name":"Wie weit läuft ein Igel in einer Nacht?","acceptedAnswer":{"@type":"Answer","text":"In England sind es meist etwa 1–2 km pro Nacht. Dabei wechselt der Igel durch Lücken im Zaun von einem Garten in den nächsten."}},{"@type":"Question","name":"Wann und wie lange hält der Igel Winterschlaf?","acceptedAnswer":{"@type":"Answer","text":"In Deutschland etwa von November bis März oder April, je nach Wetter. Das können bis etwa 5 Monate sein, in denen er ab und zu kurz aufwacht."}},{"@type":"Question","name":"Ist der Igel gefährdet?","acceptedAnswer":{"@type":"Answer","text":"International gilt er seit Oktober 2024 als „potenziell gefährdet“, in Deutschland steht er auf der Vorwarnliste. Außerdem ist er hierzulande besonders geschützt."}},{"@type":"Question","name":"Wie kann man Igeln im Garten helfen?","acceptedAnswer":{"@type":"Answer","text":"Mit Unterschlupf und freien Wegen: Laub- und Reisighaufen liegen lassen, Lücken im Zaun lassen und auf Chemie verzichten. Winterquartiere bleiben am besten ungestört."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/de/igel/","url":"https://eintagimlebendertiere.de/de/igel/","name":"Igel: Wie schützen ihn die Stacheln? Einfach erklärt","description":"Wie schützen die Stacheln den Igel? Geprüfte Fakten zum Igel mit Quellen und Antworten auf häufige Fragen, zur Folge „Ein Tag im Leben eines Igels“.","inLanguage":"de","isPartOf":{"@type":"WebSite","name":"Ein Tag im Leben der Tiere","url":"https://eintagimlebendertiere.de/de/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-igel-v2-de.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://eintagimlebendertiere.de/de/"},{"@type":"ListItem","position":2,"name":"Folgen","item":"https://eintagimlebendertiere.de/de/#folgen"},{"@type":"ListItem","position":3,"name":"Ein Tag im Leben eines Igels","item":"https://eintagimlebendertiere.de/de/igel/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Warum rollt sich ein Igel zusammen?","acceptedAnswer":{"@type":"Answer","text":"Zum Schutz: Bei Gefahr stellt er die Stacheln auf, zieht die Beine an und wird zur Stachelkugel. Viele Feinde kommen an ihr nicht vorbei, nur der Dachs schafft es manchmal."}},{"@type":"Question","name":"Wie viele Stacheln hat ein Igel?","acceptedAnswer":{"@type":"Answer","text":"Mehrere tausend, bei einem erwachsenen Tier bis zu etwa 8.000. Jeder davon ist ein umgebildetes, hartes Haar von etwa 2 bis 3 cm Länge."}},{"@type":"Question","name":"Was fressen Igel?","acceptedAnswer":{"@type":"Answer","text":"Vor allem kleine Tiere am Boden wie Käfer, Raupen, Ohrwürmer und Spinnen, mitunter auch Regenwürmer und Schnecken. Obst und Gemüse zählen nicht zu ihrer normalen Nahrung."}},{"@type":"Question","name":"Darf man Igeln Milch geben?","acceptedAnswer":{"@type":"Answer","text":"Nein. Igel vertragen Milch nicht, sie kann sie krank machen."}},{"@type":"Question","name":"Hat ein Igel mit Schaum am Maul Tollwut?","acceptedAnswer":{"@type":"Answer","text":"Nein. Der Schaum entsteht, wenn ein Igel etwas Unbekanntes beschnuppert und kaut. Das ist natürlich und harmlos."}},{"@type":"Question","name":"Wann sind Igel unterwegs, und wo schlafen sie?","acceptedAnswer":{"@type":"Answer","text":"Unterwegs sind sie in der Dämmerung und nachts. Tagsüber schlafen sie versteckt in einem selbst gebauten Nest, etwa in einer Hecke oder unter einem Laubhaufen."}},{"@type":"Question","name":"Wie weit läuft ein Igel in einer Nacht?","acceptedAnswer":{"@type":"Answer","text":"In England sind es meist etwa 1–2 km pro Nacht. Dabei wechselt der Igel durch Lücken im Zaun von einem Garten in den nächsten."}},{"@type":"Question","name":"Wann und wie lange hält der Igel Winterschlaf?","acceptedAnswer":{"@type":"Answer","text":"In Deutschland etwa von November bis März oder April, je nach Wetter. Das können bis etwa 5 Monate sein, in denen er ab und zu kurz aufwacht."}},{"@type":"Question","name":"Ist der Igel gefährdet?","acceptedAnswer":{"@type":"Answer","text":"International gilt er seit Oktober 2024 als „potenziell gefährdet“, in Deutschland steht er auf der Vorwarnliste. Außerdem ist er hierzulande besonders geschützt."}},{"@type":"Question","name":"Wie kann man Igeln im Garten helfen?","acceptedAnswer":{"@type":"Answer","text":"Mit Unterschlupf und freien Wegen: Laub- und Reisighaufen liegen lassen, Lücken im Zaun lassen und auf Chemie verzichten. Winterquartiere bleiben am besten ungestört."}},{"@type":"Question","name":"Was macht der Igel im Herbst?","acceptedAnswer":{"@type":"Answer","text":"Er frisst sich ein Fettpolster an. Davon zehrt er im Winterschlaf und verliert dabei 20–40 % seines Gewichts."}},{"@type":"Question","name":"Wie viele Stacheln hat ein Igelbaby?","acceptedAnswer":{"@type":"Answer","text":"Etwa 100, und sie sind weich und weiß. Die dunkel gebänderten Stacheln der Erwachsenen wachsen erst in den Wochen danach."}}]}]}</script>
 <style>
   .nav__logo img { display: block; height: 28px; width: auto; }
   @media (max-width: 420px) { .nav__logo img { height: 22px; } }
@@ -144,13 +146,15 @@
   .band--frei > picture.layer img { object-position: var(--ox, 50%) 50%; }
   html body main > section.band--frei.band--rechts:not(#q) > .wrap { display: flex; flex-direction: column; align-items: flex-end; }
   @media (min-width: 1024px) { html body main > section.band--frei.band--unten:not(#q) { align-items: flex-end; } html body main > section.band--frei.band--unten:not(#q) > .wrap { align-self: flex-end; margin-bottom: var(--s-6); } }
+  /* Maulwurf sitzt mittig: Karte links, Bild nach rechts vergroessert, damit sie Kopf und Koerper frei laesst */
+  @media (min-width: 1024px) { .hero__bg img[src*="folge-maulwurf-kopf"] { scale: 1.3; transform-origin: 0% 60%; } }
   .band--frei .band__karte { max-width: min(46%, 640px); padding: var(--s-5) var(--s-6); border-radius: var(--s-3); background: rgba(14,11,7,.8); margin-top: var(--s-7); }
   html body main > section.band--frei:not(#q) .mo-wh__text { font-size: clamp(26px, 3.1vw, 46px); max-width: none; }
   .band--frei .fact__src { margin-top: var(--s-3); }
   @media (min-width: 1024px) { html body main > section.band--frei.band--breit:not(#q) .band__karte { max-width: 74%; margin-top: var(--s-2); } }
   @media (max-width: 1023px) {
     html body main > section.band--frei:not(#q) { display: flex; flex-direction: column; align-items: stretch; background: #17130d; padding-block: 0; }
-    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: 62svh; }
+    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: var(--hh, 62svh); }
     .band--frei > picture.layer img { object-position: var(--oxh, 50%) 50%; }
     html body main > section.band--frei.band--rechts:not(#q) > .wrap { flex-direction: row; align-items: center; }
     html body main > section#antwort.band--frei:not(#q) > .wrap { margin-top: 0; }
@@ -196,9 +200,6 @@
     .tafel--bild .tafel__liste { margin-top: 88px; row-gap: 88px; }
     .tafel--bild .tafel__liste p:not(.fact__src) { font-size: clamp(22px, 2.35vw, 38px); }
   }
-  /* Fuchs: Streifenbild ganz zeigen, auf Schwarz (Nutzer 2026-12-12) */
-  .frame--schwarz { background: #000; }
-  .frame--schwarz .frame__img { object-fit: contain; }
   @media (min-width: 768px) { .tafel > .wrap { padding-top: 56px; } }
   .tafel :is(h2, p) { color: #fff; }
   .tafel__liste { list-style: none; margin: var(--s-5) 0 0; padding: 0; row-gap: var(--s-5); align-content: space-around; counter-reset: tafel; }
@@ -276,7 +277,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Zum Inhalt</a>
-    <a class="nav__logo" href="../"><img src="../../img/logo-de.png" alt="Ein Tag im Leben der Tiere" width="252" height="28"></a>
+    <a class="nav__logo" href="../"><img src="../../img/logo-de-500.webp" alt="Ein Tag im Leben der Tiere" srcset="../../img/logo-de-252.webp 252w, ../../img/logo-de-500.webp 500w" sizes="252px" width="252" height="28"></a>
     <nav class="nav__links" aria-label="Hauptmenü">
       <div class="nav__item"><a class="nav__link" href="../#eltern">Für Eltern</a></div>
       <div class="nav__item">
@@ -296,11 +297,11 @@
               <a href="../igel/" aria-current="page">Der Igel<span>Wie schützen ihn die Stacheln?</span></a>
               <a href="../eichhoernchen/">Das Eichhörnchen<span>Wie überwintert es?</span></a>
               <a href="../eule/">Die Schleiereule<span>Warum ist sie so leise?</span></a>
-              <a href="../fledermaus/">Die Fledermaus<span>Wie findet sie den Weg?</span></a>
+              <a href="../loewe/">Der Löwe<span>Warum hat er eine Mähne?</span></a>
               <a href="../pinguin/">Der Kaiserpinguin<span>Warum watschelt er?</span></a>
             </div>
             <a class="menu-card span-3 start-10" href="../#tag">
-              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-800.jpg" loading="lazy" alt="Eine Sommerwiese mit einem großen Baum" data-source="client" data-subject="Kanal-Landschaft Sommer"></div>
+              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-1376.webp" alt="Eine Sommerwiese mit einem großen Baum" data-source="client" data-subject="Kanal-Landschaft Sommer" srcset="../../img/landschaft-sommer-360.webp 360w, ../../img/landschaft-sommer-480.webp 480w, ../../img/landschaft-sommer-700.webp 700w, ../../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 400px" width="1376" height="768" loading="lazy" decoding="async"></div>
               <span class="t-card">Ein ganzer Tag</span>
               <span class="t-small muted">So läuft eine Folge ab</span>
             </a>
@@ -323,11 +324,11 @@
 
 <main id="top">
   <section class="hero hero--photo" data-enter data-calm="left" aria-labelledby="hero-h">
-    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-igel-d-1376.jpg" srcset="../../img/folge-igel-d-700.jpg 700w, ../../img/folge-igel-d-1376.jpg 1376w" sizes="(max-width: 639px) 1200px, 100vw" alt="Ein Igel läuft nachts an einem Beet mit Blumen vor einem Gartenzaun entlang" fetchpriority="high" data-source="client" data-subject="Szene Igel Beet" style="--ly-pos: 50% 50%; --ly-pos-phone: 78% 50%"></picture>
+    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-igel-kopf-1376.webp" alt="Ein Igel läuft nachts an einem Beet mit Blumen vor einem Gartenzaun entlang" fetchpriority="high" data-source="client" data-subject="Szene Igel 27" style="--ly-pos: 50% 50%; --ly-pos-phone: 100% 50%" srcset="../../img/folge-igel-kopf-360.webp 360w, ../../img/folge-igel-kopf-480.webp 480w, ../../img/folge-igel-kopf-700.webp 700w, ../../img/folge-igel-kopf-1376.webp 1376w" sizes="(max-width: 767px) 120vw, 100vw" width="1376" height="768"></picture>
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Igel: Wie schützen ihn die Stacheln?</h1>
-        <div class="folge"><div class="folge__bild"><img src="../../img/titel-igel-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben eines Igels“" width="960" height="540"></div><div class="folge__bald"><strong>Folge kommt bald</strong><a class="btn btn--primary" href="https://www.youtube.com/@EinTagImLebenDerTiere?sub_confirmation=1">Kanal abonnieren</a></div></div>
+        <div class="folge" data-ab="2027-01-18T15:00:00+01:00"><div class="folge__bild"><img src="../../img/titel-igel-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben eines Igels“" srcset="../../img/titel-igel-de-v2-480.jpg 480w, ../../img/titel-igel-de-v2.jpg 960w" sizes="(max-width: 767px) 88vw, 480px" width="960" height="540"></div><div class="folge__bald"><strong>Ab 18. Januar auf YouTube</strong><a class="btn btn--primary" href="https://www.youtube.com/@EinTagImLebenDerTiere?sub_confirmation=1">Kanal abonnieren</a></div><template><a class="folge__bild" href="https://www.youtube.com/watch?v=n8OIL06m8SU" aria-label="„Ein Tag im Leben eines Igels“ auf YouTube ansehen (3:30)"><img src="../../img/titel-igel-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben eines Igels“" srcset="../../img/titel-igel-de-v2-480.jpg 480w, ../../img/titel-igel-de-v2.jpg 960w" sizes="(max-width: 767px) 88vw, 480px" width="960" height="540" loading="lazy" decoding="async"><span class="folge__badge" aria-hidden="true">▶ 3:30</span></a><p class="folge__zeile"><a href="https://www.youtube.com/watch?v=n8OIL06m8SU">„Ein Tag im Leben eines Igels“ auf YouTube ansehen</a> <a href="https://www.youtube.com/@EinTagImLebenDerTiere?sub_confirmation=1">Kanal abonnieren</a></p></template></div>
         <p class="hero__lead">Die Folge „Ein Tag im Leben eines Igels“ dauert etwa 3 Minuten. Hier können Eltern die Fakten dazu nachlesen, mit Quellen.</p>
       </div>
     </div></div>
@@ -346,21 +347,21 @@
           <li><span class="rows__name">Wie geprüft</span><p>Zu jeder Aussage gibt es eine Quelle. Was wir nicht belegen können, lassen wir weg.</p></li>
         </ul>
       </div>
-      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-igel-frage-1376.jpg" srcset="../../img/folge-igel-frage-700.jpg 700w, ../../img/folge-igel-frage-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Ein Igel liegt in seinem Nest aus Laub und Gras unter Zweigen" loading="lazy" data-source="client" data-subject="Szene Igel Nest"></figure>
+      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-igel-frage-1376.webp" alt="Ein Igel läuft im Abendlicht an einer Hecke entlang, neben ihm liegt Herbstlaub" data-source="client" data-subject="Szene Igel 07" srcset="../../img/folge-igel-frage-360.webp 360w, ../../img/folge-igel-frage-480.webp 480w, ../../img/folge-igel-frage-700.webp 700w, ../../img/folge-igel-frage-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section statement grow band--frei band--rechts" id="antwort" data-moment="word-highlight" style="--ox:50%;--oxh:30%" aria-label="Die Antwort in einem Satz">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-igel-b-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Igel Rasen"></picture>
+  <section class="section statement grow band--frei band--rechts" id="antwort" data-moment="word-highlight" style="--ox:0%;--oxh:17%" aria-label="Die Antwort in einem Satz">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-igel-b-1376.webp" alt="" data-source="client" data-subject="Szene Igel 24" srcset="../../img/folge-igel-b-360.webp 360w, ../../img/folge-igel-b-480.webp 480w, ../../img/folge-igel-b-700.webp 700w, ../../img/folge-igel-b-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Bei Gefahr stellen sich die Stacheln auf, zuerst die an der Stirn, und der Igel rollt sich zu einer <strong>Stachelkugel</strong> zusammen. An ihr kommen die meisten Feinde nicht vorbei.</p></div>
     </div>
   </section>
 
-  <section class="section grow tafel tafel--bild" id="tafel" aria-labelledby="tafel-h" style="--h:2;--hm:2;--ox:36%">
+  <section class="section grow tafel tafel--bild" id="tafel" aria-labelledby="tafel-h" style="--h:2;--hm:2;--ox:46%">
     <div class="wrap">
       <div class="section-head"><h2 id="tafel-h">Das Erstaunlichste über den Igel</h2></div>
-      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-igel-faq-1376.jpg" srcset="../../img/folge-igel-faq-700.jpg 700w, ../../img/folge-igel-faq-1376.jpg 1376w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" alt="Ein Igel schaut von nah und freundlich in die Kamera, im Hintergrund Blumen" loading="lazy" data-source="client" data-subject="Szene Igel Gesicht"></figure>
+      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-igel-faq-1376.webp" alt="Ein Igel schaut von nah und freundlich in die Kamera, im Hintergrund Blumen" data-source="client" data-subject="Szene Igel 20" srcset="../../img/folge-igel-faq-360.webp 360w, ../../img/folge-igel-faq-480.webp 480w, ../../img/folge-igel-faq-700.webp 700w, ../../img/folge-igel-faq-1376.webp 1376w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <ol class="tafel__liste grid fill">
         <li class="span-4"><p>Jeder einzelne Stachel hat einen eigenen Muskel, mit dem der Igel ihn aufrichten und anlegen kann.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Quelle 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a></p></li>
         <li class="span-4"><p>Ein erwachsener Igel trägt mehrere tausend Stacheln, bis zu etwa 8.000.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a></p></li>
@@ -372,7 +373,7 @@
     </div>
   </section>
 
-  <section class="section grow theme tint theme--pic" id="t-stacheln" aria-labelledby="t-stacheln-h" style="--h:2;--hm:2;--fz:1.25;--sp:2.34;--fp:27.4px;--band:#4A4223;--band-ink:#F7F1DC">
+  <section class="section grow theme tint theme--pic" id="t-stacheln" aria-labelledby="t-stacheln-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:32.5px;--band:#4A4223;--band-ink:#F7F1DC">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head"><h2 id="t-stacheln-h">So schützen die Stacheln den Igel</h2></div>
@@ -385,7 +386,7 @@
           <details class="fact" open><summary><span>Ein hartes Haar</span></summary><p>Jeder Stachel ist ein umgebildetes Haar: hart, innen hohl und etwa 2 bis 3 cm lang. Mit einem knolligen Fuß sitzt er in der Haut.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q11" aria-label="Quelle 11">11</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-igel-a-1376.jpg" srcset="../../img/folge-igel-a-700.jpg 700w, ../../img/folge-igel-a-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Ein Igel schnuppert zwischen Moos und Herbstblättern am Rand einer Hecke" loading="lazy" data-source="client" data-subject="Szene Igel Moos"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-igel-a-1376.webp" alt="Nahaufnahme der hell und dunkel gefärbten Stacheln, ein Herbstblatt liegt darauf" data-source="client" data-subject="Szene Igel 08" srcset="../../img/folge-igel-a-360.webp 360w, ../../img/folge-igel-a-480.webp 480w, ../../img/folge-igel-a-700.webp 700w, ../../img/folge-igel-a-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -402,23 +403,23 @@
           <details class="fact" open><summary><span>Schmatzen und Fauchen</span></summary><p>Beim Fressen ist der Igel gut zu hören: Er schmatzt, und Schneckenhäuser oder Käferpanzer knacken. Wird er bedroht, faucht und schnauft er. Auch in der Paarungszeit hört man lautes Schnaufen und Fauchen.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-igel-c-1376.jpg" srcset="../../img/folge-igel-c-700.jpg 700w, ../../img/folge-igel-c-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Ein Igel hat sich nachts auf einem Gartenpfad zu einer Stachelkugel eingerollt" loading="lazy" data-source="client" data-subject="Szene Igel Kugel"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-igel-c-1376.webp" alt="Ein Igel schnuppert nachts nah am Boden zwischen Laub und Blumen" data-source="client" data-subject="Szene Igel 29" srcset="../../img/folge-igel-c-360.webp 360w, ../../img/folge-igel-c-480.webp 480w, ../../img/folge-igel-c-700.webp 700w, ../../img/folge-igel-c-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section statement grow band" id="kern-1" data-moment="word-highlight" style="--bz:7.0" aria-label="Ein Zaun, der bis zum Boden reicht, versperrt dem Igel den Weg; durch eine Lücke kommt er in den nächsten Garten.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-igel-h-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Igel Nachbargarten"></picture>
-    <div class="wrap">
+  <section class="section statement grow band band--frei band--rechts" id="kern-1" data-moment="word-highlight" style="--bz:3.5;--ox:50%;--oxh:64%;--hh:46svh" aria-label="Ein Zaun, der bis zum Boden reicht, versperrt dem Igel den Weg; durch eine Lücke kommt er in den nächsten Garten.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-igel-h-1376.webp" alt="" data-source="client" data-subject="Szene Igel 16" srcset="../../img/folge-igel-h-360.webp 360w, ../../img/folge-igel-h-480.webp 480w, ../../img/folge-igel-h-700.webp 700w, ../../img/folge-igel-h-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
+    <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Ein Zaun, der bis zum Boden reicht, versperrt dem Igel den Weg; durch eine Lücke kommt er in den nächsten Garten.</p>
-      <p class="fact__src"><span class="fl">Quellen:</span> <a href="#q13" aria-label="Quelle 13">13</a><span class="sep">, </span><a href="#q14" aria-label="Quelle 14">14</a><span class="sep">, </span><a href="#q15" aria-label="Quelle 15">15</a></p>
+      <p class="fact__src"><span class="fl">Quellen:</span> <a href="#q13" aria-label="Quelle 13">13</a><span class="sep">, </span><a href="#q14" aria-label="Quelle 14">14</a><span class="sep">, </span><a href="#q15" aria-label="Quelle 15">15</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-unterwegs" aria-labelledby="t-unterwegs-h" style="--h:2;--hm:2;--fz:1.03;--sp:3.2;--fp:60.6px;--ar:1184 / 694;--arp:1.00 / 1">
+  <section class="section grow theme theme--wide" id="t-unterwegs" aria-labelledby="t-unterwegs-h" style="--h:2;--hm:2;--fz:1.03;--sp:3.2;--fp:65.3px;--ar:1184 / 694;--arp:1.00 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-unterwegs-h">Wo der Igel schläft und wie weit er nachts läuft</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Den Tag verschläft der Igel versteckt in einem Nest, das er selbst gebaut hat. Erst in der Dämmerung und nachts ist er unterwegs. Igel sind Einzelgänger. Auf ihren Runden wandern sie von Garten zu Garten.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q13" aria-label="Quelle 13">13</a><span class="sep">, </span><a href="#q14" aria-label="Quelle 14">14</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-kopf-1376.jpg" srcset="../../img/folge-igel-kopf-700.jpg 700w, ../../img/folge-igel-kopf-1376.jpg 1376w" sizes="(max-width: 1023px) 220vw, 1296px" alt="Ein Igel läuft im Abendlicht an einer Hecke entlang, neben ihm liegt Herbstlaub" loading="lazy" data-source="client" data-subject="Szene Igel Hecke"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-d-1376.webp" alt="Ein Igel läuft nachts durch einen Garten mit Beeten und Zaun" data-source="client" data-subject="Szene Igel 31" style="object-position: 80% 50%" srcset="../../img/folge-igel-d-360.webp 360w, ../../img/folge-igel-d-480.webp 480w, ../../img/folge-igel-d-700.webp 700w, ../../img/folge-igel-d-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Das Tagesnest</span></summary><p>Sein Nest baut der Igel in Hecken, unter Reisig- und Laubhaufen, im Totholz oder in Spalten unter Gebäuden. Gepolstert ist es mit trockenem Gras, Laub und Moos. Oft nutzt er ein Nest nur wenige Tage und zieht dann um.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a></p></details>
@@ -431,11 +432,11 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-winter" aria-labelledby="t-winter-h" style="--h:2;--hm:2;--fz:1.0;--sp:3.2;--fp:49.6px;--ar:1184 / 751">
+  <section class="section grow theme theme--wide" id="t-winter" aria-labelledby="t-winter-h" style="--h:2;--hm:2;--fz:1.0;--sp:3.2;--fp:53.9px;--ar:1184 / 751;--arp:1.53 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-winter-h">So überwintert der Igel</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Im Herbst frisst sich der Igel ein Fettpolster an. Diese Reserve braucht er für den Winterschlaf, der in Deutschland etwa von November bis März oder April dauert. Wann genau er beginnt, hängt vom Wetter ab.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></p></div><div class="span-6"><aside class="staunen"><span class="staunen__k">Erstaunlich</span><p>Mit etwa 4–5 °C ist ein Igel im Winterschlaf ungefähr so kalt wie das Innere eines Kühlschranks.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q9" aria-label="Quelle 9">9</a><span class="sep">, </span><a href="#q11" aria-label="Quelle 11">11</a></p></aside></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-e-1376.jpg" srcset="../../img/folge-igel-e-700.jpg 700w, ../../img/folge-igel-e-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Ein Igel schnuppert nachts nah am Boden zwischen Laub und Blumen" loading="lazy" data-source="client" data-subject="Szene Igel schnuppert"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-e-1376.webp" alt="Ein Igel schläft in einem Nest aus Laub und Gras" data-source="client" data-subject="Szene Igel 04" srcset="../../img/folge-igel-e-360.webp 360w, ../../img/folge-igel-e-480.webp 480w, ../../img/folge-igel-e-700.webp 700w, ../../img/folge-igel-e-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Körper auf Sparflamme</span></summary><p>Im Winterschlaf sinkt die Körpertemperatur von etwa 35–37 °C auf etwa 4–5 °C. Das Herz schlägt dann nur noch etwa 8–10 Mal in der Minute.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q9" aria-label="Quelle 9">9</a><span class="sep">, </span><a href="#q11" aria-label="Quelle 11">11</a></p></details>
@@ -448,11 +449,11 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-garten" aria-labelledby="t-garten-h" style="--h:2;--hm:2;--fz:1.0;--sp:2.6;--fp:50.3px;--ar:1184 / 688">
+  <section class="section grow theme theme--wide" id="t-garten" aria-labelledby="t-garten-h" style="--h:2;--hm:2;--fz:1.08;--sp:2.6;--fp:50.3px;--ar:1184 / 688">
     <div class="wrap">
       <div class="section-head"><h2 id="t-garten-h">Der Igel ist seltener geworden</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Ursprünglich lebte der Igel auf Wiesen mit Hecken und Gehölzen, heute findet man ihn auch in Gärten, Parks und an Waldrändern. In Siedlungen gibt es sogar mehr Igel pro Fläche als auf dem Land. Insgesamt aber gibt es heute weniger Igel als früher.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q11" aria-label="Quelle 11">11</a><span class="sep">, </span><a href="#q14" aria-label="Quelle 14">14</a><span class="sep">, </span><a href="#q19" aria-label="Quelle 19">19</a><span class="sep">, </span><a href="#q20" aria-label="Quelle 20">20</a><span class="sep">, </span><a href="#q21" aria-label="Quelle 21">21</a></p></div><div class="span-6"><aside class="staunen"><span class="staunen__k">Erstaunlich</span><p>Nach einer Schätzung aus Hamburg leben in Städten bis zu neunmal so viele Igel wie auf dem Land.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q19" aria-label="Quelle 19">19</a></p></aside></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-f-1376.jpg" srcset="../../img/folge-igel-f-700.jpg 700w, ../../img/folge-igel-f-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Ein Igel läuft nachts im Mondlicht über feuchtes Laub in einem Garten" loading="lazy" data-source="client" data-subject="Szene Igel Mond"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-f-1376.webp" alt="Ein Igel steht nachts in einem großen Garten mit Zaun, Beet und Steinplatten" data-source="client" data-subject="Szene Igel 18" srcset="../../img/folge-igel-f-360.webp 360w, ../../img/folge-igel-f-480.webp 480w, ../../img/folge-igel-f-700.webp 700w, ../../img/folge-igel-f-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Hecken und Haufen</span></summary><p>Hecken und Gehölze bieten dem Igel Verstecke, Schlafplätze für den Tag und Winterquartiere. Im Garten helfen ihm Laub-, Reisig- und Totholzhaufen, die man einfach liegen lässt.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a><span class="sep">, </span><a href="#q11" aria-label="Quelle 11">11</a><span class="sep">, </span><a href="#q14" aria-label="Quelle 14">14</a><span class="sep">, </span><a href="#q15" aria-label="Quelle 15">15</a><span class="sep">, </span><a href="#q19" aria-label="Quelle 19">19</a></p></details>
@@ -465,19 +466,19 @@
     </div>
   </section>
 
-  <section class="section statement grow band band--frei band--links" id="kern-2" style="--bz:8.0;--ox:50%;--oxh:70%" aria-label="Am Bauch hat der Igel weiches Fell statt Stacheln, und auch sein Gesicht ist behaart.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-igel-i-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Igel Laubhaufen"></picture>
+  <section class="section statement grow band band--frei band--links" id="kern-2" style="--bz:3.5;--ox:60%;--oxh:81%" aria-label="Am Bauch hat der Igel weiches Fell statt Stacheln, und auch sein Gesicht ist behaart.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-igel-i-1376.webp" alt="" data-source="client" data-subject="Szene Igel 11" srcset="../../img/folge-igel-i-360.webp 360w, ../../img/folge-igel-i-480.webp 480w, ../../img/folge-igel-i-700.webp 700w, ../../img/folge-igel-i-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Am Bauch hat der Igel weiches Fell statt Stacheln, und auch sein Gesicht ist behaart.</p>
       <p class="fact__src"><span class="fl">Quellen:</span> <a href="#q11" aria-label="Quelle 11">11</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-koerper" aria-labelledby="t-koerper-h" style="--h:2;--hm:2;--fz:1.11;--sp:0.8;--fp:49.6px;--ar:1184 / 713">
+  <section class="section grow theme theme--wide" id="t-koerper" aria-labelledby="t-koerper-h" style="--h:2;--hm:2;--fz:1.22;--sp:0.8;--fp:53.9px;--ar:1184 / 713;--arp:1.53 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-koerper-h">So sieht ein Igel aus</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Der Igel in unseren Gärten ist der Braunbrustigel. Ausgewachsen ist er meist 24–28 cm lang und wiegt ungefähr ein Kilo. Das Gewicht hängt aber von der Jahreszeit ab: Vor dem Winterschlaf im Herbst ist er schwerer als im Frühjahr.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q19" aria-label="Quelle 19">19</a><span class="sep">, </span><a href="#q22" aria-label="Quelle 22">22</a></p></div><div class="span-6"><aside class="staunen"><span class="staunen__k">Erstaunlich</span><p>Der Igel hat verhältnismäßig lange Beine und an jedem Fuß fünf Zehen mit recht langen Krallen. Sein Schwanz dagegen ist sehr klein.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q11" aria-label="Quelle 11">11</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a></p></aside></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-g-1376.jpg" srcset="../../img/folge-igel-g-700.jpg 700w, ../../img/folge-igel-g-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Ein Igel steht am Fuß eines alten Holzzauns mit einem Loch" loading="lazy" data-source="client" data-subject="Szene Igel Zaun"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-g-1376.webp" alt="Ein Igel schnuppert zwischen Moos und Herbstblättern am Rand einer Hecke" data-source="client" data-subject="Szene Igel 10" srcset="../../img/folge-igel-g-360.webp 360w, ../../img/folge-igel-g-480.webp 480w, ../../img/folge-igel-g-700.webp 700w, ../../img/folge-igel-g-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Wie viele Stacheln?</span></summary><p>Ein erwachsener Igel trägt mehrere tausend Stacheln, bis zu etwa 8.000. Wer jede Sekunde einen davon zählt, ist damit mehr als eine Stunde lang beschäftigt.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a></p></details>
@@ -490,7 +491,7 @@
     </div>
   </section>
 
-  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:5px">
+  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:0px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head">
@@ -506,8 +507,10 @@
         <details><summary>Wann und wie lange hält der Igel Winterschlaf?</summary><p>In Deutschland etwa von November bis März oder April, je nach Wetter. Das können bis etwa 5 Monate sein, in denen er ab und zu kurz aufwacht.</p><p class="faq__fuss"><a class="mehr" href="#t-winter">Mehr dazu</a><span class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q9" aria-label="Quelle 9">9</a><span class="sep">, </span><a href="#q11" aria-label="Quelle 11">11</a></span></p></details>
         <details><summary>Ist der Igel gefährdet?</summary><p>International gilt er seit Oktober 2024 als „potenziell gefährdet“, in Deutschland steht er auf der Vorwarnliste. Außerdem ist er hierzulande besonders geschützt.</p><p class="faq__fuss"><a class="mehr" href="#t-garten">Mehr dazu</a><span class="fact__src"><span class="fl">Quellen:</span> <a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q11" aria-label="Quelle 11">11</a><span class="sep">, </span><a href="#q19" aria-label="Quelle 19">19</a><span class="sep">, </span><a href="#q20" aria-label="Quelle 20">20</a><span class="sep">, </span><a href="#q22" aria-label="Quelle 22">22</a></span></p></details>
         <details><summary>Wie kann man Igeln im Garten helfen?</summary><p>Mit Unterschlupf und freien Wegen: Laub- und Reisighaufen liegen lassen, Lücken im Zaun lassen und auf Chemie verzichten. Winterquartiere bleiben am besten ungestört.</p><p class="faq__fuss"><a class="mehr" href="#t-garten">Mehr dazu</a><span class="fact__src"><span class="fl">Quellen:</span> <a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a><span class="sep">, </span><a href="#q15" aria-label="Quelle 15">15</a></span></p></details>
+        <details><summary>Was macht der Igel im Herbst?</summary><p>Er frisst sich ein Fettpolster an. Davon zehrt er im Winterschlaf und verliert dabei 20–40 % seines Gewichts.</p><p class="faq__fuss"><a class="mehr" href="#t-winter">Mehr dazu</a><span class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></span></p></details>
+        <details><summary>Wie viele Stacheln hat ein Igelbaby?</summary><p>Etwa 100, und sie sind weich und weiß. Die dunkel gebänderten Stacheln der Erwachsenen wachsen erst in den Wochen danach.</p><p class="faq__fuss"><a class="mehr" href="#t-koerper">Mehr dazu</a><span class="fact__src"><span class="fl">Quellen:</span> <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a><span class="sep">, </span><a href="#q11" aria-label="Quelle 11">11</a></span></p></details>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-igel-e-1376.jpg" srcset="../../img/folge-igel-e-700.jpg 700w, ../../img/folge-igel-e-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Ein Igel schnuppert nachts nah am Boden zwischen Laub und Blumen" loading="lazy" data-source="client" data-subject="Szene Igel schnuppert"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-igel-j-1376.webp" alt="Ein Igel schnuppert nachts zwischen Moos und Herbstlaub" data-source="client" data-subject="Szene Igel 21" srcset="../../img/folge-igel-j-360.webp 360w, ../../img/folge-igel-j-480.webp 480w, ../../img/folge-igel-j-700.webp 700w, ../../img/folge-igel-j-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -515,7 +518,7 @@
     <div class="wrap">
       <div class="section-head"><h2 id="quellen-h">Quellen und Prüfung der Fakten</h2></div>
       <p class="t-lead">Die Nummern bei den Aussagen führen zu den Quellen in dieser Liste. Stufe A ist Fachliteratur, Stufe B sind Fachinstitutionen und Naturschutzverbände, Stufe C sind Wissensmedien, die nur ergänzen. Wo die Quellen eine Aussage nur zum Teil stützen oder voneinander abweichen, schreiben wir „etwa“, „meist“ oder „bis zu“.</p>
-      <figure class="frame strip m-zoom" style="--arq:1296 / 596"><img class="frame__img" src="../../img/folge-igel-q-1376.jpg" srcset="../../img/folge-igel-q-700.jpg 700w, ../../img/folge-igel-q-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Ein Garten im Abendlicht mit einem Laubhaufen und einem Steinpfad" loading="lazy" data-source="client" data-subject="Szene Igel Garten Abend"></figure>
+      <figure class="frame strip m-zoom" style="--arq:1296 / 596"><img class="frame__img" src="../../img/folge-igel-q-1376.webp" alt="Ein Garten im Abendlicht mit einem Laubhaufen und einem Steinpfad" data-source="client" data-subject="Szene Igel 33" srcset="../../img/folge-igel-q-360.webp 360w, ../../img/folge-igel-q-480.webp 480w, ../../img/folge-igel-q-700.webp 700w, ../../img/folge-igel-q-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <details class="fold" open><summary>Alle 22 Quellen anzeigen</summary>
       <ol class="quellenliste grid qs" style="--qg:20px">
         <li class="span-6" id="q1"><b class="nr">1.</b> <a href="https://www.pro-igel.de/wildtier-igel-biologie-schutz/stachelkleid/" rel="noopener">Stachelkleid</a>, Pro Igel e.V. (Stufe B)</li>
@@ -553,11 +556,11 @@
       <div class="grid">
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../eichhoernchen/">Eichhörnchen: Wie überwintert es?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-eichhoernchen-1200.jpg" srcset="../../img/tier-eichhoernchen-600.jpg 600w, ../../img/tier-eichhoernchen-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="Ein Eichhörnchen mit rotbraunem Fell, Ohrenpinseln und buschigem Schwanz" loading="lazy" data-source="client" data-subject="Figur eichhoernchen"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-eichhoernchen-1200.webp" alt="Ein Eichhörnchen mit rotbraunem Fell, Ohrenpinseln und buschigem Schwanz" data-source="client" data-subject="Figur eichhoernchen" srcset="../../img/tier-eichhoernchen-360.webp 360w, ../../img/tier-eichhoernchen-480.webp 480w, ../../img/tier-eichhoernchen-700.webp 700w, ../../img/tier-eichhoernchen-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../eule/">Schleiereule: Warum ist sie so leise?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-eule-1200.jpg" srcset="../../img/tier-eule-600.jpg 600w, ../../img/tier-eule-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="Eine Schleiereule mit hellem Herzgesicht und goldbraunem Gefieder" loading="lazy" data-source="client" data-subject="Figur eule"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-eule-1200.webp" alt="Eine Schleiereule mit hellem Herzgesicht und goldbraunem Gefieder" data-source="client" data-subject="Figur eule" srcset="../../img/tier-eule-360.webp 360w, ../../img/tier-eule-480.webp 480w, ../../img/tier-eule-700.webp 700w, ../../img/tier-eule-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
       </div>
     </div>

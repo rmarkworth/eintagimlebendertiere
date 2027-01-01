@@ -39,6 +39,8 @@
 <link rel="stylesheet" href="../../assets/motion/motion.css">
 <link rel="stylesheet" href="../../assets/layout/layout.css">
 <style>
+  :where(img[width][height]) { height: auto; }
+  @media (min-width: 768px) and (max-width: 1366px) { .nav__link, .nav__logo, footer a, a.rows__value { min-height: 44px; } .nav__link, .nav__logo, footer a, a.rows__value { display: inline-flex; align-items: center; } }
 /* Schrift selbst gehostet (kein Aufruf bei Google): Figtree für Text und Titel, Lizenz in fonts/LIZENZ.txt */
 @font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url(../../fonts/figtree-latin.woff2) format("woff2"); }
 :root {
@@ -59,7 +61,7 @@
 <link rel="modulepreload" href="../../assets/moments/moments.js">
 <link rel="modulepreload" href="../../assets/moments/lib.js">
 <link rel="modulepreload" href="../../assets/moments/word-highlight/moment.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/en/hedgehog/","url":"https://eintagimlebendertiere.de/en/hedgehog/","name":"Hedgehog: How Do Its Spines Protect It? Explained Simply","description":"How do a hedgehog’s spines protect it? Checked hedgehog facts with sources and answers to common questions, for the episode “A Day in a Hedgehog’s Life”.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"A Day in an Animal's Life","url":"https://eintagimlebendertiere.de/en/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-igel-v2-en.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://eintagimlebendertiere.de/en/"},{"@type":"ListItem","position":2,"name":"Episodes","item":"https://eintagimlebendertiere.de/en/#folgen"},{"@type":"ListItem","position":3,"name":"A Day in a Hedgehog's Life","item":"https://eintagimlebendertiere.de/en/hedgehog/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does a hedgehog roll up?","acceptedAnswer":{"@type":"Answer","text":"For protection: when in danger it raises its spines, pulls in its legs and becomes a ball of spines. Many enemies cannot get past it; only the badger sometimes manages."}},{"@type":"Question","name":"How many spines does a hedgehog have?","acceptedAnswer":{"@type":"Answer","text":"Several thousand, up to about 8,000 on an adult. Each one is a modified, hard hair about 2 to 3 cm long."}},{"@type":"Question","name":"What do hedgehogs eat?","acceptedAnswer":{"@type":"Answer","text":"Mostly small creatures on the ground such as beetles, caterpillars, earwigs and spiders, and sometimes earthworms and snails. Fruit and vegetables are not part of their normal diet."}},{"@type":"Question","name":"Is it all right to give hedgehogs milk?","acceptedAnswer":{"@type":"Answer","text":"No. Hedgehogs cannot tolerate milk, and it can make them ill."}},{"@type":"Question","name":"Does a hedgehog with foam at its mouth have rabies?","acceptedAnswer":{"@type":"Answer","text":"No. The foam forms when a hedgehog sniffs and chews something unfamiliar. It is natural and harmless."}},{"@type":"Question","name":"When are hedgehogs out and about, and where do they sleep?","acceptedAnswer":{"@type":"Answer","text":"They are out at dusk and at night. By day they sleep hidden in a nest they have built themselves, in a hedge or under a pile of leaves, say."}},{"@type":"Question","name":"How far does a hedgehog walk in a night?","acceptedAnswer":{"@type":"Answer","text":"In England it is mostly about 1–2 km a night. Along the way the hedgehog slips through gaps in fences from one garden into the next."}},{"@type":"Question","name":"When does a hedgehog hibernate, and for how long?","acceptedAnswer":{"@type":"Answer","text":"In Germany roughly from November to March or April, depending on the weather. That can add up to about 5 months, during which it briefly wakes now and then."}},{"@type":"Question","name":"Is the hedgehog endangered?","acceptedAnswer":{"@type":"Answer","text":"Internationally it has been classed as “near threatened” since October 2024, and in Germany it is on the early-warning list. It is also specially protected there."}},{"@type":"Question","name":"How can you help hedgehogs in the garden?","acceptedAnswer":{"@type":"Answer","text":"With shelter and open routes: leave piles of leaves and brushwood where they are, leave gaps in the fence and do without chemicals. Winter quarters are best left undisturbed."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/en/hedgehog/","url":"https://eintagimlebendertiere.de/en/hedgehog/","name":"Hedgehog: How Do Its Spines Protect It? Explained Simply","description":"How do a hedgehog’s spines protect it? Checked hedgehog facts with sources and answers to common questions, for the episode “A Day in a Hedgehog’s Life”.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"A Day in an Animal's Life","url":"https://eintagimlebendertiere.de/en/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-igel-v2-en.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://eintagimlebendertiere.de/en/"},{"@type":"ListItem","position":2,"name":"Episodes","item":"https://eintagimlebendertiere.de/en/#folgen"},{"@type":"ListItem","position":3,"name":"A Day in a Hedgehog's Life","item":"https://eintagimlebendertiere.de/en/hedgehog/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does a hedgehog roll up?","acceptedAnswer":{"@type":"Answer","text":"For protection: when in danger it raises its spines, pulls in its legs and becomes a ball of spines. Many enemies cannot get past it; only the badger sometimes manages."}},{"@type":"Question","name":"How many spines does a hedgehog have?","acceptedAnswer":{"@type":"Answer","text":"Several thousand, up to about 8,000 on an adult. Each one is a modified, hard hair about 2 to 3 cm long."}},{"@type":"Question","name":"What do hedgehogs eat?","acceptedAnswer":{"@type":"Answer","text":"Mostly small creatures on the ground such as beetles, caterpillars, earwigs and spiders, and sometimes earthworms and snails. Fruit and vegetables are not part of their normal diet."}},{"@type":"Question","name":"Is it all right to give hedgehogs milk?","acceptedAnswer":{"@type":"Answer","text":"No. Hedgehogs cannot tolerate milk, and it can make them ill."}},{"@type":"Question","name":"Does a hedgehog with foam at its mouth have rabies?","acceptedAnswer":{"@type":"Answer","text":"No. The foam forms when a hedgehog sniffs and chews something unfamiliar. It is natural and harmless."}},{"@type":"Question","name":"When are hedgehogs out and about, and where do they sleep?","acceptedAnswer":{"@type":"Answer","text":"They are out at dusk and at night. By day they sleep hidden in a nest they have built themselves, in a hedge or under a pile of leaves, say."}},{"@type":"Question","name":"How far does a hedgehog walk in a night?","acceptedAnswer":{"@type":"Answer","text":"In England it is mostly about 1–2 km a night. Along the way the hedgehog slips through gaps in fences from one garden into the next."}},{"@type":"Question","name":"When does a hedgehog hibernate, and for how long?","acceptedAnswer":{"@type":"Answer","text":"In Germany roughly from November to March or April, depending on the weather. That can add up to about 5 months, during which it briefly wakes now and then."}},{"@type":"Question","name":"Is the hedgehog endangered?","acceptedAnswer":{"@type":"Answer","text":"Internationally it has been classed as “near threatened” since October 2024, and in Germany it is on the early-warning list. It is also specially protected there."}},{"@type":"Question","name":"How can you help hedgehogs in the garden?","acceptedAnswer":{"@type":"Answer","text":"With shelter and open routes: leave piles of leaves and brushwood where they are, leave gaps in the fence and do without chemicals. Winter quarters are best left undisturbed."}},{"@type":"Question","name":"What does a hedgehog do in autumn?","acceptedAnswer":{"@type":"Answer","text":"It eats to build up a layer of fat. It lives on this during hibernation and loses 20–40% of its weight."}},{"@type":"Question","name":"How many spines does a baby hedgehog have?","acceptedAnswer":{"@type":"Answer","text":"About 100, and they are soft and white. The dark-banded spines of adults only grow in the weeks that follow."}}]}]}</script>
 <style>
   .nav__logo img { display: block; height: 28px; width: auto; }
   @media (max-width: 420px) { .nav__logo img { height: 22px; } }
@@ -144,13 +146,15 @@
   .band--frei > picture.layer img { object-position: var(--ox, 50%) 50%; }
   html body main > section.band--frei.band--rechts:not(#q) > .wrap { display: flex; flex-direction: column; align-items: flex-end; }
   @media (min-width: 1024px) { html body main > section.band--frei.band--unten:not(#q) { align-items: flex-end; } html body main > section.band--frei.band--unten:not(#q) > .wrap { align-self: flex-end; margin-bottom: var(--s-6); } }
+  /* Maulwurf sitzt mittig: Karte links, Bild nach rechts vergroessert, damit sie Kopf und Koerper frei laesst */
+  @media (min-width: 1024px) { .hero__bg img[src*="folge-maulwurf-kopf"] { scale: 1.3; transform-origin: 0% 60%; } }
   .band--frei .band__karte { max-width: min(46%, 640px); padding: var(--s-5) var(--s-6); border-radius: var(--s-3); background: rgba(14,11,7,.8); margin-top: var(--s-7); }
   html body main > section.band--frei:not(#q) .mo-wh__text { font-size: clamp(26px, 3.1vw, 46px); max-width: none; }
   .band--frei .fact__src { margin-top: var(--s-3); }
   @media (min-width: 1024px) { html body main > section.band--frei.band--breit:not(#q) .band__karte { max-width: 74%; margin-top: var(--s-2); } }
   @media (max-width: 1023px) {
     html body main > section.band--frei:not(#q) { display: flex; flex-direction: column; align-items: stretch; background: #17130d; padding-block: 0; }
-    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: 62svh; }
+    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: var(--hh, 62svh); }
     .band--frei > picture.layer img { object-position: var(--oxh, 50%) 50%; }
     html body main > section.band--frei.band--rechts:not(#q) > .wrap { flex-direction: row; align-items: center; }
     html body main > section#antwort.band--frei:not(#q) > .wrap { margin-top: 0; }
@@ -196,9 +200,6 @@
     .tafel--bild .tafel__liste { margin-top: 88px; row-gap: 88px; }
     .tafel--bild .tafel__liste p:not(.fact__src) { font-size: clamp(22px, 2.35vw, 38px); }
   }
-  /* Fuchs: Streifenbild ganz zeigen, auf Schwarz (Nutzer 2026-12-12) */
-  .frame--schwarz { background: #000; }
-  .frame--schwarz .frame__img { object-fit: contain; }
   @media (min-width: 768px) { .tafel > .wrap { padding-top: 56px; } }
   .tafel :is(h2, p) { color: #fff; }
   .tafel__liste { list-style: none; margin: var(--s-5) 0 0; padding: 0; row-gap: var(--s-5); align-content: space-around; counter-reset: tafel; }
@@ -276,7 +277,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="../"><img src="../../img/logo-en.png" alt="A Day in an Animal's Life" width="237" height="28"></a>
+    <a class="nav__logo" href="../"><img src="../../img/logo-en-500.webp" alt="A Day in an Animal's Life" srcset="../../img/logo-en-252.webp 252w, ../../img/logo-en-500.webp 500w" sizes="252px" width="237" height="28"></a>
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="../#eltern">For parents</a></div>
       <div class="nav__item">
@@ -296,11 +297,11 @@
               <a href="../hedgehog/" aria-current="page">The hedgehog<span>How Do Spines Protect It?</span></a>
               <a href="../squirrel/">The squirrel<span>How Does It Survive Winter?</span></a>
               <a href="../owl/">The barn owl<span>Why Is It So Quiet?</span></a>
-              <a href="../bat/">The bat<span>How Does It Find Its Way?</span></a>
+              <a href="../lion/">The lion<span>Why Does It Have a Mane?</span></a>
               <a href="../penguin/">The emperor penguin<span>Why Does It Waddle?</span></a>
             </div>
             <a class="menu-card span-3 start-10" href="../#tag">
-              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-800.jpg" loading="lazy" alt="A summer meadow with a big tree" data-source="client" data-subject="Kanal-Landschaft Sommer"></div>
+              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-1376.webp" alt="A summer meadow with a big tree" data-source="client" data-subject="Kanal-Landschaft Sommer" srcset="../../img/landschaft-sommer-360.webp 360w, ../../img/landschaft-sommer-480.webp 480w, ../../img/landschaft-sommer-700.webp 700w, ../../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 400px" width="1376" height="768" loading="lazy" decoding="async"></div>
               <span class="t-card">A whole day</span>
               <span class="t-small muted">How an episode goes</span>
             </a>
@@ -323,11 +324,11 @@
 
 <main id="top">
   <section class="hero hero--photo" data-enter data-calm="left" aria-labelledby="hero-h">
-    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-igel-d-1376.jpg" srcset="../../img/folge-igel-d-700.jpg 700w, ../../img/folge-igel-d-1376.jpg 1376w" sizes="(max-width: 639px) 1200px, 100vw" alt="A hedgehog walks past a flower bed in front of a garden fence at night" fetchpriority="high" data-source="client" data-subject="Szene Igel Beet" style="--ly-pos: 50% 50%; --ly-pos-phone: 78% 50%"></picture>
+    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-igel-kopf-1376.webp" alt="A hedgehog walks past a flower bed in front of a garden fence at night" fetchpriority="high" data-source="client" data-subject="Szene Igel 27" style="--ly-pos: 50% 50%; --ly-pos-phone: 100% 50%" srcset="../../img/folge-igel-kopf-360.webp 360w, ../../img/folge-igel-kopf-480.webp 480w, ../../img/folge-igel-kopf-700.webp 700w, ../../img/folge-igel-kopf-1376.webp 1376w" sizes="(max-width: 767px) 120vw, 100vw" width="1376" height="768"></picture>
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Hedgehog: How Do Spines Protect It?</h1>
-        <div class="folge"><div class="folge__bild"><img src="../../img/titel-igel-en-v2.jpg" alt="Cover of the episode “A Day in a Hedgehog&#x27;s Life”" width="960" height="540"></div><div class="folge__bald"><strong>Episode coming soon</strong><a class="btn btn--primary" href="https://www.youtube.com/@ADayInAnAnimalsLife?sub_confirmation=1">Subscribe to the channel</a></div></div>
+        <div class="folge"><div class="folge__bild"><img src="../../img/titel-igel-en-v2.jpg" alt="Cover of the episode “A Day in a Hedgehog&#x27;s Life”" srcset="../../img/titel-igel-en-v2-480.jpg 480w, ../../img/titel-igel-en-v2.jpg 960w" sizes="(max-width: 767px) 88vw, 480px" width="960" height="540"></div><div class="folge__bald"><strong>Episode coming soon</strong><a class="btn btn--primary" href="https://www.youtube.com/@ADayInAnAnimalsLife?sub_confirmation=1">Subscribe to the channel</a></div></div>
         <p class="hero__lead">The 3-minute episode “A Day in a Hedgehog&#x27;s Life”: checked facts with sources.</p>
       </div>
     </div></div>
@@ -346,21 +347,21 @@
           <li><span class="rows__name">How it is checked</span><p>There is a source for every statement. What we cannot back up, we leave out.</p></li>
         </ul>
       </div>
-      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-igel-frage-1376.jpg" srcset="../../img/folge-igel-frage-700.jpg 700w, ../../img/folge-igel-frage-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="A hedgehog lies in its nest of leaves and grass under branches" loading="lazy" data-source="client" data-subject="Szene Igel Nest"></figure>
+      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-igel-frage-1376.webp" alt="A hedgehog walks along a hedge in the evening light, autumn leaves beside it" data-source="client" data-subject="Szene Igel 07" srcset="../../img/folge-igel-frage-360.webp 360w, ../../img/folge-igel-frage-480.webp 480w, ../../img/folge-igel-frage-700.webp 700w, ../../img/folge-igel-frage-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section statement grow band--frei band--rechts" id="antwort" data-moment="word-highlight" style="--ox:50%;--oxh:30%" aria-label="The answer in one sentence">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-igel-b-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Igel Rasen"></picture>
+  <section class="section statement grow band--frei band--rechts" id="antwort" data-moment="word-highlight" style="--ox:0%;--oxh:17%" aria-label="The answer in one sentence">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-igel-b-1376.webp" alt="" data-source="client" data-subject="Szene Igel 24" srcset="../../img/folge-igel-b-360.webp 360w, ../../img/folge-igel-b-480.webp 480w, ../../img/folge-igel-b-700.webp 700w, ../../img/folge-igel-b-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">When danger threatens, the spines rise, those on the forehead first, and the hedgehog rolls up into a <strong>ball of spines</strong>. Most enemies cannot get past it.</p></div>
     </div>
   </section>
 
-  <section class="section grow tafel tafel--bild" id="tafel" aria-labelledby="tafel-h" style="--h:2;--hm:2;--ox:36%">
+  <section class="section grow tafel tafel--bild" id="tafel" aria-labelledby="tafel-h" style="--h:2;--hm:2;--ox:46%">
     <div class="wrap">
       <div class="section-head"><h2 id="tafel-h">The most amazing things about the hedgehog</h2></div>
-      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-igel-faq-1376.jpg" srcset="../../img/folge-igel-faq-700.jpg 700w, ../../img/folge-igel-faq-1376.jpg 1376w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" alt="A hedgehog looks kindly into the camera from close up, flowers behind it" loading="lazy" data-source="client" data-subject="Szene Igel Gesicht"></figure>
+      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-igel-faq-1376.webp" alt="A hedgehog looks kindly into the camera from close up, flowers behind it" data-source="client" data-subject="Szene Igel 20" srcset="../../img/folge-igel-faq-360.webp 360w, ../../img/folge-igel-faq-480.webp 480w, ../../img/folge-igel-faq-700.webp 700w, ../../img/folge-igel-faq-1376.webp 1376w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <ol class="tafel__liste grid fill">
         <li class="span-4"><p>Every single spine has its own muscle, which lets the hedgehog raise it and lay it flat.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Source 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a></p></li>
         <li class="span-4"><p>An adult hedgehog carries several thousand spines, up to about 8,000.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q5" aria-label="Source 5">5</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Source 7">7</a></p></li>
@@ -372,7 +373,7 @@
     </div>
   </section>
 
-  <section class="section grow theme tint theme--pic" id="t-stacheln" aria-labelledby="t-stacheln-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:30.1px;--band:#4A4223;--band-ink:#F7F1DC">
+  <section class="section grow theme tint theme--pic" id="t-stacheln" aria-labelledby="t-stacheln-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:32.8px;--band:#4A4223;--band-ink:#F7F1DC">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head"><h2 id="t-stacheln-h">How its spines protect the hedgehog</h2></div>
@@ -385,7 +386,7 @@
           <details class="fact" open><summary><span>A hard hair</span></summary><p>Each spine is a modified hair: hard, hollow inside and about 2 to 3 cm long. A bulb-shaped base anchors it in the skin.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-igel-a-1376.jpg" srcset="../../img/folge-igel-a-700.jpg 700w, ../../img/folge-igel-a-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="A hedgehog sniffs between moss and autumn leaves at the edge of a hedge" loading="lazy" data-source="client" data-subject="Szene Igel Moos"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-igel-a-1376.webp" alt="Close-up of light and dark spines with an autumn leaf on top" data-source="client" data-subject="Szene Igel 08" srcset="../../img/folge-igel-a-360.webp 360w, ../../img/folge-igel-a-480.webp 480w, ../../img/folge-igel-a-700.webp 700w, ../../img/folge-igel-a-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -402,15 +403,15 @@
           <details class="fact" open><summary><span>Smacking and hissing</span></summary><p>You can easily hear a hedgehog eating: it smacks its lips, and snail shells or beetle cases crack. When threatened, it hisses and huffs. Loud huffing and hissing can be heard in the mating season as well.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-igel-c-1376.jpg" srcset="../../img/folge-igel-c-700.jpg 700w, ../../img/folge-igel-c-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="A hedgehog has rolled into a ball of spines on a garden path at night" loading="lazy" data-source="client" data-subject="Szene Igel Kugel"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-igel-c-1376.webp" alt="A hedgehog sniffs close to the ground at night among leaves and flowers" data-source="client" data-subject="Szene Igel 29" srcset="../../img/folge-igel-c-360.webp 360w, ../../img/folge-igel-c-480.webp 480w, ../../img/folge-igel-c-700.webp 700w, ../../img/folge-igel-c-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section statement grow band" id="kern-1" data-moment="word-highlight" style="--bz:7.5" aria-label="A fence that reaches the ground blocks the hedgehog&#x27;s way; a gap lets it through into the next garden.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-igel-h-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Igel Nachbargarten"></picture>
-    <div class="wrap">
+  <section class="section statement grow band band--frei band--rechts" id="kern-1" data-moment="word-highlight" style="--bz:3.5;--ox:50%;--oxh:64%;--hh:46svh" aria-label="A fence that reaches the ground blocks the hedgehog&#x27;s way; a gap lets it through into the next garden.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-igel-h-1376.webp" alt="" data-source="client" data-subject="Szene Igel 16" srcset="../../img/folge-igel-h-360.webp 360w, ../../img/folge-igel-h-480.webp 480w, ../../img/folge-igel-h-700.webp 700w, ../../img/folge-igel-h-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
+    <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">A fence that reaches the ground blocks the hedgehog&#x27;s way; a gap lets it through into the next garden.</p>
-      <p class="fact__src"><span class="fl">Sources:</span> <a href="#q13" aria-label="Source 13">13</a><span class="sep">, </span><a href="#q14" aria-label="Source 14">14</a><span class="sep">, </span><a href="#q15" aria-label="Source 15">15</a></p>
+      <p class="fact__src"><span class="fl">Sources:</span> <a href="#q13" aria-label="Source 13">13</a><span class="sep">, </span><a href="#q14" aria-label="Source 14">14</a><span class="sep">, </span><a href="#q15" aria-label="Source 15">15</a></p></div>
     </div>
   </section>
 
@@ -418,7 +419,7 @@
     <div class="wrap">
       <div class="section-head"><h2 id="t-unterwegs-h">Where the hedgehog sleeps and how far it walks at night</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">The hedgehog sleeps through the day hidden in a nest it has built itself. Only at dusk and at night is it on the move, and on its own: hedgehogs are loners. On their rounds they wander from one garden to the next.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q13" aria-label="Source 13">13</a><span class="sep">, </span><a href="#q14" aria-label="Source 14">14</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-kopf-1376.jpg" srcset="../../img/folge-igel-kopf-700.jpg 700w, ../../img/folge-igel-kopf-1376.jpg 1376w" sizes="(max-width: 1023px) 220vw, 1296px" alt="A hedgehog walks along a hedge in the evening light, autumn leaves beside it" loading="lazy" data-source="client" data-subject="Szene Igel Hecke"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-d-1376.webp" alt="A hedgehog walks through a garden with flower beds and a fence at night" data-source="client" data-subject="Szene Igel 31" style="object-position: 80% 50%" srcset="../../img/folge-igel-d-360.webp 360w, ../../img/folge-igel-d-480.webp 480w, ../../img/folge-igel-d-700.webp 700w, ../../img/folge-igel-d-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>The day nest</span></summary><p>The hedgehog builds its nest in hedges, under piles of brushwood and leaves, in dead wood or in gaps beneath buildings. It is padded with dry grass, leaves and moss. Often a nest is used for only a few days before the hedgehog moves on.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a></p></details>
@@ -431,11 +432,11 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-winter" aria-labelledby="t-winter-h" style="--h:2;--hm:2;--fz:1.0;--sp:3.2;--fp:52.7px;--ar:1184 / 751">
+  <section class="section grow theme theme--wide" id="t-winter" aria-labelledby="t-winter-h" style="--h:2;--hm:2;--fz:1.0;--sp:3.2;--fp:52.9px;--ar:1184 / 751;--arp:1.53 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-winter-h">How the hedgehog gets through winter</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">In autumn the hedgehog eats its way to a layer of fat. It needs that reserve for hibernation, which in Germany lasts roughly from November to March or April. Exactly when it starts depends on the weather.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q5" aria-label="Source 5">5</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q10" aria-label="Source 10">10</a></p></div><div class="span-6"><aside class="staunen"><span class="staunen__k">Amazing</span><p>At about 4–5 °C, a hibernating hedgehog is roughly as cold as the inside of a fridge.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q9" aria-label="Source 9">9</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a></p></aside></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-e-1376.jpg" srcset="../../img/folge-igel-e-700.jpg 700w, ../../img/folge-igel-e-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="A hedgehog sniffs close to the ground at night among leaves and flowers" loading="lazy" data-source="client" data-subject="Szene Igel schnuppert"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-e-1376.webp" alt="A hedgehog sleeps in a nest of leaves and grass" data-source="client" data-subject="Szene Igel 04" srcset="../../img/folge-igel-e-360.webp 360w, ../../img/folge-igel-e-480.webp 480w, ../../img/folge-igel-e-700.webp 700w, ../../img/folge-igel-e-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>A body on standby</span></summary><p>During hibernation, body temperature drops from about 35–37 °C to about 4–5 °C. The heart then beats only about 8–10 times a minute.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q9" aria-label="Source 9">9</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a></p></details>
@@ -452,7 +453,7 @@
     <div class="wrap">
       <div class="section-head"><h2 id="t-garten-h">The hedgehog has grown rarer</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">The hedgehog originally lived in meadows with hedges and thickets; today it is also found in gardens, parks and along woodland edges. Built-up areas actually hold more hedgehogs per area than the countryside. Overall, though, there are fewer hedgehogs today than there used to be.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q11" aria-label="Source 11">11</a><span class="sep">, </span><a href="#q14" aria-label="Source 14">14</a><span class="sep">, </span><a href="#q19" aria-label="Source 19">19</a><span class="sep">, </span><a href="#q20" aria-label="Source 20">20</a><span class="sep">, </span><a href="#q21" aria-label="Source 21">21</a></p></div><div class="span-6"><aside class="staunen"><span class="staunen__k">Amazing</span><p>By one estimate from Hamburg, towns hold up to nine times as many hedgehogs as the countryside.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q19" aria-label="Source 19">19</a></p></aside></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-f-1376.jpg" srcset="../../img/folge-igel-f-700.jpg 700w, ../../img/folge-igel-f-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="A hedgehog walks over damp leaves in a garden in the moonlight" loading="lazy" data-source="client" data-subject="Szene Igel Mond"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-f-1376.webp" alt="A hedgehog stands in a large garden with a fence, a flower bed and stepping stones at night" data-source="client" data-subject="Szene Igel 18" srcset="../../img/folge-igel-f-360.webp 360w, ../../img/folge-igel-f-480.webp 480w, ../../img/folge-igel-f-700.webp 700w, ../../img/folge-igel-f-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Hedges and piles</span></summary><p>Hedges and thickets give the hedgehog hiding places, somewhere to sleep by day and winter quarters. In the garden, piles of leaves, brushwood and dead wood that are simply left where they are help it too.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q10" aria-label="Source 10">10</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a><span class="sep">, </span><a href="#q14" aria-label="Source 14">14</a><span class="sep">, </span><a href="#q15" aria-label="Source 15">15</a><span class="sep">, </span><a href="#q19" aria-label="Source 19">19</a></p></details>
@@ -465,19 +466,19 @@
     </div>
   </section>
 
-  <section class="section statement grow band band--frei band--links" id="kern-2" style="--bz:8.0;--ox:50%;--oxh:70%" aria-label="On its belly the hedgehog has soft fur instead of spines, and its face is furry too.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-igel-i-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Igel Laubhaufen"></picture>
+  <section class="section statement grow band band--frei band--links" id="kern-2" style="--bz:3.5;--ox:60%;--oxh:81%" aria-label="On its belly the hedgehog has soft fur instead of spines, and its face is furry too.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-igel-i-1376.webp" alt="" data-source="client" data-subject="Szene Igel 11" srcset="../../img/folge-igel-i-360.webp 360w, ../../img/folge-igel-i-480.webp 480w, ../../img/folge-igel-i-700.webp 700w, ../../img/folge-igel-i-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">On its belly the hedgehog has soft fur instead of spines, and its face is furry too.</p>
       <p class="fact__src"><span class="fl">Sources:</span> <a href="#q11" aria-label="Source 11">11</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-koerper" aria-labelledby="t-koerper-h" style="--h:2;--hm:2;--fz:1.0;--sp:2.0;--fp:53.7px;--ar:1184 / 713">
+  <section class="section grow theme theme--wide" id="t-koerper" aria-labelledby="t-koerper-h" style="--h:2;--hm:2;--fz:1.18;--sp:2.0;--fp:49.8px;--ar:1184 / 713;--arp:1.53 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-koerper-h">What a hedgehog looks like</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">The hedgehog in our gardens is the European hedgehog. Fully grown, it is usually 24–28 cm long and weighs roughly a kilo. Its weight depends on the season, though: in autumn, before hibernation, it is heavier than in spring.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q5" aria-label="Source 5">5</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q19" aria-label="Source 19">19</a><span class="sep">, </span><a href="#q22" aria-label="Source 22">22</a></p></div><div class="span-6"><aside class="staunen"><span class="staunen__k">Amazing</span><p>The hedgehog has fairly long legs, and five toes with rather long claws on each foot. Its tail, by contrast, is very small.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a></p></aside></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-g-1376.jpg" srcset="../../img/folge-igel-g-700.jpg 700w, ../../img/folge-igel-g-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="A hedgehog stands at the foot of an old wooden fence with a gap" loading="lazy" data-source="client" data-subject="Szene Igel Zaun"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-igel-g-1376.webp" alt="A hedgehog sniffs between moss and autumn leaves at the edge of a hedge" data-source="client" data-subject="Szene Igel 10" srcset="../../img/folge-igel-g-360.webp 360w, ../../img/folge-igel-g-480.webp 480w, ../../img/folge-igel-g-700.webp 700w, ../../img/folge-igel-g-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>How many spines?</span></summary><p>An adult hedgehog carries several thousand spines, up to about 8,000. Count one every second and you will be busy for more than an hour.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q5" aria-label="Source 5">5</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Source 7">7</a></p></details>
@@ -490,7 +491,7 @@
     </div>
   </section>
 
-  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:5px">
+  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:0px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head">
@@ -506,8 +507,10 @@
         <details><summary>When does a hedgehog hibernate, and for how long?</summary><p>In Germany roughly from November to March or April, depending on the weather. That can add up to about 5 months, during which it briefly wakes now and then.</p><p class="faq__fuss"><a class="mehr" href="#t-winter">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q5" aria-label="Source 5">5</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q9" aria-label="Source 9">9</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a></span></p></details>
         <details><summary>Is the hedgehog endangered?</summary><p>Internationally it has been classed as “near threatened” since October 2024, and in Germany it is on the early-warning list. It is also specially protected there.</p><p class="faq__fuss"><a class="mehr" href="#t-garten">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q7" aria-label="Source 7">7</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a><span class="sep">, </span><a href="#q19" aria-label="Source 19">19</a><span class="sep">, </span><a href="#q20" aria-label="Source 20">20</a><span class="sep">, </span><a href="#q22" aria-label="Source 22">22</a></span></p></details>
         <details><summary>How can you help hedgehogs in the garden?</summary><p>With shelter and open routes: leave piles of leaves and brushwood where they are, leave gaps in the fence and do without chemicals. Winter quarters are best left undisturbed.</p><p class="faq__fuss"><a class="mehr" href="#t-garten">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Source 7">7</a><span class="sep">, </span><a href="#q10" aria-label="Source 10">10</a><span class="sep">, </span><a href="#q15" aria-label="Source 15">15</a></span></p></details>
+        <details><summary>What does a hedgehog do in autumn?</summary><p>It eats to build up a layer of fat. It lives on this during hibernation and loses 20–40% of its weight.</p><p class="faq__fuss"><a class="mehr" href="#t-winter">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q5" aria-label="Source 5">5</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q10" aria-label="Source 10">10</a></span></p></details>
+        <details><summary>How many spines does a baby hedgehog have?</summary><p>About 100, and they are soft and white. The dark-banded spines of adults only grow in the weeks that follow.</p><p class="faq__fuss"><a class="mehr" href="#t-koerper">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q5" aria-label="Source 5">5</a><span class="sep">, </span><a href="#q10" aria-label="Source 10">10</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a></span></p></details>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-igel-e-1376.jpg" srcset="../../img/folge-igel-e-700.jpg 700w, ../../img/folge-igel-e-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="A hedgehog sniffs close to the ground at night among leaves and flowers" loading="lazy" data-source="client" data-subject="Szene Igel schnuppert"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-igel-j-1376.webp" alt="A hedgehog sniffs among moss and autumn leaves at night" data-source="client" data-subject="Szene Igel 21" srcset="../../img/folge-igel-j-360.webp 360w, ../../img/folge-igel-j-480.webp 480w, ../../img/folge-igel-j-700.webp 700w, ../../img/folge-igel-j-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -515,7 +518,7 @@
     <div class="wrap">
       <div class="section-head"><h2 id="quellen-h">Sources for the hedgehog facts</h2></div>
       <p class="t-lead">The numbers next to the statements lead to the sources in this list. Level A is specialist literature, level B is specialist institutions and conservation groups, level C is reference media that only add to the others. Where the sources support a statement only in part or differ from one another, we write “about”, “usually” or “up to”.</p>
-      <figure class="frame strip m-zoom" style="--arq:1296 / 596"><img class="frame__img" src="../../img/folge-igel-q-1376.jpg" srcset="../../img/folge-igel-q-700.jpg 700w, ../../img/folge-igel-q-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="A garden in the evening light with a leaf pile and a stone path" loading="lazy" data-source="client" data-subject="Szene Igel Garten Abend"></figure>
+      <figure class="frame strip m-zoom" style="--arq:1296 / 596"><img class="frame__img" src="../../img/folge-igel-q-1376.webp" alt="A garden in the evening light with a leaf pile and a stone path" data-source="client" data-subject="Szene Igel 33" srcset="../../img/folge-igel-q-360.webp 360w, ../../img/folge-igel-q-480.webp 480w, ../../img/folge-igel-q-700.webp 700w, ../../img/folge-igel-q-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <details class="fold" open><summary>Show all 22 sources</summary>
       <ol class="quellenliste grid qs" style="--qg:20px">
         <li class="span-6" id="q1"><b class="nr">1.</b> <a href="https://www.pro-igel.de/wildtier-igel-biologie-schutz/stachelkleid/" rel="noopener">Stachelkleid</a>, Pro Igel e.V. (Level B)</li>
@@ -553,11 +556,11 @@
       <div class="grid">
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../squirrel/">Squirrel: How Does It Survive Winter?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-eichhoernchen-1200.jpg" srcset="../../img/tier-eichhoernchen-600.jpg 600w, ../../img/tier-eichhoernchen-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="A red squirrel with russet fur, ear tufts and a bushy tail" loading="lazy" data-source="client" data-subject="Figur eichhoernchen"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-eichhoernchen-1200.webp" alt="A red squirrel with russet fur, ear tufts and a bushy tail" data-source="client" data-subject="Figur eichhoernchen" srcset="../../img/tier-eichhoernchen-360.webp 360w, ../../img/tier-eichhoernchen-480.webp 480w, ../../img/tier-eichhoernchen-700.webp 700w, ../../img/tier-eichhoernchen-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../owl/">Barn Owl: Why Is It So Quiet?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-eule-1200.jpg" srcset="../../img/tier-eule-600.jpg 600w, ../../img/tier-eule-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="A barn owl with a pale heart-shaped face and golden-brown plumage" loading="lazy" data-source="client" data-subject="Figur eule"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-eule-1200.webp" alt="A barn owl with a pale heart-shaped face and golden-brown plumage" data-source="client" data-subject="Figur eule" srcset="../../img/tier-eule-360.webp 360w, ../../img/tier-eule-480.webp 480w, ../../img/tier-eule-700.webp 700w, ../../img/tier-eule-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
       </div>
     </div>

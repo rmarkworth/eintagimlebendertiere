@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Animal Videos for Kids: A Day in an Animal&#x27;s Life</title>
-<meta name="description" content="Animal videos for kids aged 5 to 8: each episode answers one animal question, with facts and sources on pages of their own for parents and teachers.">
+<meta name="description" content="Animal videos for kids aged 5 to 8: why do lions have manes, and how do bees make honey? Short episodes with checked facts and sources.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ein Tag im Leben der Tiere">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://eintagimlebendertiere.de/en/">
 <meta property="og:title" content="Animal Videos for Kids: A Day in an Animal&#x27;s Life">
-<meta property="og:description" content="Animal videos for kids aged 5 to 8: each episode answers one animal question, with facts and sources on pages of their own for parents and teachers.">
+<meta property="og:description" content="Animal videos for kids aged 5 to 8: why do lions have manes, and how do bees make honey? Short episodes with checked facts and sources.">
 <meta property="og:image" content="https://eintagimlebendertiere.de/img/share.jpg">
 <meta property="og:image:secure_url" content="https://eintagimlebendertiere.de/img/share.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="A blossoming apple tree on a spring meadow in the morning light">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Animal Videos for Kids: A Day in an Animal&#x27;s Life">
-<meta name="twitter:description" content="Animal videos for kids aged 5 to 8: each episode answers one animal question, with facts and sources on pages of their own for parents and teachers.">
+<meta name="twitter:description" content="Animal videos for kids aged 5 to 8: why do lions have manes, and how do bees make honey? Short episodes with checked facts and sources.">
 <meta name="twitter:image" content="https://eintagimlebendertiere.de/img/share.jpg">
 <meta name="twitter:image:alt" content="A blossoming apple tree on a spring meadow in the morning light">
 <link rel="canonical" href="https://eintagimlebendertiere.de/en/">
@@ -40,6 +40,8 @@
 <link rel="stylesheet" href="../assets/motion/motion.css">
 <link rel="stylesheet" href="../assets/layout/layout.css">
 <style>
+  :where(img[width][height]) { height: auto; }
+  @media (min-width: 768px) and (max-width: 1366px) { .nav__link, .nav__logo, footer a, a.rows__value { min-height: 44px; } .nav__link, .nav__logo, footer a, a.rows__value { display: inline-flex; align-items: center; } }
 /* Schrift selbst gehostet (kein Aufruf bei Google): Figtree für Text und Titel, Lizenz in fonts/LIZENZ.txt */
 @font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url(../fonts/figtree-latin.woff2) format("woff2"); }
 :root {
@@ -98,6 +100,15 @@
   .card--link:hover h3 a, .card--link h3 a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
   .card--link:has(h3 a:focus-visible) { outline: 2px solid currentColor; outline-offset: 4px; }
   @media (max-width: 767px) { #folgen .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-3); } #folgen .card--link { grid-column: auto; grid-template-columns: minmax(0, 1fr); grid-template-areas: "bild" "titel"; } #folgen .card--link > p { display: none; } #folgen .card--link h3 { font-size: var(--t-body); } }   /* zehn Karten: zwei Spalten, nur Bild und Frage, fuenf Reihen statt zehn */
+  /* Folgenkarten und Kinderfragen: Hoehe nach Inhalt statt ganzer Bildschirme, sonst bleibt darunter eine grosse Luecke */
+  @media (min-width: 768px) { #folgen .card--link > :nth-last-child(2) { margin-bottom: var(--s-3); } main > #folgen, main > #fragen { height: auto; min-height: 0; padding-block: var(--s-8, 96px); } main > :is(#folgen, #fragen) > .wrap { height: auto; min-height: 0; padding-block: 0; } .fragen .frage p { font-size: var(--t-body); } .fragen .frage h3 { font-size: var(--t-lead); } }
+  /* Kinderfragen: zwei Spalten, am Handy eine; nur Trennlinien, keine Karten */
+  .fragen { margin-top: var(--s-5); row-gap: var(--s-5); }
+  .frage { border-top: 1px solid var(--line); padding-top: var(--s-3); }
+  .frage h3 { margin: 0; font-size: var(--t-lead); }
+  .frage p { margin: var(--s-2) 0 0; max-width: 56ch; }
+  .frage__mehr { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--t-small); font-weight: 600; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 767px) { .fragen .frage { grid-column: 1 / -1; } }
   /* Aussage als Bildband mit dunklem Verlauf */
   /* Schlusswort im Footer: Zeilenhoehe so, dass die Unterlaenge des g nicht abgeschnitten wird (Kit: .86 mit overflow: clip) */
   .close__word { line-height: 1.2; margin-bottom: -.16em; }
@@ -129,7 +140,7 @@
     #eltern > .wrap > .frame, #pruefung .split-col .frame { aspect-ratio: auto; width: 100%; align-self: stretch; flex: 1 1 auto; margin: 0; min-height: 342px; }
     #eltern > .wrap > .frame .frame__img, #pruefung .split-col .frame .frame__img { width: 100%; height: 100%; object-fit: cover; }
     #eltern > .wrap > .frame .frame__img { object-position: 70% 50%; }
-    #pruefung .split-col .frame .frame__img { object-position: 12% 60%; }
+    #pruefung .split-col .frame .frame__img { object-position: 66% 50%; }
     #folgen > .wrap > .grid { flex: 1 0 auto; align-content: space-between; row-gap: var(--s-4); }
     #kanal .kanal__bild { aspect-ratio: 4 / 3; margin-top: var(--s-5); }
     #kanal a.rows__value, footer#contact .btn { transition: none; }
@@ -169,7 +180,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="#top"><img src="../img/logo-en.png" alt="A Day in an Animal's Life" width="237" height="28"></a>
+    <a class="nav__logo" href="#top"><img src="../img/logo-en-500.webp" alt="A Day in an Animal's Life" srcset="../img/logo-en-252.webp 252w, ../img/logo-en-500.webp 500w" sizes="252px" width="237" height="28"></a>
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="#eltern">For parents</a></div>
       <div class="nav__item">
@@ -189,11 +200,11 @@
               <a href="hedgehog/">The hedgehog<span>How Do Spines Protect It?</span></a>
               <a href="squirrel/">The squirrel<span>How Does It Survive Winter?</span></a>
               <a href="owl/">The barn owl<span>Why Is It So Quiet?</span></a>
-              <a href="bat/">The bat<span>How Does It Find Its Way?</span></a>
+              <a href="lion/">The lion<span>Why Does It Have a Mane?</span></a>
               <a href="penguin/">The emperor penguin<span>Why Does It Waddle?</span></a>
             </div>
             <a class="menu-card span-3 start-10" href="#tag">
-              <div class="panel"><img class="frame__img" src="../img/landschaft-sommer-800.jpg" loading="lazy" alt="A summer meadow with a big tree" data-source="client" data-subject="Kanal-Landschaft Sommer"></div>
+              <div class="panel"><img class="frame__img" src="../img/landschaft-sommer-1376.webp" alt="A summer meadow with a big tree" data-source="client" data-subject="Kanal-Landschaft Sommer" srcset="../img/landschaft-sommer-360.webp 360w, ../img/landschaft-sommer-480.webp 480w, ../img/landschaft-sommer-700.webp 700w, ../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 400px" width="1376" height="768" loading="lazy" decoding="async"></div>
               <span class="t-card">A whole day</span>
               <span class="t-small muted">How an episode goes</span>
             </a>
@@ -216,7 +227,7 @@
 
 <main id="top">
   <section class="hero hero--photo" data-enter data-calm="right" aria-labelledby="hero-h">
-    <picture class="hero__bg"><source media="(max-width: 639px)" srcset="../img/landschaft-fruehling-handy-780.jpg"><img src="../img/landschaft-fruehling-1376.jpg" alt="A blossoming tree on a spring meadow in morning light, a small pond beside it" style="--ly-pos: 30% 50%; --ly-pos-phone: 30% 50%" fetchpriority="high" data-source="client" data-subject="Kanal-Landschaft Frühling, Morgen"></picture>
+    <picture class="hero__bg"><source media="(max-width: 639px)" type="image/webp" srcset="../img/landschaft-fruehling-handy-480.webp 480w, ../img/landschaft-fruehling-handy-780.webp 780w" sizes="100vw"><img src="../img/landschaft-fruehling-1376.webp" alt="A blossoming tree on a spring meadow in morning light, a small pond beside it" style="--ly-pos: 30% 50%; --ly-pos-phone: 30% 50%" fetchpriority="high" data-source="client" data-subject="Kanal-Landschaft Frühling, Morgen" srcset="../img/landschaft-fruehling-360.webp 360w, ../img/landschaft-fruehling-480.webp 480w, ../img/landschaft-fruehling-700.webp 700w, ../img/landschaft-fruehling-1376.webp 1376w" sizes="(max-width: 767px) 120vw, 100vw" width="1376" height="768"></picture>
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Animal videos for kids</h1>
@@ -239,7 +250,7 @@
           <li><span class="rows__name">In nursery and primary school</span><p>In circle time or a science lesson you can watch an episode together, talk about the question and read up on the episode page.</p></li>
         </ul>
       </div>
-      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../img/szene-fuchs-abend-1376.jpg" alt="A fox in the snow, the sun setting behind it and big flakes falling" loading="lazy" data-source="client" data-subject="Szene Fuchs"></figure>
+      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../img/szene-fuchs-abend-1376.webp" alt="A fox in the snow, the sun setting behind it and big flakes falling" data-source="client" data-subject="Szene Fuchs" srcset="../img/szene-fuchs-abend-360.webp 360w, ../img/szene-fuchs-abend-480.webp 480w, ../img/szene-fuchs-abend-700.webp 700w, ../img/szene-fuchs-abend-1376.webp 1376w" sizes="(max-width: 767px) 310vw, (max-width: 1023px) 100vw, 1140px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -250,72 +261,92 @@
       </div>
       <div class="grid">
         <article class="card card--row card--open card--link span-3">
-          <h3><a href="bee/">Honeybee video: How is honey made?</a></h3>
+          <h3><a href="bee/">Honeybee: How Is Honey Made?</a></h3>
           <p>From nectar to honey, the waggle dance and how a colony gets through winter.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-biene-1200.jpg" srcset="../img/tier-biene-600.jpg 600w, ../img/tier-biene-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 300px" alt="A fluffy bee with big eyes and see-through wings" loading="lazy" data-source="client" data-subject="Figur Biene"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-biene-1200.webp" alt="A fluffy bee with big eyes and see-through wings" data-source="client" data-subject="Figur Biene" srcset="../img/tier-biene-360.webp 360w, ../img/tier-biene-480.webp 480w, ../img/tier-biene-700.webp 700w, ../img/tier-biene-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 300px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-3">
           <h3><a href="dog/">Dog: How Does It Sense the World?</a></h3>
           <p>Sniffing, seeing colours, reading a wagging tail: how a dog experiences the world.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-hund-1200.jpg" srcset="../img/tier-hund-600.jpg 600w, ../img/tier-hund-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 300px" alt="A beagle with floppy ears and friendly eyes" loading="lazy" data-source="client" data-subject="Figur Hund"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-hund-1200.webp" alt="A beagle with floppy ears and friendly eyes" data-source="client" data-subject="Figur Hund" srcset="../img/tier-hund-360.webp 360w, ../img/tier-hund-480.webp 480w, ../img/tier-hund-700.webp 700w, ../img/tier-hund-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 300px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-3">
-          <h3><a href="mole/">Mole video: How does it live underground?</a></h3>
+          <h3><a href="mole/">Mole: How Does It Live Underground?</a></h3>
           <p>Tunnels, molehills and nest, what it eats and how it gets around without good eyesight.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-maulwurf-1200.jpg" srcset="../img/tier-maulwurf-600.jpg 600w, ../img/tier-maulwurf-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 300px" alt="A mole with black fur and pink digging hands" loading="lazy" data-source="client" data-subject="Figur Maulwurf"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-maulwurf-1200.webp" alt="A mole with black fur and pink digging hands" data-source="client" data-subject="Figur Maulwurf" srcset="../img/tier-maulwurf-360.webp 360w, ../img/tier-maulwurf-480.webp 480w, ../img/tier-maulwurf-700.webp 700w, ../img/tier-maulwurf-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 300px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-3">
           <h3><a href="ant/">Ant: Why Is It So Strong?</a></h3>
           <p>Why ants are so strong, how they milk aphids and lay scent trails.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-ameise-1200.jpg" srcset="../img/tier-ameise-600.jpg 600w, ../img/tier-ameise-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 300px" alt="An ant with a dark body, big eyes and long antennae" loading="lazy" data-source="client" data-subject="Figur Ameise"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-ameise-1200.webp" alt="An ant with a dark body, big eyes and long antennae" data-source="client" data-subject="Figur Ameise" srcset="../img/tier-ameise-360.webp 360w, ../img/tier-ameise-480.webp 480w, ../img/tier-ameise-700.webp 700w, ../img/tier-ameise-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 300px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-4">
-          <h3><a href="fox/">Fox video: How does it find food?</a></h3>
+          <h3><a href="fox/">Fox: How Does It Find Food?</a></h3>
           <p>How it hears mice even under the snow, when it is out and about and where it sleeps.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-fuchs-1200.jpg" srcset="../img/tier-fuchs-600.jpg 600w, ../img/tier-fuchs-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 410px" alt="A fox with russet fur and big ears" loading="lazy" data-source="client" data-subject="Figur Fuchs"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-fuchs-1200.webp" alt="A fox with russet fur and big ears" data-source="client" data-subject="Figur Fuchs" srcset="../img/tier-fuchs-360.webp 360w, ../img/tier-fuchs-480.webp 480w, ../img/tier-fuchs-700.webp 700w, ../img/tier-fuchs-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 410px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-4">
           <h3><a href="hedgehog/">Hedgehog: How Do Spines Protect It?</a></h3>
           <p>How the spines protect, what a hedgehog eats at night and how it sleeps through winter.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-igel-1200.jpg" srcset="../img/tier-igel-600.jpg 600w, ../img/tier-igel-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 410px" alt="A hedgehog with a brown face and pale spines" loading="lazy" data-source="client" data-subject="Figur Igel"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-igel-1200.webp" alt="A hedgehog with a brown face and pale spines" data-source="client" data-subject="Figur Igel" srcset="../img/tier-igel-360.webp 360w, ../img/tier-igel-480.webp 480w, ../img/tier-igel-700.webp 700w, ../img/tier-igel-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 410px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-4">
           <h3><a href="squirrel/">Squirrel: How Does It Survive Winter?</a></h3>
           <p>Hiding food, climbing head first, resting in the drey: the squirrel in winter.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-eichhoernchen-1200.jpg" srcset="../img/tier-eichhoernchen-600.jpg 600w, ../img/tier-eichhoernchen-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 410px" alt="A red squirrel with russet fur, ear tufts and a bushy tail" loading="lazy" data-source="client" data-subject="Figur Eichhoernchen"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-eichhoernchen-1200.webp" alt="A red squirrel with russet fur, ear tufts and a bushy tail" data-source="client" data-subject="Figur Eichhoernchen" srcset="../img/tier-eichhoernchen-360.webp 360w, ../img/tier-eichhoernchen-480.webp 480w, ../img/tier-eichhoernchen-700.webp 700w, ../img/tier-eichhoernchen-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 410px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-4">
           <h3><a href="owl/">Barn Owl: Why Is It So Quiet?</a></h3>
           <p>Why the barn owl flies almost silently and can catch a mouse by ear, even in the dark.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-eule-1200.jpg" srcset="../img/tier-eule-600.jpg 600w, ../img/tier-eule-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 410px" alt="A barn owl with a pale heart-shaped face and golden-brown plumage" loading="lazy" data-source="client" data-subject="Figur Eule"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-eule-1200.webp" alt="A barn owl with a pale heart-shaped face and golden-brown plumage" data-source="client" data-subject="Figur Eule" srcset="../img/tier-eule-360.webp 360w, ../img/tier-eule-480.webp 480w, ../img/tier-eule-700.webp 700w, ../img/tier-eule-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 410px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-4">
-          <h3><a href="bat/">Bat: How Does It Find Its Way?</a></h3>
-          <p>How a bat uses calls and echoes to find its way and its prey in the dark.</p>
+          <h3><a href="lion/">Lion: Why Does It Have a Mane?</a></h3>
+          <p>What the mane is probably for, why lions roar and how long they rest each day.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-fledermaus-1200.jpg" srcset="../img/tier-fledermaus-600.jpg 600w, ../img/tier-fledermaus-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 410px" alt="A bat with brown fur and folded wings" loading="lazy" data-source="client" data-subject="Figur Fledermaus"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-loewe-1200.webp" alt="A lion with a thick reddish-brown mane" data-source="client" data-subject="Figur Loewe" srcset="../img/tier-loewe-360.webp 360w, ../img/tier-loewe-480.webp 480w, ../img/tier-loewe-700.webp 700w, ../img/tier-loewe-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 410px" width="1200" height="675" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-4">
           <h3><a href="penguin/">Emperor Penguin: Why Does It Waddle?</a></h3>
           <p>Why the emperor penguin waddles, slides on its belly and is so fast in the water.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-pinguin-1200.jpg" srcset="../img/tier-pinguin-600.jpg 600w, ../img/tier-pinguin-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 410px" alt="An emperor penguin with a black head and yellow patches on its neck" loading="lazy" data-source="client" data-subject="Figur Pinguin"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-pinguin-1200.webp" alt="An emperor penguin with a black head and yellow patches on its neck" data-source="client" data-subject="Figur Pinguin" srcset="../img/tier-pinguin-360.webp 360w, ../img/tier-pinguin-480.webp 480w, ../img/tier-pinguin-700.webp 700w, ../img/tier-pinguin-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 410px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
+      </div>
+    </div>
+  </section>
+  <section class="section grow" id="fragen" style="--h: 2" aria-labelledby="fragen-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="fragen-h">Kids’ questions about animals, answered briefly</h2>
+      </div>
+      <p class="t-lead">Children often ask these questions. The answers come from the checked facts on our episode pages, where you can read more and find the sources.</p>
+      <div class="grid fragen">
+        <div class="frage span-6"><h3>How do bees make honey?</h3><p>Foraging bees bring nectar to the hive. There the bees pass it on, add enzymes and let water evaporate until it has turned into honey that keeps.</p><a class="frage__mehr" href="bee/#t-honig">More about the honeybee</a></div>
+        <div class="frage span-6"><h3>Do dogs only see in black and white?</h3><p>No. Dogs can tell blue and yellow apart well. Red and green, however, look very similar to them.</p><a class="frage__mehr" href="dog/#t-sehen">More about dogs</a></div>
+        <div class="frage span-6"><h3>Are moles blind?</h3><p>Not completely, but their eyesight is very poor. In their tunnels they rely on whiskers, hearing and smell.</p><a class="frage__mehr" href="mole/#t-sinne">More about moles</a></div>
+        <div class="frage span-6"><h3>Why are ants so strong?</h3><p>Because they are so small. In small animals the muscles are powerful in relation to body weight. Some ants carry about six times their own weight.</p><a class="frage__mehr" href="ant/#t-staerke">More about ants</a></div>
+        <div class="frage span-6"><h3>How do foxes find mice under the snow?</h3><p>They hear them. The fox stands still, listens, tilts its head and then pounces on a mouse it cannot even see.</p><a class="frage__mehr" href="fox/#t-nahrung">More about foxes</a></div>
+        <div class="frage span-6"><h3>Why do hedgehogs roll up?</h3><p>To protect themselves. Their spines then stick out on all sides, and most enemies cannot get at them.</p><a class="frage__mehr" href="hedgehog/#t-stacheln">More about hedgehogs</a></div>
+        <div class="frage span-6"><h3>Do squirrels hibernate?</h3><p>Red squirrels do not. In winter they rest in their nest but come out for a few hours to eat. They also live on the food they have hidden.</p><a class="frage__mehr" href="squirrel/#t-winter">More about red squirrels</a></div>
+        <div class="frage span-6"><h3>Why do barn owls fly so quietly?</h3><p>Their feathers are soft, and the rear edge of the wing feathers has a fine fringe. It dampens the sound of flight.</p><a class="frage__mehr" href="owl/#t-leise">More about barn owls</a></div>
+        <div class="frage span-6"><h3>Why do lions have manes?</h3><p>It is not fully settled. Researchers suspect that the mane shows other lions how strong and healthy a male is.</p><a class="frage__mehr" href="lion/#t-maehne">More about lions</a></div>
+        <div class="frage span-6"><h3>Why do penguins waddle?</h3><p>Because of their short legs. On the ice the emperor penguin takes small steps and sways. In the water it is about four to five times as fast.</p><a class="frage__mehr" href="penguin/#t-watscheln">More about emperor penguins</a></div>
       </div>
     </div>
   </section>
 
 
   <section class="section statement grow" id="aussage" data-moment="word-highlight" aria-label="Our promise">
-    <picture class="layer" aria-hidden="true"><img src="../img/folge-biene-i-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Biene Stock Wiese"></picture>
+    <picture class="layer" aria-hidden="true"><img src="../img/folge-biene-i-1376.webp" alt="" data-source="client" data-subject="Szene Biene 15" srcset="../img/folge-biene-i-360.webp 360w, ../img/folge-biene-i-480.webp 480w, ../img/folge-biene-i-700.webp 700w, ../img/folge-biene-i-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap">
       <p class="mo-wh__text" role="group">What isn’t backed up stays out of the episode. Behind every statement stands a <strong>source</strong> to read up on.</p>
     </div>
@@ -330,17 +361,17 @@
           <li class="mo-pc__step">
             <h3>1. Midday: the fox rests</h3>
             <p>To rest, the red fox seeks out sheltered spots, which it often changes.<br><a class="link" href="fox/#t-tagesablauf">When the fox is out and about</a></p>
-            <figure class="mo-pc__visual"><img src="../img/landschaft-sommer-1376.jpg" srcset="../img/landschaft-sommer-800.jpg 800w, ../img/landschaft-sommer-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 50vw" loading="lazy" alt="A summer meadow in bright midday light" width="1376" height="768" data-source="client" data-subject="Kanal-Landschaft Sommer, Mittag"></figure>
+            <figure class="mo-pc__visual"><img src="../img/landschaft-sommer-1376.webp" alt="A summer meadow in bright midday light" data-source="client" data-subject="Kanal-Landschaft Sommer, Mittag" srcset="../img/landschaft-sommer-360.webp 360w, ../img/landschaft-sommer-480.webp 480w, ../img/landschaft-sommer-700.webp 700w, ../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 80vw, (max-width: 1023px) 60vw, 1280px" width="1376" height="768" loading="lazy" decoding="async"></figure>
           </li>
           <li class="mo-pc__step">
             <h3>2. Evening: the fox becomes active</h3>
             <p>At dusk the fox becomes active. It also sees well in low light.<br><a class="link" href="fox/#t-tagesablauf">Where it rests and when it hunts</a></p>
-            <figure class="mo-pc__visual"><img src="../img/landschaft-herbst-1376.jpg" srcset="../img/landschaft-herbst-800.jpg 800w, ../img/landschaft-herbst-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 50vw" loading="lazy" alt="The same meadow in autumn evening light" width="1376" height="768" data-source="client" data-subject="Kanal-Landschaft Herbst, Abend"></figure>
+            <figure class="mo-pc__visual"><img src="../img/landschaft-herbst-1376.webp" alt="The same meadow in autumn evening light" data-source="client" data-subject="Kanal-Landschaft Herbst, Abend" srcset="../img/landschaft-herbst-360.webp 360w, ../img/landschaft-herbst-480.webp 480w, ../img/landschaft-herbst-700.webp 700w, ../img/landschaft-herbst-1376.webp 1376w" sizes="(max-width: 767px) 80vw, (max-width: 1023px) 60vw, 1280px" width="1376" height="768" loading="lazy" decoding="async"></figure>
           </li>
           <li class="mo-pc__step">
             <h3>3. Night: the fox listens</h3>
             <p>When hunting mice the fox listens, tilts its head and pounces, even on prey under the snow. It finds it mainly by hearing.<br><a class="link" href="fox/#t-nahrung">How the fox finds its food</a></p>
-            <figure class="mo-pc__visual"><img src="../img/landschaft-winter-1376.jpg" srcset="../img/landschaft-winter-800.jpg 800w, ../img/landschaft-winter-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 50vw" loading="lazy" alt="The same meadow in winter at the blue hour, the pond frozen over" width="1376" height="768" data-source="client" data-subject="Kanal-Landschaft Winter, blaue Stunde"></figure>
+            <figure class="mo-pc__visual"><img src="../img/landschaft-winter-1376.webp" alt="The same meadow in winter at the blue hour, the pond frozen over" data-source="client" data-subject="Kanal-Landschaft Winter, blaue Stunde" srcset="../img/landschaft-winter-360.webp 360w, ../img/landschaft-winter-480.webp 480w, ../img/landschaft-winter-700.webp 700w, ../img/landschaft-winter-1376.webp 1376w" sizes="(max-width: 767px) 80vw, (max-width: 1023px) 60vw, 1280px" width="1376" height="768" loading="lazy" decoding="async"></figure>
           </li>
         </ol>
       </div>
@@ -363,7 +394,7 @@
         </ul>
       </div>
       <div class="span-6 split-col">
-        <figure class="frame frame--photo m-zoom"><img class="frame__img" src="../img/folge-maulwurf-d-1376.jpg" alt="A mole in its tunnel underground, a root behind it" loading="lazy" data-source="client" data-subject="Szene Maulwurf Gang"></figure>
+        <figure class="frame frame--photo m-zoom"><img class="frame__img" src="../img/folge-maulwurf-kopf-1376.webp" alt="A mole in its tunnel underground, a root behind it" data-source="client" data-subject="Szene Maulwurf Gang" srcset="../img/folge-maulwurf-kopf-360.webp 360w, ../img/folge-maulwurf-kopf-480.webp 480w, ../img/folge-maulwurf-kopf-700.webp 700w, ../img/folge-maulwurf-kopf-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
         <div class="wer">
           <h3>Who makes the videos?</h3>
           <p>“A Day in an Animal’s Life” is a channel by Ronald Markworth. More from him at <a href="https://roncartoons.de/">roncartoons.de</a>. An episode goes online only after he has approved it.</p>
@@ -385,7 +416,7 @@
         </ul>
       </div>
       <div class="span-6 start-7">
-        <figure class="kanal__bild"><img src="../img/fuchs-800.jpg" srcset="../img/fuchs-400.jpg 400w, ../img/fuchs-800.jpg 800w" sizes="(max-width: 1023px) 100vw, 628px" alt="A fox looking friendly into the camera" loading="lazy" data-source="client" data-subject="Channel mascot fox"></figure>
+        <figure class="kanal__bild"><img src="../img/fuchs-800.webp" alt="A fox looking friendly into the camera" data-source="client" data-subject="Channel mascot fox" srcset="../img/fuchs-360.webp 360w, ../img/fuchs-480.webp 480w, ../img/fuchs-700.webp 700w, ../img/fuchs-800.webp 800w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 628px" width="800" height="800" loading="lazy" decoding="async"></figure>
       </div>
     </div>
   </section>

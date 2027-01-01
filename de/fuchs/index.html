@@ -39,6 +39,8 @@
 <link rel="stylesheet" href="../../assets/motion/motion.css">
 <link rel="stylesheet" href="../../assets/layout/layout.css">
 <style>
+  :where(img[width][height]) { height: auto; }
+  @media (min-width: 768px) and (max-width: 1366px) { .nav__link, .nav__logo, footer a, a.rows__value { min-height: 44px; } .nav__link, .nav__logo, footer a, a.rows__value { display: inline-flex; align-items: center; } }
 /* Schrift selbst gehostet (kein Aufruf bei Google): Figtree für Text und Titel, Lizenz in fonts/LIZENZ.txt */
 @font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url(../../fonts/figtree-latin.woff2) format("woff2"); }
 :root {
@@ -59,7 +61,7 @@
 <link rel="modulepreload" href="../../assets/moments/moments.js">
 <link rel="modulepreload" href="../../assets/moments/lib.js">
 <link rel="modulepreload" href="../../assets/moments/word-highlight/moment.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/de/fuchs/","url":"https://eintagimlebendertiere.de/de/fuchs/","name":"Fuchs: Wie findet er sein Futter? Einfach erklärt","description":"Wie findet ein Fuchs sein Futter? Geprüfte Fakten zum Rotfuchs mit Quellen und Antworten auf häufige Fragen, zur Folge „Ein Tag im Leben eines Fuchses“.","inLanguage":"de","isPartOf":{"@type":"WebSite","name":"Ein Tag im Leben der Tiere","url":"https://eintagimlebendertiere.de/de/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-fuchs-v2-de.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://eintagimlebendertiere.de/de/"},{"@type":"ListItem","position":2,"name":"Folgen","item":"https://eintagimlebendertiere.de/de/#folgen"},{"@type":"ListItem","position":3,"name":"Ein Tag im Leben eines Fuchses","item":"https://eintagimlebendertiere.de/de/fuchs/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie findet ein Fuchs eine Maus, die er gar nicht sieht?","acceptedAnswer":{"@type":"Answer","text":"Hauptsächlich über das Gehör: Er lauscht, neigt den Kopf und springt dann los. Seine Ohren kann er dabei in fast alle Richtungen drehen. So erwischt er Mäuse auch im hohen Gras oder unter Schnee."}},{"@type":"Question","name":"Was frisst ein Fuchs?","acceptedAnswer":{"@type":"Answer","text":"Im Wald und auf dem Feld vor allem Mäuse, besonders Wühlmäuse. Er ist aber ein Allesfresser und nimmt, was leicht zu bekommen ist, etwa Regenwürmer, Insekten, Aas, Beeren oder Vogeleier."}},{"@type":"Question","name":"Was fressen Füchse in der Stadt?","acceptedAnswer":{"@type":"Answer","text":"Vieles stammt vom Menschen, in Berlin etwa die Hälfte: Abfälle, Kompost und Futter, das für Katzen oder Igel gedacht war. Stadtfüchse sammeln mehr, als sie jagen."}},{"@type":"Question","name":"Ist der Fuchs nachtaktiv?","acceptedAnswer":{"@type":"Answer","text":"Meistens ja, besonders in der Dämmerung und nachts. Hat er im Frühjahr Junge im Bau, ist er oft auch tagsüber zu sehen, und in der Stadt wird er gelegentlich am Tag gesichtet."}},{"@type":"Question","name":"Wo schläft ein Fuchs?","acceptedAnswer":{"@type":"Answer","text":"Meist draußen an geschützten Stellen, im Sommer und Herbst oft in Hecken oder Feldern. Im Winter und Frühjahr nutzt er den Bau; in Siedlungen ruht er auch unter Schuppen oder Gartenhäusern."}},{"@type":"Question","name":"Wann hört man Füchse bellen oder schreien?","acceptedAnswer":{"@type":"Answer","text":"Vor allem in der Paarungszeit, der Ranzzeit, grob von Dezember bis Februar. Dann hört man sie bellen und heiser schreien."}},{"@type":"Question","name":"Wer baut den Fuchsbau?","acceptedAnswer":{"@type":"Answer","text":"Oft zieht der Fuchs in einen Bau von Dachs oder Kaninchen und erweitert ihn, manchmal gräbt er selbst. Ein großer Bau hat mehrere Fluchtröhren nach draußen."}},{"@type":"Question","name":"Leben Füchse allein oder in Familien?","acceptedAnswer":{"@type":"Answer","text":"Beides: Ein Fuchs kann allein, als Paar oder in einer Familiengruppe leben, meist aus Eltern und Jungen des Jahres. Auf Futtersuche sind Füchse meist allein unterwegs."}},{"@type":"Question","name":"Sollte man Füchse füttern?","acceptedAnswer":{"@type":"Answer","text":"Besser nicht. Gefütterte Füchse können ihre Scheu vor Menschen verlieren; ohne Futter vom Menschen bleiben sie vorsichtig."}},{"@type":"Question","name":"Wie groß und wie schwer wird ein Fuchs?","acceptedAnswer":{"@type":"Answer","text":"An den Schultern ist er etwa 40 cm hoch, manche bis zu 50 cm. Erwachsene wiegen meist etwa 5 bis 7 kg; das hängt auch von Region, Geschlecht und Jahreszeit ab."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/de/fuchs/","url":"https://eintagimlebendertiere.de/de/fuchs/","name":"Fuchs: Wie findet er sein Futter? Einfach erklärt","description":"Wie findet ein Fuchs sein Futter? Geprüfte Fakten zum Rotfuchs mit Quellen und Antworten auf häufige Fragen, zur Folge „Ein Tag im Leben eines Fuchses“.","inLanguage":"de","isPartOf":{"@type":"WebSite","name":"Ein Tag im Leben der Tiere","url":"https://eintagimlebendertiere.de/de/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-fuchs-v2-de.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://eintagimlebendertiere.de/de/"},{"@type":"ListItem","position":2,"name":"Folgen","item":"https://eintagimlebendertiere.de/de/#folgen"},{"@type":"ListItem","position":3,"name":"Ein Tag im Leben eines Fuchses","item":"https://eintagimlebendertiere.de/de/fuchs/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie findet ein Fuchs eine Maus, die er gar nicht sieht?","acceptedAnswer":{"@type":"Answer","text":"Hauptsächlich über das Gehör: Er lauscht, neigt den Kopf und springt dann los. Seine Ohren kann er dabei in fast alle Richtungen drehen. So erwischt er Mäuse auch im hohen Gras oder unter Schnee."}},{"@type":"Question","name":"Was frisst ein Fuchs?","acceptedAnswer":{"@type":"Answer","text":"Im Wald und auf dem Feld vor allem Mäuse, besonders Wühlmäuse. Er ist aber ein Allesfresser und nimmt, was leicht zu bekommen ist, etwa Regenwürmer, Insekten, Aas, Beeren oder Vogeleier."}},{"@type":"Question","name":"Was fressen Füchse in der Stadt?","acceptedAnswer":{"@type":"Answer","text":"Vieles stammt vom Menschen, in Berlin etwa die Hälfte: Abfälle, Kompost und Futter, das für Katzen oder Igel gedacht war. Stadtfüchse sammeln mehr, als sie jagen."}},{"@type":"Question","name":"Ist der Fuchs nachtaktiv?","acceptedAnswer":{"@type":"Answer","text":"Meistens ja, besonders in der Dämmerung und nachts. Hat er im Frühjahr Junge im Bau, ist er oft auch tagsüber zu sehen, und in der Stadt wird er gelegentlich am Tag gesichtet."}},{"@type":"Question","name":"Wo schläft ein Fuchs?","acceptedAnswer":{"@type":"Answer","text":"Meist draußen an geschützten Stellen, im Sommer und Herbst oft in Hecken oder Feldern. Im Winter und Frühjahr nutzt er den Bau; in Siedlungen ruht er auch unter Schuppen oder Gartenhäusern."}},{"@type":"Question","name":"Wann hört man Füchse bellen oder schreien?","acceptedAnswer":{"@type":"Answer","text":"Vor allem in der Paarungszeit, der Ranzzeit, grob von Dezember bis Februar. Dann hört man sie bellen und heiser schreien."}},{"@type":"Question","name":"Wer baut den Fuchsbau?","acceptedAnswer":{"@type":"Answer","text":"Oft zieht der Fuchs in einen Bau von Dachs oder Kaninchen und erweitert ihn, manchmal gräbt er selbst. Ein großer Bau hat mehrere Fluchtröhren nach draußen."}},{"@type":"Question","name":"Leben Füchse allein oder in Familien?","acceptedAnswer":{"@type":"Answer","text":"Beides: Ein Fuchs kann allein, als Paar oder in einer Familiengruppe leben, meist aus Eltern und Jungen des Jahres. Auf Futtersuche sind Füchse meist allein unterwegs."}},{"@type":"Question","name":"Sollte man Füchse füttern?","acceptedAnswer":{"@type":"Answer","text":"Besser nicht. Gefütterte Füchse können ihre Scheu vor Menschen verlieren; ohne Futter vom Menschen bleiben sie vorsichtig."}},{"@type":"Question","name":"Wie groß und wie schwer wird ein Fuchs?","acceptedAnswer":{"@type":"Answer","text":"An den Schultern ist er etwa 40 cm hoch, manche bis zu 50 cm. Erwachsene wiegen meist etwa 5 bis 7 kg; das hängt auch von Region, Geschlecht und Jahreszeit ab."}},{"@type":"Question","name":"Wie gut hört ein Fuchs?","acceptedAnswer":{"@type":"Answer","text":"Sehr genau. Er dreht seine großen Ohren in fast alle Richtungen und kann so orten, woher ein Geräusch kommt."}},{"@type":"Question","name":"Wie lang ist der Schwanz eines Fuchses?","acceptedAnswer":{"@type":"Answer","text":"Im Schnitt etwa 40 cm. In Mitteleuropa hat der buschige Schwanz meist eine weiße Spitze."}}]}]}</script>
 <style>
   .nav__logo img { display: block; height: 28px; width: auto; }
   @media (max-width: 420px) { .nav__logo img { height: 22px; } }
@@ -144,13 +146,15 @@
   .band--frei > picture.layer img { object-position: var(--ox, 50%) 50%; }
   html body main > section.band--frei.band--rechts:not(#q) > .wrap { display: flex; flex-direction: column; align-items: flex-end; }
   @media (min-width: 1024px) { html body main > section.band--frei.band--unten:not(#q) { align-items: flex-end; } html body main > section.band--frei.band--unten:not(#q) > .wrap { align-self: flex-end; margin-bottom: var(--s-6); } }
+  /* Maulwurf sitzt mittig: Karte links, Bild nach rechts vergroessert, damit sie Kopf und Koerper frei laesst */
+  @media (min-width: 1024px) { .hero__bg img[src*="folge-maulwurf-kopf"] { scale: 1.3; transform-origin: 0% 60%; } }
   .band--frei .band__karte { max-width: min(46%, 640px); padding: var(--s-5) var(--s-6); border-radius: var(--s-3); background: rgba(14,11,7,.8); margin-top: var(--s-7); }
   html body main > section.band--frei:not(#q) .mo-wh__text { font-size: clamp(26px, 3.1vw, 46px); max-width: none; }
   .band--frei .fact__src { margin-top: var(--s-3); }
   @media (min-width: 1024px) { html body main > section.band--frei.band--breit:not(#q) .band__karte { max-width: 74%; margin-top: var(--s-2); } }
   @media (max-width: 1023px) {
     html body main > section.band--frei:not(#q) { display: flex; flex-direction: column; align-items: stretch; background: #17130d; padding-block: 0; }
-    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: 62svh; }
+    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: var(--hh, 62svh); }
     .band--frei > picture.layer img { object-position: var(--oxh, 50%) 50%; }
     html body main > section.band--frei.band--rechts:not(#q) > .wrap { flex-direction: row; align-items: center; }
     html body main > section#antwort.band--frei:not(#q) > .wrap { margin-top: 0; }
@@ -196,9 +200,6 @@
     .tafel--bild .tafel__liste { margin-top: 88px; row-gap: 88px; }
     .tafel--bild .tafel__liste p:not(.fact__src) { font-size: clamp(22px, 2.35vw, 38px); }
   }
-  /* Fuchs: Streifenbild ganz zeigen, auf Schwarz (Nutzer 2026-12-12) */
-  .frame--schwarz { background: #000; }
-  .frame--schwarz .frame__img { object-fit: contain; }
   @media (min-width: 768px) { .tafel > .wrap { padding-top: 56px; } }
   .tafel :is(h2, p) { color: #fff; }
   .tafel__liste { list-style: none; margin: var(--s-5) 0 0; padding: 0; row-gap: var(--s-5); align-content: space-around; counter-reset: tafel; }
@@ -276,7 +277,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Zum Inhalt</a>
-    <a class="nav__logo" href="../"><img src="../../img/logo-de.png" alt="Ein Tag im Leben der Tiere" width="252" height="28"></a>
+    <a class="nav__logo" href="../"><img src="../../img/logo-de-500.webp" alt="Ein Tag im Leben der Tiere" srcset="../../img/logo-de-252.webp 252w, ../../img/logo-de-500.webp 500w" sizes="252px" width="252" height="28"></a>
     <nav class="nav__links" aria-label="Hauptmenü">
       <div class="nav__item"><a class="nav__link" href="../#eltern">Für Eltern</a></div>
       <div class="nav__item">
@@ -296,11 +297,11 @@
               <a href="../igel/">Der Igel<span>Wie schützen ihn die Stacheln?</span></a>
               <a href="../eichhoernchen/">Das Eichhörnchen<span>Wie überwintert es?</span></a>
               <a href="../eule/">Die Schleiereule<span>Warum ist sie so leise?</span></a>
-              <a href="../fledermaus/">Die Fledermaus<span>Wie findet sie den Weg?</span></a>
+              <a href="../loewe/">Der Löwe<span>Warum hat er eine Mähne?</span></a>
               <a href="../pinguin/">Der Kaiserpinguin<span>Warum watschelt er?</span></a>
             </div>
             <a class="menu-card span-3 start-10" href="../#tag">
-              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-800.jpg" loading="lazy" alt="Eine Sommerwiese mit einem großen Baum" data-source="client" data-subject="Kanal-Landschaft Sommer"></div>
+              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-1376.webp" alt="Eine Sommerwiese mit einem großen Baum" data-source="client" data-subject="Kanal-Landschaft Sommer" srcset="../../img/landschaft-sommer-360.webp 360w, ../../img/landschaft-sommer-480.webp 480w, ../../img/landschaft-sommer-700.webp 700w, ../../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 400px" width="1376" height="768" loading="lazy" decoding="async"></div>
               <span class="t-card">Ein ganzer Tag</span>
               <span class="t-small muted">So läuft eine Folge ab</span>
             </a>
@@ -323,11 +324,11 @@
 
 <main id="top">
   <section class="hero hero--photo" data-enter data-calm="left" aria-labelledby="hero-h">
-    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-fuchs-kopf-1376.jpg" srcset="../../img/folge-fuchs-kopf-700.jpg 700w, ../../img/folge-fuchs-kopf-1376.jpg 1376w" sizes="(max-width: 639px) 1200px, 100vw" alt="Ein Fuchs schaut im Schnee in die Kamera, hinter ihm geht die Sonne unter" fetchpriority="high" data-source="client" data-subject="Szene Fuchs Abend" style="--ly-pos: 50% 50%; --ly-pos-phone: 68% 50%"></picture>
+    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-fuchs-kopf-1376.webp" alt="Ein Fuchs schaut im Schnee in die Kamera, hinter ihm geht die Sonne unter" fetchpriority="high" data-source="client" data-subject="Szene Fuchs 13" style="--ly-pos: 50% 50%; --ly-pos-phone: 100% 50%" srcset="../../img/folge-fuchs-kopf-360.webp 360w, ../../img/folge-fuchs-kopf-480.webp 480w, ../../img/folge-fuchs-kopf-700.webp 700w, ../../img/folge-fuchs-kopf-1376.webp 1376w" sizes="(max-width: 767px) 120vw, 100vw" width="1376" height="768"></picture>
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Fuchs: Wie findet er sein Futter?</h1>
-        <div class="folge"><div class="folge__bild"><img src="../../img/titel-fuchs-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben eines Fuchses“" width="960" height="540"></div><div class="folge__bald"><strong>Folge kommt bald</strong><a class="btn btn--primary" href="https://www.youtube.com/@EinTagImLebenDerTiere?sub_confirmation=1">Kanal abonnieren</a></div></div>
+        <div class="folge" data-ab="2027-01-11T15:00:00+01:00"><div class="folge__bild"><img src="../../img/titel-fuchs-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben eines Fuchses“" srcset="../../img/titel-fuchs-de-v2-480.jpg 480w, ../../img/titel-fuchs-de-v2.jpg 960w" sizes="(max-width: 767px) 88vw, 480px" width="960" height="540"></div><div class="folge__bald"><strong>Ab 11. Januar auf YouTube</strong><a class="btn btn--primary" href="https://www.youtube.com/@EinTagImLebenDerTiere?sub_confirmation=1">Kanal abonnieren</a></div><template><a class="folge__bild" href="https://www.youtube.com/watch?v=bt1QPTxbDXs" aria-label="„Ein Tag im Leben eines Fuchses“ auf YouTube ansehen (3:43)"><img src="../../img/titel-fuchs-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben eines Fuchses“" srcset="../../img/titel-fuchs-de-v2-480.jpg 480w, ../../img/titel-fuchs-de-v2.jpg 960w" sizes="(max-width: 767px) 88vw, 480px" width="960" height="540" loading="lazy" decoding="async"><span class="folge__badge" aria-hidden="true">▶ 3:43</span></a><p class="folge__zeile"><a href="https://www.youtube.com/watch?v=bt1QPTxbDXs">„Ein Tag im Leben eines Fuchses“ auf YouTube ansehen</a> <a href="https://www.youtube.com/@EinTagImLebenDerTiere?sub_confirmation=1">Kanal abonnieren</a></p></template></div>
         <p class="hero__lead">Die Folge „Ein Tag im Leben eines Fuchses“ dauert etwa 3 Minuten. Hier können Eltern die Fakten dazu nachlesen, mit Quellen.</p>
       </div>
     </div></div>
@@ -346,21 +347,21 @@
           <li><span class="rows__name">Wie geprüft</span><p>Zu jeder Aussage gibt es eine Quelle. Was wir nicht belegen können, lassen wir weg.</p></li>
         </ul>
       </div>
-      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-fuchs-frage-1376.jpg" srcset="../../img/folge-fuchs-frage-700.jpg 700w, ../../img/folge-fuchs-frage-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Ein Fuchs beugt sich nachts im Schnee nach unten und lauscht" loading="lazy" data-source="client" data-subject="Szene Fuchs lauscht"></figure>
+      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-fuchs-frage-1376.webp" alt="Ein Fuchs beugt sich nachts im Schnee nach unten und lauscht" data-source="client" data-subject="Szene Fuchs 26" srcset="../../img/folge-fuchs-frage-360.webp 360w, ../../img/folge-fuchs-frage-480.webp 480w, ../../img/folge-fuchs-frage-700.webp 700w, ../../img/folge-fuchs-frage-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section statement grow band--frei band--rechts" id="antwort" data-moment="word-highlight" style="--ox:50%;--oxh:26%" aria-label="Die Antwort in einem Satz">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-fuchs-b-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Fuchs Wiese"></picture>
+  <section class="section statement grow band--frei band--rechts" id="antwort" data-moment="word-highlight" style="--ox:25%;--oxh:14%" aria-label="Die Antwort in einem Satz">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-fuchs-b-1376.webp" alt="" data-source="client" data-subject="Szene Fuchs 11" srcset="../../img/folge-fuchs-b-360.webp 360w, ../../img/folge-fuchs-b-480.webp 480w, ../../img/folge-fuchs-b-700.webp 700w, ../../img/folge-fuchs-b-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Der Fuchs lauscht, neigt den Kopf und springt. So findet er eine <strong>Maus</strong>, die er gar nicht sehen kann, sogar unter dem Schnee.</p></div>
     </div>
   </section>
 
-  <section class="section grow tafel tafel--bild" id="tafel" aria-labelledby="tafel-h" style="--h:2;--hm:2;--ox:84%">
+  <section class="section grow tafel tafel--bild" id="tafel" aria-labelledby="tafel-h" style="--h:2;--hm:2;--ox:98%">
     <div class="wrap">
       <div class="section-head"><h2 id="tafel-h">Das Erstaunlichste über den Fuchs</h2></div>
-      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-fuchs-faq-1376.jpg" srcset="../../img/folge-fuchs-faq-700.jpg 700w, ../../img/folge-fuchs-faq-1376.jpg 1376w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" alt="Ein Fuchs steht nachts im Schnee vor dem Vollmond" loading="lazy" data-source="client" data-subject="Szene Fuchs Mond"></figure>
+      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-fuchs-faq-1376.webp" alt="Ein Fuchs steht nachts auf einem Schneehügel vor dem Vollmond" data-source="client" data-subject="Szene Fuchs 31" srcset="../../img/folge-fuchs-faq-360.webp 360w, ../../img/folge-fuchs-faq-480.webp 480w, ../../img/folge-fuchs-faq-700.webp 700w, ../../img/folge-fuchs-faq-1376.webp 1376w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <ol class="tafel__liste grid fill">
         <li class="span-4"><p>Der Fuchs hört Mäuse unter dem Schnee und springt zu, ohne sie zu sehen.</p><p class="fact__src">Quellen: <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Quelle 3">3</a></p></li>
         <li class="span-4"><p>Seine großen Ohren kann er in fast alle Richtungen drehen.</p><p class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a></p></li>
@@ -372,7 +373,7 @@
     </div>
   </section>
 
-  <section class="section grow theme tint theme--pic" id="t-nahrung" aria-labelledby="t-nahrung-h" style="--h:2;--hm:2;--fz:1.18;--sp:1.0;--fp:15.6px;--band:#275031;--band-ink:#F6F1E4">
+  <section class="section grow theme tint theme--pic" id="t-nahrung" aria-labelledby="t-nahrung-h" style="--h:2;--hm:2;--fz:1.18;--sp:1.0;--fp:19.3px;--band:#275031;--band-ink:#F6F1E4">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head"><h2 id="t-nahrung-h">So findet der Fuchs sein Futter</h2></div>
@@ -386,15 +387,15 @@
           <details class="fact" open><summary><span>Futter in der Stadt</span></summary><p>In manchen Städten stammt etwa die Hälfte seiner Nahrung vom Menschen: Abfälle, Komposthaufen, Katzen- und Igelfutter oder Fallobst. Stadtfüchse sammeln mehr, als sie jagen.</p><p class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-fuchs-a-1376.jpg" srcset="../../img/folge-fuchs-a-700.jpg 700w, ../../img/folge-fuchs-a-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Ein Fuchs schläft eingerollt in seinem Bau unter der Erde" loading="lazy" data-source="client" data-subject="Szene Fuchs Bau"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-fuchs-a-1376.webp" alt="Ein Fuchs schnuppert nachts mit gesenktem Kopf im Schnee" data-source="client" data-subject="Szene Fuchs 22" srcset="../../img/folge-fuchs-a-360.webp 360w, ../../img/folge-fuchs-a-480.webp 480w, ../../img/folge-fuchs-a-700.webp 700w, ../../img/folge-fuchs-a-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-tagesablauf" aria-labelledby="t-tagesablauf-h" style="--h:2;--hm:2;--fz:1.2;--sp:1.5;--fp:53.8px;--ar:16 / 7">
+  <section class="section grow theme theme--wide" id="t-tagesablauf" aria-labelledby="t-tagesablauf-h" style="--h:2;--hm:2;--fz:1.2;--sp:1.5;--fp:47.9px;--ar:16 / 7;--arp:1.28 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-tagesablauf-h">Wann der Fuchs unterwegs ist und wo er ruht</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Der Rotfuchs ist vor allem in der Dämmerung und nachts unterwegs. Tagsüber ruht er an geschützten Stellen, die er oft wechselt. Hat er im Frühjahr Junge im Bau, sieht man ihn aber auch am Tag jagen.</p><p class="fact__src">Quellen: <a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom frame--schwarz"><img class="frame__img" src="../../img/folge-fuchs-c-1376.jpg" srcset="../../img/folge-fuchs-c-700.jpg 700w, ../../img/folge-fuchs-c-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Ein Fuchs senkt nachts im Schnee die Nase zum Boden, im Hintergrund der Mond" loading="lazy" data-source="client" data-subject="Szene Fuchs Nase"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-fuchs-c-1376.webp" alt="Ein Fuchs läuft in der Dämmerung am verschneiten Waldrand entlang" data-source="client" data-subject="Szene Fuchs 16" srcset="../../img/folge-fuchs-c-360.webp 360w, ../../img/folge-fuchs-c-480.webp 480w, ../../img/folge-fuchs-c-700.webp 700w, ../../img/folge-fuchs-c-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Dämmerung und Nacht</span></summary><p>Mit der Dämmerung zieht er los, und die Nacht hindurch ist er unterwegs. Auch bei wenig Licht sieht er gut.</p><p class="fact__src">Quellen: <a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a></p></details>
@@ -408,19 +409,19 @@
     </div>
   </section>
 
-  <section class="section statement grow band band--frei band--links" id="kern-1" data-moment="word-highlight" style="--bz:8.0;--ox:62%;--oxh:66%" aria-label="Ein Stadtfuchs kommt mit einem kleinen Revier aus: In Zürich sind es ungefähr 30–40 Hektar.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-fuchs-h-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Fuchs Stamm"></picture>
+  <section class="section statement grow band band--frei band--links" id="kern-1" data-moment="word-highlight" style="--bz:3.5;--ox:0%;--oxh:64%" aria-label="Ein Stadtfuchs kommt mit einem kleinen Revier aus: In Zürich sind es ungefähr 30–40 Hektar.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-fuchs-h-1376.webp" alt="" data-source="client" data-subject="Szene Fuchs 10" srcset="../../img/folge-fuchs-h-360.webp 360w, ../../img/folge-fuchs-h-480.webp 480w, ../../img/folge-fuchs-h-700.webp 700w, ../../img/folge-fuchs-h-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Ein Stadtfuchs kommt mit einem kleinen Revier aus: In Zürich sind es ungefähr 30–40 Hektar.</p>
       <p class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-zuhause" aria-labelledby="t-zuhause-h" style="--h:2;--hm:2;--fz:1.2;--sp:3.2;--fp:51.3px;--ar:1184 / 631">
+  <section class="section grow theme theme--wide" id="t-zuhause" aria-labelledby="t-zuhause-h" style="--h:2;--hm:2;--fz:1.2;--sp:3.2;--fp:49.8px;--ar:1184 / 631;--arp:1.53 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-zuhause-h">Bau, Revier und Lebensraum</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Rotfüchse leben im Wald, in offener Landschaft, in Dörfern und mitten in der Stadt. In der Stadt reicht ihnen ein kleines Revier, auf dem Land brauchen sie viel mehr Platz. Im Winter und Frühjahr gehört ein Bau mit mehreren Ausgängen dazu.</p><p class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></p></div><div class="span-6"><aside class="staunen"><span class="staunen__k">Erstaunlich</span><p>In Dörfern und Städten schlafen Füchse auch unter Gartenhäusern, Schuppen und Garagen oder in Holzstapeln.</p><p class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></p></aside></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-fuchs-d-1376.jpg" srcset="../../img/folge-fuchs-d-700.jpg 700w, ../../img/folge-fuchs-d-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Ein Fuchs schaut nachts im Schnee freundlich zur Seite" loading="lazy" data-source="client" data-subject="Szene Fuchs Seite"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-fuchs-d-1376.webp" alt="Ein Fuchs schläft zusammengerollt in seinem Bau unter der Erde" data-source="client" data-subject="Szene Fuchs 07" srcset="../../img/folge-fuchs-d-360.webp 360w, ../../img/folge-fuchs-d-480.webp 480w, ../../img/folge-fuchs-d-700.webp 700w, ../../img/folge-fuchs-d-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Reviergröße</span></summary><p>Ein Stadtfuchs kommt mit wenig Platz aus: meist mit weniger als 50 ha, in Zürich sind es etwa 30–40 ha. Auf dem Land braucht ein Fuchs 200–700 ha.</p><p class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a></p></details>
@@ -433,11 +434,11 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-zusammenleben" aria-labelledby="t-zusammenleben-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:54.7px;--ar:1184 / 656">
+  <section class="section grow theme theme--wide" id="t-zusammenleben" aria-labelledby="t-zusammenleben-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:47.7px;--ar:1184 / 656;--arp:1.28 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-zusammenleben-h">Fuchsfamilie und Menschen</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Der Rotfuchs ist anpassungsfähig: Er lebt allein, als Paar oder in einer Familie. In Dörfern und Städten ist er unser Nachbar. Eine Familie teilt sich oft ein Revier, auf Futtersuche geht aber meist jeder für sich.</p><p class="fact__src">Quellen: <a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></p></div><div class="span-6"><aside class="staunen"><span class="staunen__k">Erstaunlich</span><p>Füchse tragen manchmal Schuhe oder Gartenhandschuhe weg. Die Eltern bringen sie ihren Jungen als Spielzeug mit.</p><p class="fact__src">Quellen: <a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a></p></aside></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-fuchs-e-1376.jpg" srcset="../../img/folge-fuchs-e-700.jpg 700w, ../../img/folge-fuchs-e-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Ein Fuchs läuft nachts durch den Schnee an einer Straßenlaterne und Häusern vorbei" loading="lazy" data-source="client" data-subject="Szene Fuchs Siedlung"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-fuchs-e-1376.webp" alt="Ein Fuchs läuft nachts durch ein verschneites Dorf an Zaun und Mülltonnen vorbei" data-source="client" data-subject="Szene Fuchs 29" srcset="../../img/folge-fuchs-e-360.webp 360w, ../../img/folge-fuchs-e-480.webp 480w, ../../img/folge-fuchs-e-700.webp 700w, ../../img/folge-fuchs-e-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Eine Fuchsfamilie</span></summary><p>Eine Fuchsfamilie besteht meist aus den Eltern und den Jungen des Jahres. In der Stadt leben Füchse häufiger in Familien, auf dem Land eher allein oder zu zweit.</p><p class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></p></details>
@@ -450,19 +451,19 @@
     </div>
   </section>
 
-  <section class="section statement grow band band--frei band--links" id="kern-2" style="--bz:8.0;--ox:50%;--oxh:82%" aria-label="Im Winter wirkt der Fuchs größer und schwerer, als er ist: Sein Fell ist dann dichter.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-fuchs-i-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Fuchs sitzt"></picture>
+  <section class="section statement grow band band--frei band--links" id="kern-2" style="--bz:3.5;--ox:75%;--oxh:81%" aria-label="Im Winter wirkt der Fuchs größer und schwerer, als er ist: Sein Fell ist dann dichter.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-fuchs-i-1376.webp" alt="" data-source="client" data-subject="Szene Fuchs 33" srcset="../../img/folge-fuchs-i-360.webp 360w, ../../img/folge-fuchs-i-480.webp 480w, ../../img/folge-fuchs-i-700.webp 700w, ../../img/folge-fuchs-i-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Im Winter wirkt der Fuchs größer und schwerer, als er ist: Sein Fell ist dann dichter.</p>
       <p class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-koerper" aria-labelledby="t-koerper-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:76.3px;--ar:1184 / 594;--arp:5 / 4">
+  <section class="section grow theme theme--wide" id="t-koerper" aria-labelledby="t-koerper-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:70.0px;--ar:1184 / 594;--arp:1.00 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-koerper-h">So sieht ein Rotfuchs aus</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Ein erwachsener Rotfuchs ist an den Schultern etwa 40 cm hoch, manche bis zu 50 cm. Sein Fell ist oben orange- bis rotbraun, der lange Schwanz buschig. Wie groß und schwer ein Fuchs wird, hängt von Region und Geschlecht ab.</p><p class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-fuchs-f-1376.jpg" srcset="../../img/folge-fuchs-f-700.jpg 700w, ../../img/folge-fuchs-f-1376.jpg 1376w" sizes="(max-width: 1023px) 220vw, 1296px" alt="Ein Fuchs steht in der Dämmerung im Schnee vor kahlen Bäumen" loading="lazy" data-source="client" data-subject="Szene Fuchs Dämmerung"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-fuchs-f-1376.webp" alt="Ein Fuchs steht im Schnee, zu sehen sind das orangerote Fell, die dunklen Beine und der buschige Schwanz" data-source="client" data-subject="Szene Fuchs 18" srcset="../../img/folge-fuchs-f-360.webp 360w, ../../img/folge-fuchs-f-480.webp 480w, ../../img/folge-fuchs-f-700.webp 700w, ../../img/folge-fuchs-f-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Länge und Gewicht</span></summary><p>Ohne Schwanz misst ein Fuchs ungefähr 60 bis 70 cm, Männchen sind etwas größer als Weibchen. Erwachsene wiegen meist etwa 5 bis 7 kg; in Großbritannien Männchen 6–7 kg, Weibchen 5–6 kg.</p><p class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></p></details>
@@ -475,7 +476,7 @@
     </div>
   </section>
 
-  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:7px">
+  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:0px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head">
@@ -491,8 +492,10 @@
         <details><summary>Leben Füchse allein oder in Familien?</summary><p>Beides: Ein Fuchs kann allein, als Paar oder in einer Familiengruppe leben, meist aus Eltern und Jungen des Jahres. Auf Futtersuche sind Füchse meist allein unterwegs.</p><p class="faq__fuss"><a class="mehr" href="#t-zusammenleben">Mehr dazu</a><span class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></span></p></details>
         <details><summary>Sollte man Füchse füttern?</summary><p>Besser nicht. Gefütterte Füchse können ihre Scheu vor Menschen verlieren; ohne Futter vom Menschen bleiben sie vorsichtig.</p><p class="faq__fuss"><a class="mehr" href="#t-zusammenleben">Mehr dazu</a><span class="fact__src">Quellen: <a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q13" aria-label="Quelle 13">13</a></span></p></details>
         <details><summary>Wie groß und wie schwer wird ein Fuchs?</summary><p>An den Schultern ist er etwa 40 cm hoch, manche bis zu 50 cm. Erwachsene wiegen meist etwa 5 bis 7 kg; das hängt auch von Region, Geschlecht und Jahreszeit ab.</p><p class="faq__fuss"><a class="mehr" href="#t-koerper">Mehr dazu</a><span class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></span></p></details>
+        <details><summary>Wie gut hört ein Fuchs?</summary><p>Sehr genau. Er dreht seine großen Ohren in fast alle Richtungen und kann so orten, woher ein Geräusch kommt.</p><p class="faq__fuss"><a class="mehr" href="#t-nahrung">Mehr dazu</a><span class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a></span></p></details>
+        <details><summary>Wie lang ist der Schwanz eines Fuchses?</summary><p>Im Schnitt etwa 40 cm. In Mitteleuropa hat der buschige Schwanz meist eine weiße Spitze.</p><p class="faq__fuss"><a class="mehr" href="#t-koerper">Mehr dazu</a><span class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></span></p></details>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-fuchs-g-1376.jpg" srcset="../../img/folge-fuchs-g-700.jpg 700w, ../../img/folge-fuchs-g-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Ein Fuchs steht nachts im Schnee neben Gräsern unter dem Mond" loading="lazy" data-source="client" data-subject="Szene Fuchs Gräser"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-fuchs-g-1376.webp" alt="Ein Fuchs steht nachts auf einem Schneefeld zwischen Gräsern und Büschen" data-source="client" data-subject="Szene Fuchs 21" srcset="../../img/folge-fuchs-g-360.webp 360w, ../../img/folge-fuchs-g-480.webp 480w, ../../img/folge-fuchs-g-700.webp 700w, ../../img/folge-fuchs-g-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -500,9 +503,9 @@
     <div class="wrap">
       <div class="section-head"><h2 id="quellen-h">Quellen und Prüfung der Fakten</h2></div>
       <p class="t-lead">Die Nummern bei den Aussagen führen zu den Quellen in dieser Liste. Stufe A ist Fachliteratur, Stufe B sind Fachinstitutionen und Naturschutzverbände, Stufe C sind Wissensmedien, die nur ergänzen. Wo die Quellen eine Aussage nur zum Teil stützen oder voneinander abweichen, schreiben wir „etwa“, „meist“ oder „bis zu“.</p>
-      <figure class="frame strip m-zoom" style="--arq:1296 / 752"><img class="frame__img" src="../../img/folge-fuchs-q-1376.jpg" srcset="../../img/folge-fuchs-q-700.jpg 700w, ../../img/folge-fuchs-q-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Ein kleiner Fuchs läuft in der Ferne über eine verschneite Weite im Morgenlicht" loading="lazy" data-source="client" data-subject="Szene Fuchs Weite"></figure>
+      <figure class="frame strip m-zoom" style="--arq:1296 / 829"><img class="frame__img" src="../../img/folge-fuchs-q-1376.webp" alt="Ein Fuchs läuft am Morgen über ein weites Schneefeld" data-source="client" data-subject="Szene Fuchs 37" srcset="../../img/folge-fuchs-q-360.webp 360w, ../../img/folge-fuchs-q-480.webp 480w, ../../img/folge-fuchs-q-700.webp 700w, ../../img/folge-fuchs-q-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <details class="fold" open><summary>Alle 13 Quellen anzeigen</summary>
-      <ol class="quellenliste grid qs" style="--qg:26px">
+      <ol class="quellenliste grid qs" style="--qg:20px">
         <li class="span-6" id="q1"><b class="nr">1.</b> <a href="https://www.uni-due.de/de/presse/meldung.php?id=2525" rel="noopener">Pressemitteilung zu Fuchs-Mäusesprung und Magnetfeld (12.01.2011)</a>, Universität Duisburg-Essen (Stufe B)</li>
         <li class="span-6" id="q2"><b class="nr">2.</b> <a href="https://www.nabu.de/tiere-und-pflanzen/saeugetiere/sonstige-saeugetiere/34238.html" rel="noopener">Fuchs (Rotfuchs)</a>, NABU Bundesverband (Stufe B)</li>
         <li class="span-6" id="q3"><b class="nr">3.</b> <a href="https://doi.org/10.1098/rsbl.2010.1145" rel="noopener">Directional preference may enhance hunting accuracy in foraging foxes (Biology Letters 7(3):355–357, 2011)</a>, Černý et al., Biology Letters (Royal Society) (Stufe A)</li>
@@ -529,11 +532,11 @@
       <div class="grid">
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../biene/">Honigbiene: Wie entsteht Honig?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-biene-1200.jpg" srcset="../../img/tier-biene-600.jpg 600w, ../../img/tier-biene-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="Eine flauschige Biene mit großen Augen und durchsichtigen Flügeln" loading="lazy" data-source="client" data-subject="Figur biene"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-biene-1200.webp" alt="Eine flauschige Biene mit großen Augen und durchsichtigen Flügeln" data-source="client" data-subject="Figur biene" srcset="../../img/tier-biene-360.webp 360w, ../../img/tier-biene-480.webp 480w, ../../img/tier-biene-700.webp 700w, ../../img/tier-biene-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../maulwurf/">Maulwurf: Wie lebt er unter der Erde?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-maulwurf-1200.jpg" srcset="../../img/tier-maulwurf-600.jpg 600w, ../../img/tier-maulwurf-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="Ein Maulwurf mit schwarzem Fell und rosa Grabhänden" loading="lazy" data-source="client" data-subject="Figur maulwurf"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-maulwurf-1200.webp" alt="Ein Maulwurf mit schwarzem Fell und rosa Grabhänden" data-source="client" data-subject="Figur maulwurf" srcset="../../img/tier-maulwurf-360.webp 360w, ../../img/tier-maulwurf-480.webp 480w, ../../img/tier-maulwurf-700.webp 700w, ../../img/tier-maulwurf-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
       </div>
     </div>

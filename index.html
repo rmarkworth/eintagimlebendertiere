@@ -30,6 +30,8 @@
 <link rel="manifest" href="site.webmanifest">
 <meta name="theme-color" content="#fbf6ea">
 <style>
+  :where(img[width][height]) { height: auto; }
+  @media (min-width: 768px) and (max-width: 1366px) { .nav__link, .nav__logo, footer a, a.rows__value { min-height: 44px; } .nav__link, .nav__logo, footer a, a.rows__value { display: inline-flex; align-items: center; } }
   html { background: #fbf6ea; color: #3a2a1e; font: 18px/1.5 system-ui, sans-serif; }
   body { margin: 0; min-height: 100svh; display: grid; place-items: center; text-align: center; }
   .wahl { display: grid; gap: 16px; justify-items: center; padding: 24px; }
@@ -57,7 +59,7 @@
 </head>
 <body>
 <div class="wahl">
-  <img src="img/fuchs-400.jpg" alt="" width="128" height="128">
+  <img src="img/fuchs-800.webp" alt="" srcset="img/fuchs-360.webp 360w, img/fuchs-480.webp 480w, img/fuchs-700.webp 700w, img/fuchs-800.webp 800w" sizes="(max-width: 767px) 240vw, 100vw" width="800" height="800" loading="lazy" decoding="async">
   <a href="de/">Deutsch</a>
   <a href="en/">English</a>
 </div>

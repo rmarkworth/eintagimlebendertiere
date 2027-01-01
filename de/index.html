@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tiervideos für Kinder: Ein Tag im Leben der Tiere</title>
-<meta name="description" content="Tiervideos für Kinder von 5 bis 8: Jede Folge beantwortet eine Frage zu Honigbiene, Maulwurf, Fuchs, Hund oder Igel. Fakten mit Quellen.">
+<meta name="description" content="Tiervideos für Kinder von 5 bis 8: Warum haben Löwen eine Mähne, und wie machen Bienen Honig? Kurze Folgen mit geprüften Fakten und Quellen.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ein Tag im Leben der Tiere">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://eintagimlebendertiere.de/de/">
 <meta property="og:title" content="Tiervideos für Kinder: Ein Tag im Leben der Tiere">
-<meta property="og:description" content="Tiervideos für Kinder von 5 bis 8: Jede Folge beantwortet eine Frage zu Honigbiene, Maulwurf, Fuchs, Hund oder Igel. Fakten mit Quellen.">
+<meta property="og:description" content="Tiervideos für Kinder von 5 bis 8: Warum haben Löwen eine Mähne, und wie machen Bienen Honig? Kurze Folgen mit geprüften Fakten und Quellen.">
 <meta property="og:image" content="https://eintagimlebendertiere.de/img/share.jpg">
 <meta property="og:image:secure_url" content="https://eintagimlebendertiere.de/img/share.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="Ein blühender Apfelbaum auf einer Frühlingswiese im Morgenlicht">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Tiervideos für Kinder: Ein Tag im Leben der Tiere">
-<meta name="twitter:description" content="Tiervideos für Kinder von 5 bis 8: Jede Folge beantwortet eine Frage zu Honigbiene, Maulwurf, Fuchs, Hund oder Igel. Fakten mit Quellen.">
+<meta name="twitter:description" content="Tiervideos für Kinder von 5 bis 8: Warum haben Löwen eine Mähne, und wie machen Bienen Honig? Kurze Folgen mit geprüften Fakten und Quellen.">
 <meta name="twitter:image" content="https://eintagimlebendertiere.de/img/share.jpg">
 <meta name="twitter:image:alt" content="Ein blühender Apfelbaum auf einer Frühlingswiese im Morgenlicht">
 <link rel="canonical" href="https://eintagimlebendertiere.de/de/">
@@ -40,6 +40,8 @@
 <link rel="stylesheet" href="../assets/motion/motion.css">
 <link rel="stylesheet" href="../assets/layout/layout.css">
 <style>
+  :where(img[width][height]) { height: auto; }
+  @media (min-width: 768px) and (max-width: 1366px) { .nav__link, .nav__logo, footer a, a.rows__value { min-height: 44px; } .nav__link, .nav__logo, footer a, a.rows__value { display: inline-flex; align-items: center; } }
 /* Schrift selbst gehostet (kein Aufruf bei Google): Figtree für Text und Titel, Lizenz in fonts/LIZENZ.txt */
 @font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url(../fonts/figtree-latin.woff2) format("woff2"); }
 :root {
@@ -98,6 +100,15 @@
   .card--link:hover h3 a, .card--link h3 a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
   .card--link:has(h3 a:focus-visible) { outline: 2px solid currentColor; outline-offset: 4px; }
   @media (max-width: 767px) { #folgen .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-3); } #folgen .card--link { grid-column: auto; grid-template-columns: minmax(0, 1fr); grid-template-areas: "bild" "titel"; } #folgen .card--link > p { display: none; } #folgen .card--link h3 { font-size: var(--t-body); } }   /* zehn Karten: zwei Spalten, nur Bild und Frage, fuenf Reihen statt zehn */
+  /* Folgenkarten und Kinderfragen: Hoehe nach Inhalt statt ganzer Bildschirme, sonst bleibt darunter eine grosse Luecke */
+  @media (min-width: 768px) { #folgen .card--link > :nth-last-child(2) { margin-bottom: var(--s-3); } main > #folgen, main > #fragen { height: auto; min-height: 0; padding-block: var(--s-8, 96px); } main > :is(#folgen, #fragen) > .wrap { height: auto; min-height: 0; padding-block: 0; } .fragen .frage p { font-size: var(--t-body); } .fragen .frage h3 { font-size: var(--t-lead); } }
+  /* Kinderfragen: zwei Spalten, am Handy eine; nur Trennlinien, keine Karten */
+  .fragen { margin-top: var(--s-5); row-gap: var(--s-5); }
+  .frage { border-top: 1px solid var(--line); padding-top: var(--s-3); }
+  .frage h3 { margin: 0; font-size: var(--t-lead); }
+  .frage p { margin: var(--s-2) 0 0; max-width: 56ch; }
+  .frage__mehr { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--t-small); font-weight: 600; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 767px) { .fragen .frage { grid-column: 1 / -1; } }
   /* Aussage als Bildband mit dunklem Verlauf */
   /* Schlusswort im Footer: Zeilenhoehe so, dass die Unterlaenge des g nicht abgeschnitten wird (Kit: .86 mit overflow: clip) */
   .close__word { line-height: 1.2; margin-bottom: -.16em; }
@@ -129,7 +140,7 @@
     #eltern > .wrap > .frame, #pruefung .split-col .frame { aspect-ratio: auto; width: 100%; align-self: stretch; flex: 1 1 auto; margin: 0; min-height: 342px; }
     #eltern > .wrap > .frame .frame__img, #pruefung .split-col .frame .frame__img { width: 100%; height: 100%; object-fit: cover; }
     #eltern > .wrap > .frame .frame__img { object-position: 70% 50%; }
-    #pruefung .split-col .frame .frame__img { object-position: 12% 60%; }
+    #pruefung .split-col .frame .frame__img { object-position: 66% 50%; }
     #folgen > .wrap > .grid { flex: 1 0 auto; align-content: space-between; row-gap: var(--s-4); }
     #kanal .kanal__bild { aspect-ratio: 4 / 3; margin-top: var(--s-5); }
     #kanal a.rows__value, footer#contact .btn { transition: none; }
@@ -169,7 +180,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Zum Inhalt</a>
-    <a class="nav__logo" href="#top"><img src="../img/logo-de.png" alt="Ein Tag im Leben der Tiere" width="252" height="28"></a>
+    <a class="nav__logo" href="#top"><img src="../img/logo-de-500.webp" alt="Ein Tag im Leben der Tiere" srcset="../img/logo-de-252.webp 252w, ../img/logo-de-500.webp 500w" sizes="252px" width="252" height="28"></a>
     <nav class="nav__links" aria-label="Hauptmenü">
       <div class="nav__item"><a class="nav__link" href="#eltern">Für Eltern</a></div>
       <div class="nav__item">
@@ -189,11 +200,11 @@
               <a href="igel/">Der Igel<span>Wie schützen ihn die Stacheln?</span></a>
               <a href="eichhoernchen/">Das Eichhörnchen<span>Wie überwintert es?</span></a>
               <a href="eule/">Die Schleiereule<span>Warum ist sie so leise?</span></a>
-              <a href="fledermaus/">Die Fledermaus<span>Wie findet sie den Weg?</span></a>
+              <a href="loewe/">Der Löwe<span>Warum hat er eine Mähne?</span></a>
               <a href="pinguin/">Der Kaiserpinguin<span>Warum watschelt er?</span></a>
             </div>
             <a class="menu-card span-3 start-10" href="#tag">
-              <div class="panel"><img class="frame__img" src="../img/landschaft-sommer-800.jpg" loading="lazy" alt="Eine Sommerwiese mit einem großen Baum" data-source="client" data-subject="Kanal-Landschaft Sommer"></div>
+              <div class="panel"><img class="frame__img" src="../img/landschaft-sommer-1376.webp" alt="Eine Sommerwiese mit einem großen Baum" data-source="client" data-subject="Kanal-Landschaft Sommer" srcset="../img/landschaft-sommer-360.webp 360w, ../img/landschaft-sommer-480.webp 480w, ../img/landschaft-sommer-700.webp 700w, ../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 400px" width="1376" height="768" loading="lazy" decoding="async"></div>
               <span class="t-card">Ein ganzer Tag</span>
               <span class="t-small muted">So läuft eine Folge ab</span>
             </a>
@@ -216,11 +227,11 @@
 
 <main id="top">
   <section class="hero hero--photo" data-enter data-calm="right" aria-labelledby="hero-h">
-    <picture class="hero__bg"><source media="(max-width: 639px)" srcset="../img/landschaft-fruehling-handy-780.jpg"><img src="../img/landschaft-fruehling-1376.jpg" alt="Ein blühender Baum auf einer Frühlingswiese im Morgenlicht, daneben ein kleiner Teich" style="--ly-pos: 30% 50%; --ly-pos-phone: 30% 50%" fetchpriority="high" data-source="client" data-subject="Kanal-Landschaft Frühling, Morgen"></picture>
+    <picture class="hero__bg"><source media="(max-width: 639px)" type="image/webp" srcset="../img/landschaft-fruehling-handy-480.webp 480w, ../img/landschaft-fruehling-handy-780.webp 780w" sizes="100vw"><img src="../img/landschaft-fruehling-1376.webp" alt="Ein blühender Baum auf einer Frühlingswiese im Morgenlicht, daneben ein kleiner Teich" style="--ly-pos: 30% 50%; --ly-pos-phone: 30% 50%" fetchpriority="high" data-source="client" data-subject="Kanal-Landschaft Frühling, Morgen" srcset="../img/landschaft-fruehling-360.webp 360w, ../img/landschaft-fruehling-480.webp 480w, ../img/landschaft-fruehling-700.webp 700w, ../img/landschaft-fruehling-1376.webp 1376w" sizes="(max-width: 767px) 120vw, 100vw" width="1376" height="768"></picture>
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Tiervideos für Kinder</h1>
-        <!--folge--><div class="folge" data-ab="2026-12-28T15:00:00+01:00"><a class="folge__bild" href="https://www.youtube.com/watch?v=dWk1a9nL9A4" aria-label="„Ein Tag im Leben eines Hundes“ auf YouTube ansehen (3:33)"><img src="../img/titel-hund-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben eines Hundes“" width="960" height="540"><span class="folge__badge" aria-hidden="true">▶ 3:33</span></a><p class="folge__zeile"><a href="https://www.youtube.com/watch?v=dWk1a9nL9A4">„Ein Tag im Leben eines Hundes“ auf YouTube ansehen</a></p><template><a class="folge__bild" href="https://www.youtube.com/watch?v=t7RxGMwClAs" aria-label="„Ein Tag im Leben eines Maulwurfs“ auf YouTube ansehen (3:49)"><img src="../img/titel-maulwurf-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben eines Maulwurfs“" width="960" height="540"><span class="folge__badge" aria-hidden="true">▶ 3:49</span></a><p class="folge__zeile"><a href="https://www.youtube.com/watch?v=t7RxGMwClAs">„Ein Tag im Leben eines Maulwurfs“ auf YouTube ansehen</a></p></template></div><!--/folge-->
+        <!--folge--><div class="folge" data-ab="2027-01-04T15:00:00+01:00"><a class="folge__bild" href="https://www.youtube.com/watch?v=t7RxGMwClAs" aria-label="„Ein Tag im Leben eines Maulwurfs“ auf YouTube ansehen (3:49)"><img src="../img/titel-maulwurf-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben eines Maulwurfs“" srcset="../img/titel-maulwurf-de-v2-480.jpg 480w, ../img/titel-maulwurf-de-v2.jpg 960w" sizes="(max-width: 767px) 88vw, 480px" width="960" height="540"><span class="folge__badge" aria-hidden="true">▶ 3:49</span></a><p class="folge__zeile"><a href="https://www.youtube.com/watch?v=t7RxGMwClAs">„Ein Tag im Leben eines Maulwurfs“ auf YouTube ansehen</a></p><template><a class="folge__bild" href="https://www.youtube.com/watch?v=SeWGugxuFSc" aria-label="„Ein Tag im Leben einer Ameise“ auf YouTube ansehen (3:39)"><img src="../img/titel-ameise-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben einer Ameise“" srcset="../img/titel-ameise-de-v2-480.jpg 480w, ../img/titel-ameise-de-v2.jpg 960w" sizes="(max-width: 767px) 88vw, 480px" width="960" height="540" loading="lazy" decoding="async"><span class="folge__badge" aria-hidden="true">▶ 3:39</span></a><p class="folge__zeile"><a href="https://www.youtube.com/watch?v=SeWGugxuFSc">„Ein Tag im Leben einer Ameise“ auf YouTube ansehen</a></p></template></div><!--/folge-->
         <p class="hero__lead">Jede Folge beantwortet eine Kinderfrage, etwa 3 Minuten, für 5- bis 8-Jährige.</p>
         <div class="btn-row"><a class="btn btn--primary" href="https://www.youtube.com/@EinTagImLebenDerTiere">Kanal auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#folgen">Zu den Folgen</a></div>
       </div>
@@ -240,7 +251,7 @@
           <li><span class="rows__name">In Kita und Grundschule</span><p>Im Stuhlkreis oder im Sachunterricht können Sie eine Folge zusammen ansehen, über die Frage sprechen und auf der Folgenseite nachlesen.</p></li>
         </ul>
       </div>
-      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../img/szene-fuchs-abend-1376.jpg" alt="Ein Fuchs im Schnee, hinter ihm geht die Sonne unter und dicke Flocken fallen" loading="lazy" data-source="client" data-subject="Szene Fuchs"></figure>
+      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../img/szene-fuchs-abend-1376.webp" alt="Ein Fuchs im Schnee, hinter ihm geht die Sonne unter und dicke Flocken fallen" data-source="client" data-subject="Szene Fuchs" srcset="../img/szene-fuchs-abend-360.webp 360w, ../img/szene-fuchs-abend-480.webp 480w, ../img/szene-fuchs-abend-700.webp 700w, ../img/szene-fuchs-abend-1376.webp 1376w" sizes="(max-width: 767px) 310vw, (max-width: 1023px) 100vw, 1140px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -254,69 +265,89 @@
           <h3><a href="biene/">Honigbiene: Wie entsteht Honig?</a></h3>
           <p>Vom Nektar zum Honig, der Schwänzeltanz und wie ein Volk den Winter übersteht.</p>
           <p class="card__video"><a href="https://www.youtube.com/watch?v=FTx_qvbh_ko" aria-label="Ein Tag im Leben einer Honigbiene: Folge auf YouTube ansehen">▶ Folge auf YouTube ansehen (3:30)</a></p>
-          <div class="panel"><img class="frame__img" src="../img/tier-biene-1200.jpg" srcset="../img/tier-biene-600.jpg 600w, ../img/tier-biene-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 300px" alt="Eine flauschige Biene mit großen Augen und durchsichtigen Flügeln" loading="lazy" data-source="client" data-subject="Figur Biene"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-biene-1200.webp" alt="Eine flauschige Biene mit großen Augen und durchsichtigen Flügeln" data-source="client" data-subject="Figur Biene" srcset="../img/tier-biene-360.webp 360w, ../img/tier-biene-480.webp 480w, ../img/tier-biene-700.webp 700w, ../img/tier-biene-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 300px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-3">
           <h3><a href="hund/">Hund: Wie nimmt er die Welt wahr?</a></h3>
           <p>Schnüffeln, Farben sehen, Schwanzwedeln richtig deuten: wie ein Hund die Welt erlebt.</p>
           <p class="card__video"><a href="https://www.youtube.com/watch?v=dWk1a9nL9A4" aria-label="Ein Tag im Leben eines Hundes: Folge auf YouTube ansehen">▶ Folge auf YouTube ansehen (3:33)</a></p>
-          <div class="panel"><img class="frame__img" src="../img/tier-hund-1200.jpg" srcset="../img/tier-hund-600.jpg 600w, ../img/tier-hund-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 300px" alt="Ein Beagle mit Schlappohren und freundlichen Augen" loading="lazy" data-source="client" data-subject="Figur Hund"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-hund-1200.webp" alt="Ein Beagle mit Schlappohren und freundlichen Augen" data-source="client" data-subject="Figur Hund" srcset="../img/tier-hund-360.webp 360w, ../img/tier-hund-480.webp 480w, ../img/tier-hund-700.webp 700w, ../img/tier-hund-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 300px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-3">
           <h3><a href="maulwurf/">Maulwurf: Wie lebt er unter der Erde?</a></h3>
           <p>Gänge, Hügel und Nest, was er frisst und wie er sich ohne gute Augen zurechtfindet.</p>
-          <div class="card__video" data-ab="2026-12-28T15:00:00+01:00"><template><a href="https://www.youtube.com/watch?v=t7RxGMwClAs" aria-label="Ein Tag im Leben eines Maulwurfs: Folge auf YouTube ansehen">▶ Folge auf YouTube ansehen (3:49)</a></template></div>
-          <div class="panel"><img class="frame__img" src="../img/tier-maulwurf-1200.jpg" srcset="../img/tier-maulwurf-600.jpg 600w, ../img/tier-maulwurf-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 300px" alt="Ein Maulwurf mit schwarzem Fell und rosa Grabhänden" loading="lazy" data-source="client" data-subject="Figur Maulwurf"></div>
+          <p class="card__video"><a href="https://www.youtube.com/watch?v=t7RxGMwClAs" aria-label="Ein Tag im Leben eines Maulwurfs: Folge auf YouTube ansehen">▶ Folge auf YouTube ansehen (3:49)</a></p>
+          <div class="panel"><img class="frame__img" src="../img/tier-maulwurf-1200.webp" alt="Ein Maulwurf mit schwarzem Fell und rosa Grabhänden" data-source="client" data-subject="Figur Maulwurf" srcset="../img/tier-maulwurf-360.webp 360w, ../img/tier-maulwurf-480.webp 480w, ../img/tier-maulwurf-700.webp 700w, ../img/tier-maulwurf-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 300px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-3">
           <h3><a href="ameise/">Ameise: Warum ist sie so stark?</a></h3>
           <p>Warum Ameisen so stark sind, wie sie Blattläuse melken und Duftspuren legen.</p>
-          
-          <div class="panel"><img class="frame__img" src="../img/tier-ameise-1200.jpg" srcset="../img/tier-ameise-600.jpg 600w, ../img/tier-ameise-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 300px" alt="Eine Ameise mit dunklem Körper, großen Augen und langen Fühlern" loading="lazy" data-source="client" data-subject="Figur Ameise"></div>
+          <div class="card__video" data-ab="2027-01-04T15:00:00+01:00"><template><a href="https://www.youtube.com/watch?v=SeWGugxuFSc" aria-label="Ein Tag im Leben einer Ameise: Folge auf YouTube ansehen">▶ Folge auf YouTube ansehen (3:39)</a></template></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-ameise-1200.webp" alt="Eine Ameise mit dunklem Körper, großen Augen und langen Fühlern" data-source="client" data-subject="Figur Ameise" srcset="../img/tier-ameise-360.webp 360w, ../img/tier-ameise-480.webp 480w, ../img/tier-ameise-700.webp 700w, ../img/tier-ameise-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 300px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-4">
           <h3><a href="fuchs/">Fuchs: Wie findet er sein Futter?</a></h3>
           <p>Wie er Mäuse sogar unter dem Schnee hört, wann er unterwegs ist und wo er schläft.</p>
-          
-          <div class="panel"><img class="frame__img" src="../img/tier-fuchs-1200.jpg" srcset="../img/tier-fuchs-600.jpg 600w, ../img/tier-fuchs-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 410px" alt="Ein Fuchs mit rotbraunem Fell und großen Ohren" loading="lazy" data-source="client" data-subject="Figur Fuchs"></div>
+          <div class="card__video" data-ab="2027-01-11T15:00:00+01:00"><template><a href="https://www.youtube.com/watch?v=bt1QPTxbDXs" aria-label="Ein Tag im Leben eines Fuchses: Folge auf YouTube ansehen">▶ Folge auf YouTube ansehen (3:43)</a></template></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-fuchs-1200.webp" alt="Ein Fuchs mit rotbraunem Fell und großen Ohren" data-source="client" data-subject="Figur Fuchs" srcset="../img/tier-fuchs-360.webp 360w, ../img/tier-fuchs-480.webp 480w, ../img/tier-fuchs-700.webp 700w, ../img/tier-fuchs-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 410px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-4">
           <h3><a href="igel/">Igel: Wie schützen ihn die Stacheln?</a></h3>
           <p>Wie die Stacheln schützen, was ein Igel nachts frisst und wie er den Winter verschläft.</p>
-          
-          <div class="panel"><img class="frame__img" src="../img/tier-igel-1200.jpg" srcset="../img/tier-igel-600.jpg 600w, ../img/tier-igel-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 410px" alt="Ein Igel mit braunem Gesicht und hellen Stacheln" loading="lazy" data-source="client" data-subject="Figur Igel"></div>
+          <div class="card__video" data-ab="2027-01-18T15:00:00+01:00"><template><a href="https://www.youtube.com/watch?v=n8OIL06m8SU" aria-label="Ein Tag im Leben eines Igels: Folge auf YouTube ansehen">▶ Folge auf YouTube ansehen (3:30)</a></template></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-igel-1200.webp" alt="Ein Igel mit braunem Gesicht und hellen Stacheln" data-source="client" data-subject="Figur Igel" srcset="../img/tier-igel-360.webp 360w, ../img/tier-igel-480.webp 480w, ../img/tier-igel-700.webp 700w, ../img/tier-igel-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 410px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-4">
           <h3><a href="eichhoernchen/">Eichhörnchen: Wie überwintert es?</a></h3>
           <p>Vorräte verstecken, kopfüber klettern, im Kobel ruhen: das Eichhörnchen im Winter.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-eichhoernchen-1200.jpg" srcset="../img/tier-eichhoernchen-600.jpg 600w, ../img/tier-eichhoernchen-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 410px" alt="Ein Eichhörnchen mit rotbraunem Fell, Ohrenpinseln und buschigem Schwanz" loading="lazy" data-source="client" data-subject="Figur Eichhoernchen"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-eichhoernchen-1200.webp" alt="Ein Eichhörnchen mit rotbraunem Fell, Ohrenpinseln und buschigem Schwanz" data-source="client" data-subject="Figur Eichhoernchen" srcset="../img/tier-eichhoernchen-360.webp 360w, ../img/tier-eichhoernchen-480.webp 480w, ../img/tier-eichhoernchen-700.webp 700w, ../img/tier-eichhoernchen-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 410px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-4">
           <h3><a href="eule/">Schleiereule: Warum ist sie so leise?</a></h3>
           <p>Warum die Schleiereule fast lautlos fliegt und eine Maus sogar im Dunkeln nach Gehör fangen kann.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-eule-1200.jpg" srcset="../img/tier-eule-600.jpg 600w, ../img/tier-eule-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 410px" alt="Eine Schleiereule mit hellem Herzgesicht und goldbraunem Gefieder" loading="lazy" data-source="client" data-subject="Figur Eule"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-eule-1200.webp" alt="Eine Schleiereule mit hellem Herzgesicht und goldbraunem Gefieder" data-source="client" data-subject="Figur Eule" srcset="../img/tier-eule-360.webp 360w, ../img/tier-eule-480.webp 480w, ../img/tier-eule-700.webp 700w, ../img/tier-eule-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 410px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-4">
-          <h3><a href="fledermaus/">Fledermaus: Wie findet sie den Weg?</a></h3>
-          <p>Wie die Fledermaus mit Rufen und Echos im Dunkeln Weg und Beute findet.</p>
+          <h3><a href="loewe/">Löwe: Warum hat er eine Mähne?</a></h3>
+          <p>Wozu die Mähne vermutlich da ist, warum Löwen brüllen und wie lange sie am Tag ruhen.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-fledermaus-1200.jpg" srcset="../img/tier-fledermaus-600.jpg 600w, ../img/tier-fledermaus-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 410px" alt="Eine Fledermaus mit braunem Fell und gefalteten Flügeln" loading="lazy" data-source="client" data-subject="Figur Fledermaus"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-loewe-1200.webp" alt="Ein Löwe mit dichter, rotbrauner Mähne" data-source="client" data-subject="Figur Loewe" srcset="../img/tier-loewe-360.webp 360w, ../img/tier-loewe-480.webp 480w, ../img/tier-loewe-700.webp 700w, ../img/tier-loewe-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 410px" width="1200" height="675" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-4">
           <h3><a href="pinguin/">Kaiserpinguin: Warum watschelt er?</a></h3>
           <p>Warum der Kaiserpinguin watschelt, auf dem Bauch rutscht und im Wasser so schnell ist.</p>
           
-          <div class="panel"><img class="frame__img" src="../img/tier-pinguin-1200.jpg" srcset="../img/tier-pinguin-600.jpg 600w, ../img/tier-pinguin-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 410px" alt="Ein Kaiserpinguin mit schwarzem Kopf und gelben Flecken am Hals" loading="lazy" data-source="client" data-subject="Figur Pinguin"></div>
+          <div class="panel"><img class="frame__img" src="../img/tier-pinguin-1200.webp" alt="Ein Kaiserpinguin mit schwarzem Kopf und gelben Flecken am Hals" data-source="client" data-subject="Figur Pinguin" srcset="../img/tier-pinguin-360.webp 360w, ../img/tier-pinguin-480.webp 480w, ../img/tier-pinguin-700.webp 700w, ../img/tier-pinguin-1200.webp 1200w" sizes="(max-width: 767px) 76vw, (max-width: 1023px) 90vw, 410px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
+      </div>
+    </div>
+  </section>
+  <section class="section grow" id="fragen" style="--h: 2" aria-labelledby="fragen-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="fragen-h">Kinderfragen zu Tieren, kurz beantwortet</h2>
+      </div>
+      <p class="t-lead">Diese Fragen stellen Kinder oft. Die Antworten stammen aus den geprüften Fakten unserer Folgenseiten. Dort steht mehr dazu, mit Quellen.</p>
+      <div class="grid fragen">
+        <div class="frage span-6"><h3>Wie machen Bienen Honig?</h3><p>Sammelbienen bringen Nektar in den Stock. Dort geben ihn die Bienen untereinander weiter, mischen Enzyme dazu und lassen Wasser verdunsten, bis haltbarer Honig daraus geworden ist.</p><a class="frage__mehr" href="biene/#t-honig">Mehr über die Honigbiene</a></div>
+        <div class="frage span-6"><h3>Sehen Hunde nur schwarz-weiß?</h3><p>Nein. Blau und Gelb unterscheiden Hunde gut. Rot und Grün können sie dagegen kaum auseinanderhalten.</p><a class="frage__mehr" href="hund/#t-sehen">Mehr über den Hund</a></div>
+        <div class="frage span-6"><h3>Ist ein Maulwurf blind?</h3><p>Ganz blind ist er nicht, er sieht aber sehr schlecht. In seinen Gängen verlässt er sich auf Tasthaare, Gehör und Nase.</p><a class="frage__mehr" href="maulwurf/#t-sinne">Mehr über den Maulwurf</a></div>
+        <div class="frage span-6"><h3>Warum sind Ameisen so stark?</h3><p>Weil sie so klein sind. Bei kleinen Tieren sind die Muskeln im Verhältnis zum Gewicht kräftig. Manche Ameisen tragen rund das Sechsfache ihres Gewichts.</p><a class="frage__mehr" href="ameise/#t-staerke">Mehr über die Ameise</a></div>
+        <div class="frage span-6"><h3>Wie findet der Fuchs Mäuse unter dem Schnee?</h3><p>Er hört sie. Der Fuchs bleibt stehen, lauscht, neigt den Kopf und springt dann auf die Maus, die er gar nicht sehen kann.</p><a class="frage__mehr" href="fuchs/#t-nahrung">Mehr über den Fuchs</a></div>
+        <div class="frage span-6"><h3>Warum rollt sich der Igel zusammen?</h3><p>Um sich zu schützen. Die Stacheln stehen dann nach allen Seiten ab, und die meisten Feinde kommen nicht an ihn heran.</p><a class="frage__mehr" href="igel/#t-stacheln">Mehr über den Igel</a></div>
+        <div class="frage span-6"><h3>Halten Eichhörnchen Winterschlaf?</h3><p>Nein. Im Winter ruhen sie in ihrem Kobel, kommen aber für wenige Stunden zum Fressen heraus. Sie leben dann auch von versteckten Vorräten.</p><a class="frage__mehr" href="eichhoernchen/#t-winter">Mehr über das Eichhörnchen</a></div>
+        <div class="frage span-6"><h3>Warum fliegt die Schleiereule so leise?</h3><p>Ihre Federn sind weich, und am hinteren Rand der Flügelfedern sitzen feine Fransen. Sie dämpfen das Geräusch beim Fliegen.</p><a class="frage__mehr" href="eule/#t-leise">Mehr über die Schleiereule</a></div>
+        <div class="frage span-6"><h3>Warum haben Löwen eine Mähne?</h3><p>Ganz geklärt ist es noch nicht. Forschende vermuten, dass die Mähne anderen Löwen zeigt, wie stark und gesund ein Männchen ist.</p><a class="frage__mehr" href="loewe/#t-maehne">Mehr über den Löwen</a></div>
+        <div class="frage span-6"><h3>Warum watscheln Pinguine?</h3><p>Das liegt an ihren kurzen Beinen. Der Kaiserpinguin macht auf dem Eis kleine Schritte und schwankt dabei. Im Wasser ist er etwa vier- bis fünfmal so schnell.</p><a class="frage__mehr" href="pinguin/#t-watscheln">Mehr über den Kaiserpinguin</a></div>
       </div>
     </div>
   </section>
 
 
   <section class="section statement grow" id="aussage" data-moment="word-highlight" aria-label="Unser Versprechen">
-    <picture class="layer" aria-hidden="true"><img src="../img/folge-biene-i-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Biene Stock Wiese"></picture>
+    <picture class="layer" aria-hidden="true"><img src="../img/folge-biene-i-1376.webp" alt="" data-source="client" data-subject="Szene Biene 15" srcset="../img/folge-biene-i-360.webp 360w, ../img/folge-biene-i-480.webp 480w, ../img/folge-biene-i-700.webp 700w, ../img/folge-biene-i-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap">
       <p class="mo-wh__text" role="group">Was nicht belegt ist, kommt nicht in die Folge. Hinter jeder Aussage steht eine <strong>Quelle</strong> zum Nachlesen.</p>
     </div>
@@ -331,17 +362,17 @@
           <li class="mo-pc__step">
             <h3>1. Mittags: Der Fuchs ruht</h3>
             <p>Zum Ruhen sucht der Rotfuchs geschützte Stellen auf, die er oft wechselt.<br><a class="link" href="fuchs/#t-tagesablauf">Wann der Fuchs unterwegs ist</a></p>
-            <figure class="mo-pc__visual"><img src="../img/landschaft-sommer-1376.jpg" srcset="../img/landschaft-sommer-800.jpg 800w, ../img/landschaft-sommer-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 50vw" loading="lazy" alt="Eine Sommerwiese im hellen Mittagslicht" width="1376" height="768" data-source="client" data-subject="Kanal-Landschaft Sommer, Mittag"></figure>
+            <figure class="mo-pc__visual"><img src="../img/landschaft-sommer-1376.webp" alt="Eine Sommerwiese im hellen Mittagslicht" data-source="client" data-subject="Kanal-Landschaft Sommer, Mittag" srcset="../img/landschaft-sommer-360.webp 360w, ../img/landschaft-sommer-480.webp 480w, ../img/landschaft-sommer-700.webp 700w, ../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 80vw, (max-width: 1023px) 60vw, 1280px" width="1376" height="768" loading="lazy" decoding="async"></figure>
           </li>
           <li class="mo-pc__step">
             <h3>2. Abends: Der Fuchs wird aktiv</h3>
             <p>Mit der Dämmerung wird der Fuchs aktiv. Auch bei wenig Licht sieht er gut.<br><a class="link" href="fuchs/#t-tagesablauf">Wo er ruht und wann er jagt</a></p>
-            <figure class="mo-pc__visual"><img src="../img/landschaft-herbst-1376.jpg" srcset="../img/landschaft-herbst-800.jpg 800w, ../img/landschaft-herbst-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 50vw" loading="lazy" alt="Dieselbe Wiese im Herbst bei Abendlicht" width="1376" height="768" data-source="client" data-subject="Kanal-Landschaft Herbst, Abend"></figure>
+            <figure class="mo-pc__visual"><img src="../img/landschaft-herbst-1376.webp" alt="Dieselbe Wiese im Herbst bei Abendlicht" data-source="client" data-subject="Kanal-Landschaft Herbst, Abend" srcset="../img/landschaft-herbst-360.webp 360w, ../img/landschaft-herbst-480.webp 480w, ../img/landschaft-herbst-700.webp 700w, ../img/landschaft-herbst-1376.webp 1376w" sizes="(max-width: 767px) 80vw, (max-width: 1023px) 60vw, 1280px" width="1376" height="768" loading="lazy" decoding="async"></figure>
           </li>
           <li class="mo-pc__step">
             <h3>3. Nachts: Der Fuchs lauscht</h3>
             <p>Beim Mausen lauscht der Fuchs, neigt den Kopf und springt, auch auf Beute unter dem Schnee. Gefunden hat er sie hauptsächlich mit dem Gehör.<br><a class="link" href="fuchs/#t-nahrung">So findet der Fuchs sein Futter</a></p>
-            <figure class="mo-pc__visual"><img src="../img/landschaft-winter-1376.jpg" srcset="../img/landschaft-winter-800.jpg 800w, ../img/landschaft-winter-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 50vw" loading="lazy" alt="Dieselbe Wiese im Winter zur blauen Stunde, der Teich ist zugefroren" width="1376" height="768" data-source="client" data-subject="Kanal-Landschaft Winter, blaue Stunde"></figure>
+            <figure class="mo-pc__visual"><img src="../img/landschaft-winter-1376.webp" alt="Dieselbe Wiese im Winter zur blauen Stunde, der Teich ist zugefroren" data-source="client" data-subject="Kanal-Landschaft Winter, blaue Stunde" srcset="../img/landschaft-winter-360.webp 360w, ../img/landschaft-winter-480.webp 480w, ../img/landschaft-winter-700.webp 700w, ../img/landschaft-winter-1376.webp 1376w" sizes="(max-width: 767px) 80vw, (max-width: 1023px) 60vw, 1280px" width="1376" height="768" loading="lazy" decoding="async"></figure>
           </li>
         </ol>
       </div>
@@ -364,7 +395,7 @@
         </ul>
       </div>
       <div class="span-6 split-col">
-        <figure class="frame frame--photo m-zoom"><img class="frame__img" src="../img/folge-maulwurf-d-1376.jpg" alt="Ein Maulwurf in seinem Gang unter der Erde, hinter ihm eine Wurzel" loading="lazy" data-source="client" data-subject="Szene Maulwurf Gang"></figure>
+        <figure class="frame frame--photo m-zoom"><img class="frame__img" src="../img/folge-maulwurf-kopf-1376.webp" alt="Ein Maulwurf in seinem Gang unter der Erde, hinter ihm eine Wurzel" data-source="client" data-subject="Szene Maulwurf Gang" srcset="../img/folge-maulwurf-kopf-360.webp 360w, ../img/folge-maulwurf-kopf-480.webp 480w, ../img/folge-maulwurf-kopf-700.webp 700w, ../img/folge-maulwurf-kopf-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
         <div class="wer">
           <h3>Wer macht die Folgen?</h3>
           <p>„Ein Tag im Leben der Tiere“ ist ein Kanal von Ronald Markworth. Mehr von ihm auf <a href="https://roncartoons.de/">roncartoons.de</a>. Eine Folge geht erst online, wenn er sie abgenommen hat.</p>
@@ -386,7 +417,7 @@
         </ul>
       </div>
       <div class="span-6 start-7">
-        <figure class="kanal__bild"><img src="../img/fuchs-800.jpg" srcset="../img/fuchs-400.jpg 400w, ../img/fuchs-800.jpg 800w" sizes="(max-width: 1023px) 100vw, 628px" alt="Ein Fuchs schaut freundlich in die Kamera" loading="lazy" data-source="client" data-subject="Kanalmaskottchen Fuchs"></figure>
+        <figure class="kanal__bild"><img src="../img/fuchs-800.webp" alt="Ein Fuchs schaut freundlich in die Kamera" data-source="client" data-subject="Kanalmaskottchen Fuchs" srcset="../img/fuchs-360.webp 360w, ../img/fuchs-480.webp 480w, ../img/fuchs-700.webp 700w, ../img/fuchs-800.webp 800w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 628px" width="800" height="800" loading="lazy" decoding="async"></figure>
       </div>
     </div>
   </section>

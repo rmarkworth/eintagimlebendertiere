@@ -39,6 +39,8 @@
 <link rel="stylesheet" href="../../assets/motion/motion.css">
 <link rel="stylesheet" href="../../assets/layout/layout.css">
 <style>
+  :where(img[width][height]) { height: auto; }
+  @media (min-width: 768px) and (max-width: 1366px) { .nav__link, .nav__logo, footer a, a.rows__value { min-height: 44px; } .nav__link, .nav__logo, footer a, a.rows__value { display: inline-flex; align-items: center; } }
 /* Schrift selbst gehostet (kein Aufruf bei Google): Figtree für Text und Titel, Lizenz in fonts/LIZENZ.txt */
 @font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url(../../fonts/figtree-latin.woff2) format("woff2"); }
 :root {
@@ -59,7 +61,7 @@
 <link rel="modulepreload" href="../../assets/moments/moments.js">
 <link rel="modulepreload" href="../../assets/moments/lib.js">
 <link rel="modulepreload" href="../../assets/moments/word-highlight/moment.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/de/biene/","url":"https://eintagimlebendertiere.de/de/biene/","name":"Honigbiene: Wie entsteht Honig? Einfach erklärt","description":"Wie entsteht Honig? Geprüfte Fakten zur Honigbiene mit Quellen und Antworten auf häufige Fragen, zur Folge „Ein Tag im Leben einer Honigbiene“.","inLanguage":"de","isPartOf":{"@type":"WebSite","name":"Ein Tag im Leben der Tiere","url":"https://eintagimlebendertiere.de/de/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-biene-v2-de.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://eintagimlebendertiere.de/de/"},{"@type":"ListItem","position":2,"name":"Folgen","item":"https://eintagimlebendertiere.de/de/#folgen"},{"@type":"ListItem","position":3,"name":"Ein Tag im Leben einer Honigbiene","item":"https://eintagimlebendertiere.de/de/biene/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie entsteht Honig?","acceptedAnswer":{"@type":"Answer","text":"Sammelbienen bringen Nektar oder Honigtau in der Honigblase zum Stock, wo Stockbienen ihn mit Enzymen anreichern. Durch Umlagern und Fächeln verdunstet Wasser, erst dann verschließen die Bienen die Zelle mit Wachs."}},{"@type":"Question","name":"Wofür brauchen Bienen den Honig?","acceptedAnswer":{"@type":"Answer","text":"Als Vorrat: Honig ist haltbar und ernährt das Volk, wenn es keinen Nektar und keinen Honigtau gibt."}},{"@type":"Question","name":"Wie viele Blüten braucht ein Glas Honig?","acceptedAnswer":{"@type":"Answer","text":"Etwa zwei Millionen. Das ist der Durchschnitt für ein Glas mit 500 Gramm Blütenhonig, verteilt auf rund 40.000 Ausflüge des ganzen Volkes, nicht auf eine einzelne Biene."}},{"@type":"Question","name":"Wie sagen Bienen einander, wo es Futter gibt?","acceptedAnswer":{"@type":"Answer","text":"Mit einem Tanz auf der Wabe. Die Richtung des Schwänzellaufs zeigt die Flugrichtung relativ zur Sonne, seine Länge die Entfernung. So können weitere Sammlerinnen gezielt zur Futterquelle fliegen."}},{"@type":"Question","name":"Wie weit fliegen Bienen?","acceptedAnswer":{"@type":"Answer","text":"Meist sammeln sie ein bis zwei Kilometer vom Stock entfernt, möglich sind bis zu zehn Kilometer. Bei Obst sind es nur etwa 500 Meter. Wie weit genau, hängt von Tracht, Witterung und Volksstärke ab."}},{"@type":"Question","name":"Bei welchem Wetter fliegen Bienen aus?","acceptedAnswer":{"@type":"Answer","text":"Am liebsten bei Sonne und Wärme. An Sonnentagen fliegen sie schon ab 8 Grad, sonst ab etwa 10 Grad."}},{"@type":"Question","name":"Wie lange lebt eine Biene?","acceptedAnswer":{"@type":"Answer","text":"Das hängt von der Jahreszeit ab: Sommerbienen leben ungefähr fünf bis sechs Wochen, Winterbienen mehrere Monate. Als Sammelbiene ist sie erst in der zweiten Lebenshälfte unterwegs."}},{"@type":"Question","name":"Halten Bienen Winterschlaf?","acceptedAnswer":{"@type":"Answer","text":"Nein, sie bleiben im Winter aktiv. Das Volk zehrt von seinen Honigvorräten und erzeugt in der Traube selbst Wärme."}},{"@type":"Question","name":"Wie viele Bienen leben in einem Volk?","acceptedAnswer":{"@type":"Answer","text":"Viele Tausend Arbeiterinnen, im Sommer Zehntausende, dazu eine Königin und im Sommerhalbjahr Drohnen. Die genaue Zahl hängt von der Jahreszeit ab."}},{"@type":"Question","name":"Wie lange dauert es vom Ei bis zur fertigen Biene?","acceptedAnswer":{"@type":"Answer","text":"Bei der Arbeiterin dauert es 21 Tage, also drei Wochen. Bei der Königin sind es 16 und beim Drohn 24 Tage."}}]},{"@type":"VideoObject","name":"Ein Tag im Leben einer Honigbiene","description":"In der Folge sieht Ihr Kind, wie Honigbienen Nektar sammeln, wie Stockbienen daraus Honig machen und warum dafür sehr viele Bienen zusammenarbeiten.","inLanguage":"de","thumbnailUrl":"https://eintagimlebendertiere.de/img/titel-biene-de-v2.jpg","uploadDate":"2026-12-14T15:00:00+01:00","url":"https://www.youtube.com/watch?v=FTx_qvbh_ko"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/de/biene/","url":"https://eintagimlebendertiere.de/de/biene/","name":"Honigbiene: Wie entsteht Honig? Einfach erklärt","description":"Wie entsteht Honig? Geprüfte Fakten zur Honigbiene mit Quellen und Antworten auf häufige Fragen, zur Folge „Ein Tag im Leben einer Honigbiene“.","inLanguage":"de","isPartOf":{"@type":"WebSite","name":"Ein Tag im Leben der Tiere","url":"https://eintagimlebendertiere.de/de/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-biene-v2-de.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://eintagimlebendertiere.de/de/"},{"@type":"ListItem","position":2,"name":"Folgen","item":"https://eintagimlebendertiere.de/de/#folgen"},{"@type":"ListItem","position":3,"name":"Ein Tag im Leben einer Honigbiene","item":"https://eintagimlebendertiere.de/de/biene/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie entsteht Honig?","acceptedAnswer":{"@type":"Answer","text":"Sammelbienen bringen Nektar oder Honigtau in der Honigblase zum Stock, wo Stockbienen ihn mit Enzymen anreichern. Durch Umlagern und Fächeln verdunstet Wasser, erst dann verschließen die Bienen die Zelle mit Wachs."}},{"@type":"Question","name":"Wofür brauchen Bienen den Honig?","acceptedAnswer":{"@type":"Answer","text":"Als Vorrat: Honig ist haltbar und ernährt das Volk, wenn es keinen Nektar und keinen Honigtau gibt."}},{"@type":"Question","name":"Wie viele Blüten braucht ein Glas Honig?","acceptedAnswer":{"@type":"Answer","text":"Etwa zwei Millionen. Das ist der Durchschnitt für ein Glas mit 500 Gramm Blütenhonig, verteilt auf rund 40.000 Ausflüge des ganzen Volkes, nicht auf eine einzelne Biene."}},{"@type":"Question","name":"Wie sagen Bienen einander, wo es Futter gibt?","acceptedAnswer":{"@type":"Answer","text":"Mit einem Tanz auf der Wabe. Die Richtung des Schwänzellaufs zeigt die Flugrichtung relativ zur Sonne, seine Länge die Entfernung. So können weitere Sammlerinnen gezielt zur Futterquelle fliegen."}},{"@type":"Question","name":"Wie weit fliegen Bienen?","acceptedAnswer":{"@type":"Answer","text":"Meist sammeln sie ein bis zwei Kilometer vom Stock entfernt, möglich sind bis zu zehn Kilometer. Bei Obst sind es nur etwa 500 Meter. Wie weit genau, hängt von Tracht, Witterung und Volksstärke ab."}},{"@type":"Question","name":"Bei welchem Wetter fliegen Bienen aus?","acceptedAnswer":{"@type":"Answer","text":"Am liebsten bei Sonne und Wärme. An Sonnentagen fliegen sie schon ab 8 Grad, sonst ab etwa 10 Grad."}},{"@type":"Question","name":"Wie lange lebt eine Biene?","acceptedAnswer":{"@type":"Answer","text":"Das hängt von der Jahreszeit ab: Sommerbienen leben ungefähr fünf bis sechs Wochen, Winterbienen mehrere Monate. Als Sammelbiene ist sie erst in der zweiten Lebenshälfte unterwegs."}},{"@type":"Question","name":"Halten Bienen Winterschlaf?","acceptedAnswer":{"@type":"Answer","text":"Nein, sie bleiben im Winter aktiv. Das Volk zehrt von seinen Honigvorräten und erzeugt in der Traube selbst Wärme."}},{"@type":"Question","name":"Wie viele Bienen leben in einem Volk?","acceptedAnswer":{"@type":"Answer","text":"Viele Tausend Arbeiterinnen, im Sommer Zehntausende, dazu eine Königin und im Sommerhalbjahr Drohnen. Die genaue Zahl hängt von der Jahreszeit ab."}},{"@type":"Question","name":"Wie lange dauert es vom Ei bis zur fertigen Biene?","acceptedAnswer":{"@type":"Answer","text":"Bei der Arbeiterin dauert es 21 Tage, also drei Wochen. Bei der Königin sind es 16 und beim Drohn 24 Tage."}},{"@type":"Question","name":"Was machen Bienen im Winter?","acceptedAnswer":{"@type":"Answer","text":"Das Volk rückt im Stock zu einer Traube zusammen, mit der Königin in der Mitte. Es lebt dann vom Honigvorrat oder vom Zuckerwasser des Imkers."}},{"@type":"Question","name":"Was sind Pollenhöschen?","acceptedAnswer":{"@type":"Answer","text":"So heißen die Päckchen aus Blütenstaub an den Hinterbeinen einer Arbeiterin. Sie trägt den Blütenstaub in kleinen Körbchen nach Hause."}}]},{"@type":"VideoObject","name":"Ein Tag im Leben einer Honigbiene","description":"In der Folge sieht Ihr Kind, wie Honigbienen Nektar sammeln, wie Stockbienen daraus Honig machen und warum dafür sehr viele Bienen zusammenarbeiten.","inLanguage":"de","thumbnailUrl":"https://eintagimlebendertiere.de/img/titel-biene-de-v2.jpg","uploadDate":"2026-12-14T15:00:00+01:00","url":"https://www.youtube.com/watch?v=FTx_qvbh_ko"}]}</script>
 <style>
   .nav__logo img { display: block; height: 28px; width: auto; }
   @media (max-width: 420px) { .nav__logo img { height: 22px; } }
@@ -144,13 +146,15 @@
   .band--frei > picture.layer img { object-position: var(--ox, 50%) 50%; }
   html body main > section.band--frei.band--rechts:not(#q) > .wrap { display: flex; flex-direction: column; align-items: flex-end; }
   @media (min-width: 1024px) { html body main > section.band--frei.band--unten:not(#q) { align-items: flex-end; } html body main > section.band--frei.band--unten:not(#q) > .wrap { align-self: flex-end; margin-bottom: var(--s-6); } }
+  /* Maulwurf sitzt mittig: Karte links, Bild nach rechts vergroessert, damit sie Kopf und Koerper frei laesst */
+  @media (min-width: 1024px) { .hero__bg img[src*="folge-maulwurf-kopf"] { scale: 1.3; transform-origin: 0% 60%; } }
   .band--frei .band__karte { max-width: min(46%, 640px); padding: var(--s-5) var(--s-6); border-radius: var(--s-3); background: rgba(14,11,7,.8); margin-top: var(--s-7); }
   html body main > section.band--frei:not(#q) .mo-wh__text { font-size: clamp(26px, 3.1vw, 46px); max-width: none; }
   .band--frei .fact__src { margin-top: var(--s-3); }
   @media (min-width: 1024px) { html body main > section.band--frei.band--breit:not(#q) .band__karte { max-width: 74%; margin-top: var(--s-2); } }
   @media (max-width: 1023px) {
     html body main > section.band--frei:not(#q) { display: flex; flex-direction: column; align-items: stretch; background: #17130d; padding-block: 0; }
-    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: 62svh; }
+    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: var(--hh, 62svh); }
     .band--frei > picture.layer img { object-position: var(--oxh, 50%) 50%; }
     html body main > section.band--frei.band--rechts:not(#q) > .wrap { flex-direction: row; align-items: center; }
     html body main > section#antwort.band--frei:not(#q) > .wrap { margin-top: 0; }
@@ -196,9 +200,6 @@
     .tafel--bild .tafel__liste { margin-top: 88px; row-gap: 88px; }
     .tafel--bild .tafel__liste p:not(.fact__src) { font-size: clamp(22px, 2.35vw, 38px); }
   }
-  /* Fuchs: Streifenbild ganz zeigen, auf Schwarz (Nutzer 2026-12-12) */
-  .frame--schwarz { background: #000; }
-  .frame--schwarz .frame__img { object-fit: contain; }
   @media (min-width: 768px) { .tafel > .wrap { padding-top: 56px; } }
   .tafel :is(h2, p) { color: #fff; }
   .tafel__liste { list-style: none; margin: var(--s-5) 0 0; padding: 0; row-gap: var(--s-5); align-content: space-around; counter-reset: tafel; }
@@ -276,7 +277,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Zum Inhalt</a>
-    <a class="nav__logo" href="../"><img src="../../img/logo-de.png" alt="Ein Tag im Leben der Tiere" width="252" height="28"></a>
+    <a class="nav__logo" href="../"><img src="../../img/logo-de-500.webp" alt="Ein Tag im Leben der Tiere" srcset="../../img/logo-de-252.webp 252w, ../../img/logo-de-500.webp 500w" sizes="252px" width="252" height="28"></a>
     <nav class="nav__links" aria-label="Hauptmenü">
       <div class="nav__item"><a class="nav__link" href="../#eltern">Für Eltern</a></div>
       <div class="nav__item">
@@ -296,11 +297,11 @@
               <a href="../igel/">Der Igel<span>Wie schützen ihn die Stacheln?</span></a>
               <a href="../eichhoernchen/">Das Eichhörnchen<span>Wie überwintert es?</span></a>
               <a href="../eule/">Die Schleiereule<span>Warum ist sie so leise?</span></a>
-              <a href="../fledermaus/">Die Fledermaus<span>Wie findet sie den Weg?</span></a>
+              <a href="../loewe/">Der Löwe<span>Warum hat er eine Mähne?</span></a>
               <a href="../pinguin/">Der Kaiserpinguin<span>Warum watschelt er?</span></a>
             </div>
             <a class="menu-card span-3 start-10" href="../#tag">
-              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-800.jpg" loading="lazy" alt="Eine Sommerwiese mit einem großen Baum" data-source="client" data-subject="Kanal-Landschaft Sommer"></div>
+              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-1376.webp" alt="Eine Sommerwiese mit einem großen Baum" data-source="client" data-subject="Kanal-Landschaft Sommer" srcset="../../img/landschaft-sommer-360.webp 360w, ../../img/landschaft-sommer-480.webp 480w, ../../img/landschaft-sommer-700.webp 700w, ../../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 400px" width="1376" height="768" loading="lazy" decoding="async"></div>
               <span class="t-card">Ein ganzer Tag</span>
               <span class="t-small muted">So läuft eine Folge ab</span>
             </a>
@@ -323,11 +324,11 @@
 
 <main id="top">
   <section class="hero hero--photo" data-enter data-calm="right" aria-labelledby="hero-h">
-    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-biene-kopf-1376.jpg" srcset="../../img/folge-biene-kopf-700.jpg 700w, ../../img/folge-biene-kopf-1376.jpg 1376w" sizes="(max-width: 639px) 1200px, 100vw" alt="Eine Honigbiene sitzt auf einer Apfelblüte an einem Zweig, dahinter ein blühender Apfelgarten" fetchpriority="high" data-source="client" data-subject="Szene Biene Apfelgarten" style="--ly-pos: 50% 50%; --ly-pos-phone: 30% 50%"></picture>
+    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-biene-kopf-1376.webp" alt="Eine Honigbiene sitzt auf einer Apfelblüte an einem Zweig, dahinter ein blühender Apfelgarten" fetchpriority="high" data-source="client" data-subject="Szene Biene 13" style="--ly-pos: 50% 50%; --ly-pos-phone: 50% 50%" srcset="../../img/folge-biene-kopf-360.webp 360w, ../../img/folge-biene-kopf-480.webp 480w, ../../img/folge-biene-kopf-700.webp 700w, ../../img/folge-biene-kopf-1376.webp 1376w" sizes="(max-width: 767px) 120vw, 100vw" width="1376" height="768"></picture>
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Honigbiene: Wie entsteht Honig?</h1>
-        <div class="folge"><a class="folge__bild" href="https://www.youtube.com/watch?v=FTx_qvbh_ko" aria-label="„Ein Tag im Leben einer Honigbiene“ auf YouTube ansehen (3:30)"><img src="../../img/titel-biene-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben einer Honigbiene“" width="960" height="540"><span class="folge__badge" aria-hidden="true">▶ 3:30</span></a><p class="folge__zeile"><a href="https://www.youtube.com/watch?v=FTx_qvbh_ko">„Ein Tag im Leben einer Honigbiene“ auf YouTube ansehen</a> <a href="https://www.youtube.com/@EinTagImLebenDerTiere?sub_confirmation=1">Kanal abonnieren</a></p></div>
+        <div class="folge"><a class="folge__bild" href="https://www.youtube.com/watch?v=FTx_qvbh_ko" aria-label="„Ein Tag im Leben einer Honigbiene“ auf YouTube ansehen (3:30)"><img src="../../img/titel-biene-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben einer Honigbiene“" srcset="../../img/titel-biene-de-v2-480.jpg 480w, ../../img/titel-biene-de-v2.jpg 960w" sizes="(max-width: 767px) 88vw, 480px" width="960" height="540"><span class="folge__badge" aria-hidden="true">▶ 3:30</span></a><p class="folge__zeile"><a href="https://www.youtube.com/watch?v=FTx_qvbh_ko">„Ein Tag im Leben einer Honigbiene“ auf YouTube ansehen</a> <a href="https://www.youtube.com/@EinTagImLebenDerTiere?sub_confirmation=1">Kanal abonnieren</a></p></div>
         <p class="hero__lead">Die Folge „Ein Tag im Leben einer Honigbiene“ dauert etwa 3 Minuten. Hier können Eltern die Fakten dazu nachlesen, mit Quellen.</p>
       </div>
     </div></div>
@@ -346,12 +347,12 @@
           <li><span class="rows__name">Wie geprüft</span><p>Zu jeder Aussage gibt es eine Quelle. Was wir nicht belegen können, lassen wir weg.</p></li>
         </ul>
       </div>
-      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-biene-frage-1376.jpg" srcset="../../img/folge-biene-frage-700.jpg 700w, ../../img/folge-biene-frage-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Ein Glas Honig auf einem Holzbrett, daneben ein Bienenstock unter einem Baum" loading="lazy" data-source="client" data-subject="Szene Biene Honig"></figure>
+      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-biene-frage-1376.webp" alt="Ein Glas Honig auf einem Holzbrett, daneben ein Bienenstock unter einem Baum" data-source="client" data-subject="Szene Biene 31" srcset="../../img/folge-biene-frage-360.webp 360w, ../../img/folge-biene-frage-480.webp 480w, ../../img/folge-biene-frage-700.webp 700w, ../../img/folge-biene-frage-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
   <section class="section statement grow band--frei band--rechts" id="antwort" data-moment="word-highlight" style="--ox:50%;--oxh:30%" aria-label="Die Antwort in einem Satz">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-biene-b-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Biene Wabe"></picture>
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-biene-b-1376.webp" alt="" data-source="client" data-subject="Szene Biene 16" srcset="../../img/folge-biene-b-360.webp 360w, ../../img/folge-biene-b-480.webp 480w, ../../img/folge-biene-b-700.webp 700w, ../../img/folge-biene-b-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Sammelbienen bringen den Nektar in den Stock, Stockbienen machen daraus <strong>Honig</strong>. Dafür arbeiten sehr viele Bienen zusammen.</p></div>
     </div>
@@ -360,7 +361,7 @@
   <section class="section grow tafel tafel--bild" id="tafel" aria-labelledby="tafel-h" style="--h:2;--hm:2;--ox:50%">
     <div class="wrap">
       <div class="section-head"><h2 id="tafel-h">Das Erstaunlichste über die Honigbiene</h2></div>
-      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-biene-faq-1376.jpg" srcset="../../img/folge-biene-faq-700.jpg 700w, ../../img/folge-biene-faq-1376.jpg 1376w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" alt="Zwei Bienen berühren sich auf der Wabe, darunter glänzt Honig" loading="lazy" data-source="client" data-subject="Szene Biene Wabe nah"></figure>
+      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-biene-faq-1376.webp" alt="Zwei Honigbienen stehen sich auf einer Wabe gegenüber und berühren sich mit den Fühlern" data-source="client" data-subject="Szene Biene 23" srcset="../../img/folge-biene-faq-360.webp 360w, ../../img/folge-biene-faq-480.webp 480w, ../../img/folge-biene-faq-700.webp 700w, ../../img/folge-biene-faq-1376.webp 1376w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <ol class="tafel__liste grid fill">
         <li class="span-4"><p>Für ein Glas Honig mit 500 Gramm besuchen die Bienen eines Volkes etwa zwei Millionen Blüten.</p><p class="fact__src">Quellen: <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Quelle 3">3</a></p></li>
         <li class="span-4"><p>Mit einem Tanz zeigen Bienen einander, in welcher Richtung das Futter liegt.</p><p class="fact__src">Quellen: <a href="#q4" aria-label="Quelle 4">4</a></p></li>
@@ -372,7 +373,7 @@
     </div>
   </section>
 
-  <section class="section grow theme tint theme--pic" id="t-honig" aria-labelledby="t-honig-h" style="--h:2;--hm:2;--fz:1.21;--sp:3.16;--fp:47.5px;--band:#F4C542;--band-ink:#221A06">
+  <section class="section grow theme tint theme--pic" id="t-honig" aria-labelledby="t-honig-h" style="--h:2;--hm:2;--fz:1.21;--sp:3.16;--fp:49.6px;--band:#F4C542;--band-ink:#221A06">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head"><h2 id="t-honig-h">So entsteht Honig im Bienenstock</h2></div>
@@ -385,11 +386,11 @@
           <details class="fact" open><summary><span>Vorrat fürs Volk</span></summary><p>Zucker, Enzyme und weitere Inhaltsstoffe machen Honig haltbar. So wird er zum Vorrat des Volkes für Zeiten ohne Nektar und Honigtau, vor allem für den Winter.</p><p class="fact__src">Quellen: <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q9" aria-label="Quelle 9">9</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-a-1376.jpg" srcset="../../img/folge-biene-a-700.jpg 700w, ../../img/folge-biene-a-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Bienen laufen am Eingang des Stocks, einige tragen gelbe Pollenhöschen" loading="lazy" data-source="client" data-subject="Szene Biene Stockeingang"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-a-1376.webp" alt="Honigbienen geben auf der Wabe einen Tropfen Nektar weiter" data-source="client" data-subject="Szene Biene 22" srcset="../../img/folge-biene-a-360.webp 360w, ../../img/folge-biene-a-480.webp 480w, ../../img/folge-biene-a-700.webp 700w, ../../img/folge-biene-a-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section grow theme theme--pic" id="t-verstaendigung" aria-labelledby="t-verstaendigung-h" style="--h:2;--hm:2;--fz:1.22;--sp:2.04;--fp:22.4px">
+  <section class="section grow theme theme--pic" id="t-verstaendigung" aria-labelledby="t-verstaendigung-h" style="--h:2;--hm:2;--fz:1.22;--sp:2.04;--fp:24.3px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head"><h2 id="t-verstaendigung-h">Der Schwänzeltanz: So zeigen Honigbienen den Weg zum Futter</h2></div>
@@ -402,19 +403,19 @@
           <details class="fact" open><summary><span>Rundtanz</span></summary><p>Liegt das Futter ganz nah, weniger als etwa hundert Meter vom Stock entfernt, tanzen Bienen einen Rundtanz statt eines Richtungstanzes.</p><p class="fact__src">Quellen: <a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q17" aria-label="Quelle 17">17</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-c-1376.jpg" srcset="../../img/folge-biene-c-700.jpg 700w, ../../img/folge-biene-c-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Eine Biene in einer bunten Blumenwiese unter einem großen Baum" loading="lazy" data-source="client" data-subject="Szene Biene Wiese"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-c-1376.webp" alt="Eine hervorgehobene Honigbiene tanzt auf der Wabe, andere Bienen sitzen um sie herum" data-source="client" data-subject="Szene Biene 19" srcset="../../img/folge-biene-c-360.webp 360w, ../../img/folge-biene-c-480.webp 480w, ../../img/folge-biene-c-700.webp 700w, ../../img/folge-biene-c-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section statement grow band band--frei band--links" id="kern-1" data-moment="word-highlight" style="--bz:7.5;--ox:50%;--oxh:72%" aria-label="Für ein Glas Honig mit 500 Gramm besuchen die Bienen eines Volkes im Durchschnitt etwa zwei Millionen Blüten.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-biene-i-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Biene Stock Wiese"></picture>
+  <section class="section statement grow band band--frei band--links" id="kern-1" data-moment="word-highlight" style="--bz:3.5;--ox:50%;--oxh:71%" aria-label="Für ein Glas Honig mit 500 Gramm besuchen die Bienen eines Volkes im Durchschnitt etwa zwei Millionen Blüten.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-biene-i-1376.webp" alt="" data-source="client" data-subject="Szene Biene 15" srcset="../../img/folge-biene-i-360.webp 360w, ../../img/folge-biene-i-480.webp 480w, ../../img/folge-biene-i-700.webp 700w, ../../img/folge-biene-i-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Für ein Glas Honig mit 500 Gramm besuchen die Bienen eines Volkes im Durchschnitt etwa zwei Millionen Blüten.</p>
       <p class="fact__src">Quellen: <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Quelle 3">3</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme theme--pic" id="t-sammeln" aria-labelledby="t-sammeln-h" style="--h:2;--hm:2;--fz:1.2;--sp:1.97;--fp:24.4px">
+  <section class="section grow theme theme--pic" id="t-sammeln" aria-labelledby="t-sammeln-h" style="--h:2;--hm:2;--fz:1.2;--sp:1.97;--fp:26.2px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head"><h2 id="t-sammeln-h">Wie weit Honigbienen fliegen und welche Blüten sie besuchen</h2></div>
@@ -427,15 +428,15 @@
           <details class="fact" open><summary><span>Flugwetter</span></summary><p>Ab etwa 10 Grad Celsius fliegen Bienen aus, am liebsten ab etwa 20 Grad. Sonne lockt sie hinaus, trübes Wetter bremst sie, starker Wind und Regen halten sie im Stock.</p><p class="fact__src">Quellen: <a href="#q22" aria-label="Quelle 22">22</a><span class="sep">, </span><a href="#q26" aria-label="Quelle 26">26</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-d-1376.jpg" srcset="../../img/folge-biene-d-700.jpg 700w, ../../img/folge-biene-d-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Bienen krabbeln auf einer Honigwabe" loading="lazy" data-source="client" data-subject="Szene Biene Honigwabe"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-d-1376.webp" alt="Eine Honigbiene fliegt über eine bunte Blumenwiese" data-source="client" data-subject="Szene Biene 09" srcset="../../img/folge-biene-d-360.webp 360w, ../../img/folge-biene-d-480.webp 480w, ../../img/folge-biene-d-700.webp 700w, ../../img/folge-biene-d-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-lebenslauf" aria-labelledby="t-lebenslauf-h" style="--h:2;--hm:2;--fz:1.21;--sp:3.2;--fp:47.2px;--ar:1184 / 628">
+  <section class="section grow theme theme--wide" id="t-lebenslauf" aria-labelledby="t-lebenslauf-h" style="--h:2;--hm:2;--fz:1.21;--sp:3.2;--fp:45.7px;--ar:1184 / 628;--arp:1.53 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-lebenslauf-h">Vom Ei zur Sammelbiene: Was eine Arbeiterin im Leben macht</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Vom Ei bis zur fertigen Arbeiterin vergehen 21 Tage. Dann arbeitet sie zuerst im Stock und fliegt erst in der zweiten Hälfte ihres Lebens als Sammelbiene hinaus. Sammelbiene ist also eine Aufgabe und kein eigener Bienentyp.</p><p class="fact__src">Quellen: <a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a><span class="sep">, </span><a href="#q17" aria-label="Quelle 17">17</a><span class="sep">, </span><a href="#q18" aria-label="Quelle 18">18</a><span class="sep">, </span><a href="#q27" aria-label="Quelle 27">27</a></p></div><div class="span-6"><aside class="staunen"><span class="staunen__k">Erstaunlich</span><p>Auch Bienen schlafen: Die älteren Arbeiterinnen, die Flugbienen, schlafen nachts mehr und tiefer als am Tag.</p><p class="fact__src">Quellen: <a href="#q8" aria-label="Quelle 8">8</a></p></aside></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-e-1376.jpg" srcset="../../img/folge-biene-e-700.jpg 700w, ../../img/folge-biene-e-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Eine Honigbiene mit gelben Pollenhöschen sitzt auf einer großen Apfelblüte" loading="lazy" data-source="client" data-subject="Szene Biene Blüte nah"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-e-1376.webp" alt="Eine Arbeiterin sitzt an den Zellen einer Wabe" data-source="client" data-subject="Szene Biene 27" srcset="../../img/folge-biene-e-360.webp 360w, ../../img/folge-biene-e-480.webp 480w, ../../img/folge-biene-e-700.webp 700w, ../../img/folge-biene-e-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Erst Innendienst</span></summary><p>Zuerst putzt die junge Arbeiterin Zellen, dann füttert sie als Ammenbiene Larven und Königin. Später baut sie Waben, trägt Futter um, bewacht den Eingang und nimmt Nektar an.</p><p class="fact__src">Quellen: <a href="#q16" aria-label="Quelle 16">16</a><span class="sep">, </span><a href="#q17" aria-label="Quelle 17">17</a><span class="sep">, </span><a href="#q18" aria-label="Quelle 18">18</a></p></details>
@@ -448,19 +449,19 @@
     </div>
   </section>
 
-  <section class="section statement grow band" id="kern-2" style="--bz:7.0" aria-label="In der Wintertraube heizen die Bienen mit ihren Muskeln und wechseln sich am Rand ab. Außen hat die Traube etwa 13 Grad Celsius.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-biene-q-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Biene Wabe warm"></picture>
-    <div class="wrap">
+  <section class="section statement grow band band--frei band--links" id="kern-2" style="--bz:3.5;--ox:0%;--oxh:33%" aria-label="In der Wintertraube heizen die Bienen mit ihren Muskeln und wechseln sich am Rand ab. Außen hat die Traube etwa 13 Grad Celsius.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-biene-q-1376.webp" alt="" data-source="client" data-subject="Szene Biene 28" srcset="../../img/folge-biene-q-360.webp 360w, ../../img/folge-biene-q-480.webp 480w, ../../img/folge-biene-q-700.webp 700w, ../../img/folge-biene-q-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
+    <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">In der Wintertraube heizen die Bienen mit ihren Muskeln und wechseln sich am Rand ab. Außen hat die Traube etwa 13 Grad Celsius.</p>
-      <p class="fact__src">Quellen: <a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></p>
+      <p class="fact__src">Quellen: <a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-volk" aria-labelledby="t-volk-h" style="--h:2;--hm:2;--fz:1.25;--sp:2.99;--fp:54.4px;--ar:16 / 7">
+  <section class="section grow theme theme--wide" id="t-volk" aria-labelledby="t-volk-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:53.4px;--ar:1184 / 566;--arp:1.53 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-volk-h">So lebt ein Honigbienenvolk</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Ein Bienenvolk besteht aus vielen Tausend Arbeiterinnen, im Sommer aus Zehntausenden, dazu einer Königin und im Sommerhalbjahr Drohnen, den Männchen. In der Natur wohnt es in einer geschützten Höhle, etwa einem hohlen Baum, in der die Waben senkrecht hängen.</p><p class="fact__src">Quellen: <a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a><span class="sep">, </span><a href="#q17" aria-label="Quelle 17">17</a><span class="sep">, </span><a href="#q25" aria-label="Quelle 25">25</a><span class="sep">, </span><a href="#q28" aria-label="Quelle 28">28</a><span class="sep">, </span><a href="#q29" aria-label="Quelle 29">29</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-f-1376.jpg" srcset="../../img/folge-biene-f-700.jpg 700w, ../../img/folge-biene-f-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Eine Biene sitzt auf einer Wabe, umgeben von weiteren Bienen" loading="lazy" data-source="client" data-subject="Szene Biene Wabe Nahaufnahme"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-f-1376.webp" alt="Viele Honigbienen am Flugloch ihres Bienenstocks" data-source="client" data-subject="Szene Biene 05" srcset="../../img/folge-biene-f-360.webp 360w, ../../img/folge-biene-f-480.webp 480w, ../../img/folge-biene-f-700.webp 700w, ../../img/folge-biene-f-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Das Zuhause</span></summary><p>In Deutschland wohnen die meisten Völker heute in Bienenkästen bei Imkern; 2022 waren es 996.000 Völker. Ein Schwarm sucht sich einen geschützten Hohlraum, auch einmal einen Rollladenkasten.</p><p class="fact__src">Quellen: <a href="#q19" aria-label="Quelle 19">19</a><span class="sep">, </span><a href="#q23" aria-label="Quelle 23">23</a><span class="sep">, </span><a href="#q28" aria-label="Quelle 28">28</a><span class="sep">, </span><a href="#q29" aria-label="Quelle 29">29</a></p></details>
@@ -474,11 +475,11 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-koerper" aria-labelledby="t-koerper-h" style="--h:2;--hm:2;--fz:1.25;--sp:1.75;--fp:60.4px;--ar:16 / 7">
+  <section class="section grow theme theme--wide" id="t-koerper" aria-labelledby="t-koerper-h" style="--h:2;--hm:2;--fz:1.25;--sp:1.75;--fp:54.6px;--ar:16 / 7;--arp:1.28 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-koerper-h">So sieht eine Honigbiene aus</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Die Honigbiene (Apis mellifera) ist ein Insekt. Ihr Körper gliedert sich in Kopf, Brust und Hinterleib, verbunden durch eine schmale „Wespentaille“. An der Brust sitzen sechs Beine und vier häutige Flügel.</p><p class="fact__src">Quellen: <a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q17" aria-label="Quelle 17">17</a><span class="sep">, </span><a href="#q23" aria-label="Quelle 23">23</a><span class="sep">, </span><a href="#q24" aria-label="Quelle 24">24</a><span class="sep">, </span><a href="#q27" aria-label="Quelle 27">27</a><span class="sep">, </span><a href="#q29" aria-label="Quelle 29">29</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-g-1376.jpg" srcset="../../img/folge-biene-g-700.jpg 700w, ../../img/folge-biene-g-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Viele Bienen laufen im Halbdunkel am Eingang des Stocks" loading="lazy" data-source="client" data-subject="Szene Biene Eingang dunkel"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-g-1376.webp" alt="Nahaufnahme einer Honigbiene mit Flügeln, Beinen und gestreiftem Hinterleib auf einer Apfelblüte" data-source="client" data-subject="Szene Biene 11" srcset="../../img/folge-biene-g-360.webp 360w, ../../img/folge-biene-g-480.webp 480w, ../../img/folge-biene-g-700.webp 700w, ../../img/folge-biene-g-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Augen</span></summary><p>Am Kopf sitzen zwei große Facettenaugen aus mehreren tausend Einzelaugen und auf der Stirn drei kleine Punktaugen, die die Helligkeit messen. Drohnen haben deutlich größere Augen als Arbeiterinnen.</p><p class="fact__src">Quellen: <a href="#q20" aria-label="Quelle 20">20</a><span class="sep">, </span><a href="#q24" aria-label="Quelle 24">24</a><span class="sep">, </span><a href="#q27" aria-label="Quelle 27">27</a></p></details>
@@ -492,7 +493,7 @@
     </div>
   </section>
 
-  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:7px">
+  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:0px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head">
@@ -508,8 +509,10 @@
         <details><summary>Halten Bienen Winterschlaf?</summary><p>Nein, sie bleiben im Winter aktiv. Das Volk zehrt von seinen Honigvorräten und erzeugt in der Traube selbst Wärme.</p><p class="faq__fuss"><a class="mehr" href="#t-volk">Mehr dazu</a><span class="fact__src">Quellen: <a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q9" aria-label="Quelle 9">9</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a></span></p></details>
         <details><summary>Wie viele Bienen leben in einem Volk?</summary><p>Viele Tausend Arbeiterinnen, im Sommer Zehntausende, dazu eine Königin und im Sommerhalbjahr Drohnen. Die genaue Zahl hängt von der Jahreszeit ab.</p><p class="faq__fuss"><a class="mehr" href="#t-volk">Mehr dazu</a><span class="fact__src">Quellen: <a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a><span class="sep">, </span><a href="#q17" aria-label="Quelle 17">17</a><span class="sep">, </span><a href="#q25" aria-label="Quelle 25">25</a><span class="sep">, </span><a href="#q28" aria-label="Quelle 28">28</a></span></p></details>
         <details><summary>Wie lange dauert es vom Ei bis zur fertigen Biene?</summary><p>Bei der Arbeiterin dauert es 21 Tage, also drei Wochen. Bei der Königin sind es 16 und beim Drohn 24 Tage.</p><p class="faq__fuss"><a class="mehr" href="#t-lebenslauf">Mehr dazu</a><span class="fact__src">Quellen: <a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q17" aria-label="Quelle 17">17</a><span class="sep">, </span><a href="#q27" aria-label="Quelle 27">27</a></span></p></details>
+        <details><summary>Was machen Bienen im Winter?</summary><p>Das Volk rückt im Stock zu einer Traube zusammen, mit der Königin in der Mitte. Es lebt dann vom Honigvorrat oder vom Zuckerwasser des Imkers.</p><p class="faq__fuss"><a class="mehr" href="#t-volk">Mehr dazu</a><span class="fact__src">Quellen: <a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q9" aria-label="Quelle 9">9</a><span class="sep">, </span><a href="#q10" aria-label="Quelle 10">10</a><span class="sep">, </span><a href="#q26" aria-label="Quelle 26">26</a></span></p></details>
+        <details><summary>Was sind Pollenhöschen?</summary><p>So heißen die Päckchen aus Blütenstaub an den Hinterbeinen einer Arbeiterin. Sie trägt den Blütenstaub in kleinen Körbchen nach Hause.</p><p class="faq__fuss"><a class="mehr" href="#t-sammeln">Mehr dazu</a><span class="fact__src">Quellen: <a href="#q16" aria-label="Quelle 16">16</a><span class="sep">, </span><a href="#q23" aria-label="Quelle 23">23</a><span class="sep">, </span><a href="#q24" aria-label="Quelle 24">24</a><span class="sep">, </span><a href="#q25" aria-label="Quelle 25">25</a></span></p></details>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-a-1376.jpg" srcset="../../img/folge-biene-a-700.jpg 700w, ../../img/folge-biene-a-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Bienen laufen am Eingang des Stocks, einige tragen gelbe Pollenhöschen" loading="lazy" data-source="client" data-subject="Szene Biene Stockeingang"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-j-1376.webp" alt="Eine Honigbiene fliegt im Gegenlicht an Mohn und Löwenzahn vorbei" data-source="client" data-subject="Szene Biene 08" srcset="../../img/folge-biene-j-360.webp 360w, ../../img/folge-biene-j-480.webp 480w, ../../img/folge-biene-j-700.webp 700w, ../../img/folge-biene-j-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -517,9 +520,9 @@
     <div class="wrap">
       <div class="section-head"><h2 id="quellen-h">Quellen und Prüfung der Fakten</h2></div>
       <p class="t-lead">Die Nummern bei den Aussagen führen zu den Quellen in dieser Liste. Stufe A ist Fachliteratur, Stufe B sind Fachinstitutionen und Naturschutzverbände, Stufe C sind Wissensmedien, die nur ergänzen. Wo die Quellen eine Aussage nur zum Teil stützen oder voneinander abweichen, schreiben wir „etwa“, „meist“ oder „bis zu“.</p>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-h-1376.jpg" srcset="../../img/folge-biene-h-700.jpg 700w, ../../img/folge-biene-h-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Bienen am hölzernen Eingang eines Stocks" loading="lazy" data-source="client" data-subject="Szene Biene Holzeingang"></figure>
+      <figure class="frame strip m-zoom" style="--arq:1296 / 359"><img class="frame__img" src="../../img/folge-biene-h-1376.webp" alt="Honigbienen laufen und fliegen am Eingang eines alten Bienenstocks" data-source="client" data-subject="Szene Biene 02" srcset="../../img/folge-biene-h-360.webp 360w, ../../img/folge-biene-h-480.webp 480w, ../../img/folge-biene-h-700.webp 700w, ../../img/folge-biene-h-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <details class="fold" open><summary>Alle 29 Quellen anzeigen</summary>
-      <ol class="quellenliste grid qs">
+      <ol class="quellenliste grid qs" style="--qg:6px">
         <li class="span-6" id="q1"><b class="nr">1.</b> <a href="https://www.landwirtschaft.de/landwirtschaftliche-produkte/wie-werden-unsere-lebensmittel-erzeugt/tierische-produkte/honig" rel="noopener">Honig (Erzeugung)</a>, BZL – Bundesanstalt für Landwirtschaft und Ernährung, landwirtschaft.de (Stufe B)</li>
         <li class="span-6" id="q2"><b class="nr">2.</b> <a href="https://www.landwirtschaft.de/einkauf/lebensmittel/tierische-lebensmittel/honig" rel="noopener">Honig (Verbraucherseite)</a>, BZL – Bundesanstalt für Landwirtschaft und Ernährung, landwirtschaft.de (Stufe B)</li>
         <li class="span-6" id="q3"><b class="nr">3.</b> <a href="https://deutscherimkerbund.de/honig/" rel="noopener">Honig (Abschnitt Honiggewinnung)</a>, Deutscher Imkerbund e. V. (Stufe B)</li>
@@ -562,11 +565,11 @@
       <div class="grid">
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../maulwurf/">Maulwurf: Wie lebt er unter der Erde?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-maulwurf-1200.jpg" srcset="../../img/tier-maulwurf-600.jpg 600w, ../../img/tier-maulwurf-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="Ein Maulwurf mit schwarzem Fell und rosa Grabhänden" loading="lazy" data-source="client" data-subject="Figur maulwurf"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-maulwurf-1200.webp" alt="Ein Maulwurf mit schwarzem Fell und rosa Grabhänden" data-source="client" data-subject="Figur maulwurf" srcset="../../img/tier-maulwurf-360.webp 360w, ../../img/tier-maulwurf-480.webp 480w, ../../img/tier-maulwurf-700.webp 700w, ../../img/tier-maulwurf-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../fuchs/">Fuchs: Wie findet er sein Futter?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-fuchs-1200.jpg" srcset="../../img/tier-fuchs-600.jpg 600w, ../../img/tier-fuchs-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="Ein Fuchs mit rotbraunem Fell und großen Ohren" loading="lazy" data-source="client" data-subject="Figur fuchs"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-fuchs-1200.webp" alt="Ein Fuchs mit rotbraunem Fell und großen Ohren" data-source="client" data-subject="Figur fuchs" srcset="../../img/tier-fuchs-360.webp 360w, ../../img/tier-fuchs-480.webp 480w, ../../img/tier-fuchs-700.webp 700w, ../../img/tier-fuchs-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
       </div>
     </div>

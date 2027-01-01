@@ -39,6 +39,8 @@
 <link rel="stylesheet" href="../../assets/motion/motion.css">
 <link rel="stylesheet" href="../../assets/layout/layout.css">
 <style>
+  :where(img[width][height]) { height: auto; }
+  @media (min-width: 768px) and (max-width: 1366px) { .nav__link, .nav__logo, footer a, a.rows__value { min-height: 44px; } .nav__link, .nav__logo, footer a, a.rows__value { display: inline-flex; align-items: center; } }
 /* Schrift selbst gehostet (kein Aufruf bei Google): Figtree für Text und Titel, Lizenz in fonts/LIZENZ.txt */
 @font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url(../../fonts/figtree-latin.woff2) format("woff2"); }
 :root {
@@ -59,7 +61,7 @@
 <link rel="modulepreload" href="../../assets/moments/moments.js">
 <link rel="modulepreload" href="../../assets/moments/lib.js">
 <link rel="modulepreload" href="../../assets/moments/word-highlight/moment.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/en/dog/","url":"https://eintagimlebendertiere.de/en/dog/","name":"Dog: How Does It Sense the World? Explained Simply","description":"How does a dog sense the world? Checked dog facts with sources and answers to common questions, for the kids’ episode “A Day in a Dog’s Life”.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"A Day in an Animal's Life","url":"https://eintagimlebendertiere.de/en/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-hund-v2-en.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://eintagimlebendertiere.de/en/"},{"@type":"ListItem","position":2,"name":"Episodes","item":"https://eintagimlebendertiere.de/en/#folgen"},{"@type":"ListItem","position":3,"name":"A Day in a Dog's Life","item":"https://eintagimlebendertiere.de/en/dog/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How often does a dog sniff?","acceptedAnswer":{"@type":"Answer","text":"Roughly five times a second, so about fifteen times in three seconds. Small dogs and large dogs were measured at much the same rate."}},{"@type":"Question","name":"What is special about a dog’s nose?","acceptedAnswer":{"@type":"Answer","text":"It holds far more smell cells than ours, spread over a much larger lining. The smelling region also lies further back and has its own turbinates, so breathing and smelling are kept more separate than in people."}},{"@type":"Question","name":"Do dogs only see in black and white?","acceptedAnswer":{"@type":"Answer","text":"No. They tell blue and yellow apart well; it is red and green they can hardly distinguish, much like people with red-green colour blindness."}},{"@type":"Question","name":"How sharp is a dog’s eyesight?","acceptedAnswer":{"@type":"Answer","text":"Less sharp than a person’s: for the same detail a dog has to get roughly three times as close. Just how big the gap is depends on the light, the way it is measured and the dog."}},{"@type":"Question","name":"Why do dogs’ eyes glow in the dark?","acceptedAnswer":{"@type":"Answer","text":"Because a mirror-like layer behind the retina reflects light back. That way dim light gets used a second time."}},{"@type":"Question","name":"Is a dog happy when it wags its tail?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. Wagging can go with friendliness, but also with fear or aggression, so it is worth looking at the whole dog and the situation."}},{"@type":"Question","name":"What does it mean when a dog drops its front end and keeps its rear in the air?","acceptedAnswer":{"@type":"Answer","text":"That is a play bow. It happens during play and comes across as an invitation; the partner usually joins in at once."}},{"@type":"Question","name":"Why do dogs pant?","acceptedAnswer":{"@type":"Answer","text":"Mainly to cool down: as a dog pants, water evaporates from its tongue and mouth, since it can hardly sweat. But panting also occurs when a dog is excited or stressed."}},{"@type":"Question","name":"How long does a dog sleep each day?","acceptedAnswer":{"@type":"Answer","text":"Adult dogs sleep about 10 hours a day on average. Depending on age, size and how they are kept, it can also be 8 or 14 hours."}},{"@type":"Question","name":"Are dogs descended from wolves?","acceptedAnswer":{"@type":"Answer","text":"Yes, from the grey wolf, and most likely from a wolf population that no longer exists. Dogs were living in Europe more than 14,000 years ago; when and where it all began is not known."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/en/dog/","url":"https://eintagimlebendertiere.de/en/dog/","name":"Dog: How Does It Sense the World? Explained Simply","description":"How does a dog sense the world? Checked dog facts with sources and answers to common questions, for the kids’ episode “A Day in a Dog’s Life”.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"A Day in an Animal's Life","url":"https://eintagimlebendertiere.de/en/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-hund-v2-en.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://eintagimlebendertiere.de/en/"},{"@type":"ListItem","position":2,"name":"Episodes","item":"https://eintagimlebendertiere.de/en/#folgen"},{"@type":"ListItem","position":3,"name":"A Day in a Dog's Life","item":"https://eintagimlebendertiere.de/en/dog/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How often does a dog sniff?","acceptedAnswer":{"@type":"Answer","text":"Roughly five times a second, so about fifteen times in three seconds. Small dogs and large dogs were measured at much the same rate."}},{"@type":"Question","name":"What is special about a dog’s nose?","acceptedAnswer":{"@type":"Answer","text":"It holds far more smell cells than ours, spread over a much larger lining. The smelling region also lies further back and has its own turbinates, so breathing and smelling are kept more separate than in people."}},{"@type":"Question","name":"Do dogs only see in black and white?","acceptedAnswer":{"@type":"Answer","text":"No. They tell blue and yellow apart well; it is red and green they can hardly distinguish, much like people with red-green colour blindness."}},{"@type":"Question","name":"How sharp is a dog’s eyesight?","acceptedAnswer":{"@type":"Answer","text":"Less sharp than a person’s: for the same detail a dog has to get roughly three times as close. Just how big the gap is depends on the light, the way it is measured and the dog."}},{"@type":"Question","name":"Why do dogs’ eyes glow in the dark?","acceptedAnswer":{"@type":"Answer","text":"Because a mirror-like layer behind the retina reflects light back. That way dim light gets used a second time."}},{"@type":"Question","name":"Is a dog happy when it wags its tail?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. Wagging can go with friendliness, but also with fear or aggression, so it is worth looking at the whole dog and the situation."}},{"@type":"Question","name":"What does it mean when a dog drops its front end and keeps its rear in the air?","acceptedAnswer":{"@type":"Answer","text":"That is a play bow. It happens during play and comes across as an invitation; the partner usually joins in at once."}},{"@type":"Question","name":"Why do dogs pant?","acceptedAnswer":{"@type":"Answer","text":"Mainly to cool down: as a dog pants, water evaporates from its tongue and mouth, since it can hardly sweat. But panting also occurs when a dog is excited or stressed."}},{"@type":"Question","name":"How long does a dog sleep each day?","acceptedAnswer":{"@type":"Answer","text":"Adult dogs sleep about 10 hours a day on average. Depending on age, size and how they are kept, it can also be 8 or 14 hours."}},{"@type":"Question","name":"Are dogs descended from wolves?","acceptedAnswer":{"@type":"Answer","text":"Yes, from the grey wolf, and most likely from a wolf population that no longer exists. Dogs were living in Europe more than 14,000 years ago; when and where it all began is not known."}},{"@type":"Question","name":"Can dogs sweat?","acceptedAnswer":{"@type":"Answer","text":"Hardly. A dog’s sweat glands are mainly in its paws. To cool down it pants, which lets water evaporate from the tongue and mouth."}},{"@type":"Question","name":"How many teeth does a dog have?","acceptedAnswer":{"@type":"Answer","text":"Usually 42 once the dog is an adult. Individual dogs and some breeds can have more or fewer."}}]}]}</script>
 <style>
   .nav__logo img { display: block; height: 28px; width: auto; }
   @media (max-width: 420px) { .nav__logo img { height: 22px; } }
@@ -144,13 +146,15 @@
   .band--frei > picture.layer img { object-position: var(--ox, 50%) 50%; }
   html body main > section.band--frei.band--rechts:not(#q) > .wrap { display: flex; flex-direction: column; align-items: flex-end; }
   @media (min-width: 1024px) { html body main > section.band--frei.band--unten:not(#q) { align-items: flex-end; } html body main > section.band--frei.band--unten:not(#q) > .wrap { align-self: flex-end; margin-bottom: var(--s-6); } }
+  /* Maulwurf sitzt mittig: Karte links, Bild nach rechts vergroessert, damit sie Kopf und Koerper frei laesst */
+  @media (min-width: 1024px) { .hero__bg img[src*="folge-maulwurf-kopf"] { scale: 1.3; transform-origin: 0% 60%; } }
   .band--frei .band__karte { max-width: min(46%, 640px); padding: var(--s-5) var(--s-6); border-radius: var(--s-3); background: rgba(14,11,7,.8); margin-top: var(--s-7); }
   html body main > section.band--frei:not(#q) .mo-wh__text { font-size: clamp(26px, 3.1vw, 46px); max-width: none; }
   .band--frei .fact__src { margin-top: var(--s-3); }
   @media (min-width: 1024px) { html body main > section.band--frei.band--breit:not(#q) .band__karte { max-width: 74%; margin-top: var(--s-2); } }
   @media (max-width: 1023px) {
     html body main > section.band--frei:not(#q) { display: flex; flex-direction: column; align-items: stretch; background: #17130d; padding-block: 0; }
-    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: 62svh; }
+    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: var(--hh, 62svh); }
     .band--frei > picture.layer img { object-position: var(--oxh, 50%) 50%; }
     html body main > section.band--frei.band--rechts:not(#q) > .wrap { flex-direction: row; align-items: center; }
     html body main > section#antwort.band--frei:not(#q) > .wrap { margin-top: 0; }
@@ -196,9 +200,6 @@
     .tafel--bild .tafel__liste { margin-top: 88px; row-gap: 88px; }
     .tafel--bild .tafel__liste p:not(.fact__src) { font-size: clamp(22px, 2.35vw, 38px); }
   }
-  /* Fuchs: Streifenbild ganz zeigen, auf Schwarz (Nutzer 2026-12-12) */
-  .frame--schwarz { background: #000; }
-  .frame--schwarz .frame__img { object-fit: contain; }
   @media (min-width: 768px) { .tafel > .wrap { padding-top: 56px; } }
   .tafel :is(h2, p) { color: #fff; }
   .tafel__liste { list-style: none; margin: var(--s-5) 0 0; padding: 0; row-gap: var(--s-5); align-content: space-around; counter-reset: tafel; }
@@ -276,7 +277,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="../"><img src="../../img/logo-en.png" alt="A Day in an Animal's Life" width="237" height="28"></a>
+    <a class="nav__logo" href="../"><img src="../../img/logo-en-500.webp" alt="A Day in an Animal's Life" srcset="../../img/logo-en-252.webp 252w, ../../img/logo-en-500.webp 500w" sizes="252px" width="237" height="28"></a>
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="../#eltern">For parents</a></div>
       <div class="nav__item">
@@ -296,11 +297,11 @@
               <a href="../hedgehog/">The hedgehog<span>How Do Spines Protect It?</span></a>
               <a href="../squirrel/">The squirrel<span>How Does It Survive Winter?</span></a>
               <a href="../owl/">The barn owl<span>Why Is It So Quiet?</span></a>
-              <a href="../bat/">The bat<span>How Does It Find Its Way?</span></a>
+              <a href="../lion/">The lion<span>Why Does It Have a Mane?</span></a>
               <a href="../penguin/">The emperor penguin<span>Why Does It Waddle?</span></a>
             </div>
             <a class="menu-card span-3 start-10" href="../#tag">
-              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-800.jpg" loading="lazy" alt="A summer meadow with a big tree" data-source="client" data-subject="Kanal-Landschaft Sommer"></div>
+              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-1376.webp" alt="A summer meadow with a big tree" data-source="client" data-subject="Kanal-Landschaft Sommer" srcset="../../img/landschaft-sommer-360.webp 360w, ../../img/landschaft-sommer-480.webp 480w, ../../img/landschaft-sommer-700.webp 700w, ../../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 400px" width="1376" height="768" loading="lazy" decoding="async"></div>
               <span class="t-card">A whole day</span>
               <span class="t-small muted">How an episode goes</span>
             </a>
@@ -323,11 +324,11 @@
 
 <main id="top">
   <section class="hero hero--photo" data-enter data-calm="right" aria-labelledby="hero-h">
-    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-hund-kopf-1376.jpg" srcset="../../img/folge-hund-kopf-700.jpg 700w, ../../img/folge-hund-kopf-1376.jpg 1376w" sizes="(max-width: 639px) 1200px, 100vw" alt="A beagle walks along a path, a lamp post and wide meadows in the background" fetchpriority="high" data-source="client" data-subject="Szene Hund Park" style="--ly-pos: 50% 50%; --ly-pos-phone: 30% 50%"></picture>
+    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-hund-kopf-1376.webp" alt="A beagle walks along a path, a lamp post and wide meadows in the background" fetchpriority="high" data-source="client" data-subject="Szene Hund 17" style="--ly-pos: 50% 50%; --ly-pos-phone: 0% 50%" srcset="../../img/folge-hund-kopf-360.webp 360w, ../../img/folge-hund-kopf-480.webp 480w, ../../img/folge-hund-kopf-700.webp 700w, ../../img/folge-hund-kopf-1376.webp 1376w" sizes="(max-width: 767px) 120vw, 100vw" width="1376" height="768"></picture>
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Dog: How Does It Sense the World?</h1>
-        <div class="folge"><div class="folge__bild"><img src="../../img/titel-hund-en-v2.jpg" alt="Cover of the episode “A Day in a Dog&#x27;s Life”" width="960" height="540"></div><div class="folge__bald"><strong>Episode coming soon</strong><a class="btn btn--primary" href="https://www.youtube.com/@ADayInAnAnimalsLife?sub_confirmation=1">Subscribe to the channel</a></div></div>
+        <div class="folge"><div class="folge__bild"><img src="../../img/titel-hund-en-v2.jpg" alt="Cover of the episode “A Day in a Dog&#x27;s Life”" srcset="../../img/titel-hund-en-v2-480.jpg 480w, ../../img/titel-hund-en-v2.jpg 960w" sizes="(max-width: 767px) 88vw, 480px" width="960" height="540"></div><div class="folge__bald"><strong>Episode coming soon</strong><a class="btn btn--primary" href="https://www.youtube.com/@ADayInAnAnimalsLife?sub_confirmation=1">Subscribe to the channel</a></div></div>
         <p class="hero__lead">The 3-minute episode “A Day in a Dog&#x27;s Life”: checked facts with sources.</p>
       </div>
     </div></div>
@@ -346,12 +347,12 @@
           <li><span class="rows__name">How it is checked</span><p>There is a source for every statement. What we cannot back up, we leave out.</p></li>
         </ul>
       </div>
-      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-hund-frage-1376.jpg" srcset="../../img/folge-hund-frage-700.jpg 700w, ../../img/folge-hund-frage-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="A beagle sleeps in its basket in a bright living room" loading="lazy" data-source="client" data-subject="Szene Hund Korb"></figure>
+      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-hund-frage-1376.webp" alt="A beagle walks along a park path edged with dandelions and grass" data-source="client" data-subject="Szene Hund 05" srcset="../../img/folge-hund-frage-360.webp 360w, ../../img/folge-hund-frage-480.webp 480w, ../../img/folge-hund-frage-700.webp 700w, ../../img/folge-hund-frage-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section statement grow band--frei band--rechts" id="antwort" data-moment="word-highlight" style="--ox:50%;--oxh:30%" aria-label="The answer in one sentence">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-hund-b-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Hund Garten"></picture>
+  <section class="section statement grow band--frei band--rechts" id="antwort" data-moment="word-highlight" style="--ox:70%;--oxh:40%" aria-label="The answer in one sentence">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-hund-b-1376.webp" alt="" data-source="client" data-subject="Szene Hund 19" srcset="../../img/folge-hund-b-360.webp 360w, ../../img/folge-hund-b-480.webp 480w, ../../img/folge-hund-b-700.webp 700w, ../../img/folge-hund-b-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">A dog takes in the world with its <strong>nose</strong> and its eyes. It sniffs about five times a second, and it does not see in black and white: blue and yellow are clear to it, red and green hardly.</p></div>
     </div>
@@ -360,7 +361,7 @@
   <section class="section grow tafel tafel--bild" id="tafel" aria-labelledby="tafel-h" style="--h:2;--hm:2;--ox:50%">
     <div class="wrap">
       <div class="section-head"><h2 id="tafel-h">The most amazing things about dogs</h2></div>
-      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-hund-faq-1376.jpg" srcset="../../img/folge-hund-faq-700.jpg 700w, ../../img/folge-hund-faq-1376.jpg 1376w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" alt="A beagle looks cheerfully at the camera with its mouth open" loading="lazy" data-source="client" data-subject="Szene Hund froh"></figure>
+      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-hund-faq-1376.webp" alt="A beagle looks cheerfully at the camera with its mouth open" data-source="client" data-subject="Szene Hund 27" srcset="../../img/folge-hund-faq-360.webp 360w, ../../img/folge-hund-faq-480.webp 480w, ../../img/folge-hund-faq-700.webp 700w, ../../img/folge-hund-faq-1376.webp 1376w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <ol class="tafel__liste grid fill">
         <li class="span-4"><p>When sniffing, a dog breathes in and out roughly five times a second.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Source 2">2</a></p></li>
         <li class="span-4"><p>It follows a trail with its nose right up close, about a centimetre away.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Source 2">2</a></p></li>
@@ -376,7 +377,7 @@
     <div class="wrap">
       <div class="section-head"><h2 id="t-nase-h">How a dog explores the world with its nose</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">A dog takes in its world with its nose and its eyes. Outdoors it lowers its head and sniffs, roughly five times a second and right up close to the trail. And it does not see in black and white: it picks out blue and yellow well but can hardly tell red from green.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Source 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Source 5">5</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-hund-a-1376.jpg" srcset="../../img/folge-hund-a-700.jpg 700w, ../../img/folge-hund-a-1376.jpg 1376w" sizes="(max-width: 1023px) 220vw, 1296px" alt="A beagle walks along a garden path, dandelions and grass at the edge" loading="lazy" data-source="client" data-subject="Szene Hund Gartenweg"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-hund-a-1376.webp" alt="A beagle sniffs with its nose close to grass and soil" data-source="client" data-subject="Szene Hund 07" srcset="../../img/folge-hund-a-360.webp 360w, ../../img/folge-hund-a-480.webp 480w, ../../img/folge-hund-a-700.webp 700w, ../../img/folge-hund-a-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Five times a second</span></summary><p>When sniffing, a dog breathes in and out in short bursts, roughly five times a second. That adds up to about fifteen sniffs in three seconds. In measurements it made no difference whether the dog was small or large.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Source 2">2</a></p></details>
@@ -390,7 +391,7 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--pic" id="t-sehen" aria-labelledby="t-sehen-h" style="--h:2;--hm:2;--fz:1.25;--sp:2.18;--fp:27.4px">
+  <section class="section grow theme theme--pic" id="t-sehen" aria-labelledby="t-sehen-h" style="--h:2;--hm:2;--fz:1.25;--sp:2.18;--fp:30.1px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head"><h2 id="t-sehen-h">Which colours a dog sees, and how sharply</h2></div>
@@ -403,12 +404,12 @@
           <details class="fact" open><summary><span>Glowing eyes</span></summary><p>Behind a dog’s retina lies a layer that acts like a mirror and reflects light back. That is why dogs’ eyes seem to glow in the dark. People do not have this layer.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-hund-c-1376.jpg" srcset="../../img/folge-hund-c-700.jpg 700w, ../../img/folge-hund-c-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="A beagle lies in its basket next to a window, a shelf on the wall" loading="lazy" data-source="client" data-subject="Szene Hund Wohnraum"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-hund-c-1376.webp" alt="A beagle looks straight at the camera with big brown eyes" data-source="client" data-subject="Szene Hund 32" srcset="../../img/folge-hund-c-360.webp 360w, ../../img/folge-hund-c-480.webp 480w, ../../img/folge-hund-c-700.webp 700w, ../../img/folge-hund-c-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section statement grow band band--frei band--rechts" id="kern-1" data-moment="word-highlight" style="--bz:8.0;--ox:50%;--oxh:24%" aria-label="Front end down, rear end up: the play bow looks as if the dog were inviting someone to play.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-hund-h-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Hund Weg"></picture>
+  <section class="section statement grow band band--frei band--links" id="kern-1" data-moment="word-highlight" style="--bz:3.5;--ox:35%;--oxh:45%" aria-label="Front end down, rear end up: the play bow looks as if the dog were inviting someone to play.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-hund-h-1344.webp" alt="" data-source="client" data-subject="Szene Hund 21" srcset="../../img/folge-hund-h-360.webp 360w, ../../img/folge-hund-h-480.webp 480w, ../../img/folge-hund-h-700.webp 700w, ../../img/folge-hund-h-1344.webp 1344w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1344" height="756" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Front end down, rear end up: the play bow looks as if the dog were inviting someone to play.</p>
       <p class="fact__src"><span class="fl">Sources:</span> <a href="#q9" aria-label="Source 9">9</a><span class="sep">, </span><a href="#q14" aria-label="Source 14">14</a></p></div>
@@ -419,7 +420,7 @@
     <div class="wrap">
       <div class="section-head"><h2 id="t-koerpersprache-h">What a dog shows with its tail and body</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">A wagging tail does not automatically mean a happy dog. What a dog is expressing can only be read in context: the situation, and everything else its body is showing at the same moment. A single signal says little on its own.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q7" aria-label="Source 7">7</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q9" aria-label="Source 9">9</a><span class="sep">, </span><a href="#q15" aria-label="Source 15">15</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-hund-d-1376.jpg" srcset="../../img/folge-hund-d-700.jpg 700w, ../../img/folge-hund-d-1376.jpg 1376w" sizes="(max-width: 1023px) 220vw, 1296px" alt="A beagle sniffs the ground of a garden path" loading="lazy" data-source="client" data-subject="Szene Hund schnuppert"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-hund-d-1376.webp" alt="A beagle stands in the garden with its tail held high" data-source="client" data-subject="Szene Hund 24" srcset="../../img/folge-hund-d-360.webp 360w, ../../img/folge-hund-d-480.webp 480w, ../../img/folge-hund-d-700.webp 700w, ../../img/folge-hund-d-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Tail wagging</span></summary><p>Wagging is linked to a dog’s inner state. It can go with friendliness and confidence, but just as well with fear or aggression. So the tail needs to be read together with the rest of the body.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q7" aria-label="Source 7">7</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q9" aria-label="Source 9">9</a></p></details>
@@ -446,12 +447,12 @@
           <details class="fact" open><summary><span>Meals at set times</span></summary><p>Many adult dogs are fed twice a day at set times, in measured portions. That is a common recommendation; what suits best depends on the individual dog.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q20" aria-label="Source 20">20</a><span class="sep">, </span><a href="#q21" aria-label="Source 21">21</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-hund-e-1344.jpg" srcset="../../img/folge-hund-e-700.jpg 700w, ../../img/folge-hund-e-1344.jpg 1344w" sizes="(max-width: 1023px) 100vw, 640px" alt="A beagle sniffs in the grass among flowers" loading="lazy" data-source="client" data-subject="Szene Hund Gras"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-hund-e-1376.webp" alt="A tired beagle lies in its basket with its head down" data-source="client" data-subject="Szene Hund 31" srcset="../../img/folge-hund-e-360.webp 360w, ../../img/folge-hund-e-480.webp 480w, ../../img/folge-hund-e-700.webp 700w, ../../img/folge-hund-e-1376.webp 1376w, ../../img/folge-hund-e-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="774" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section statement grow band band--frei band--rechts" id="kern-2" style="--bz:8.0;--ox:50%;--oxh:30%" aria-label="A dog walks on its toes; beneath them and in the middle of the paw sit soft pads.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-hund-i-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Hund Abend"></picture>
+  <section class="section statement grow band band--frei band--rechts" id="kern-2" style="--bz:3.5;--ox:100%;--oxh:53%" aria-label="A dog walks on its toes; beneath them and in the middle of the paw sit soft pads.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-hund-i-1376.webp" alt="" data-source="client" data-subject="Szene Hund 30" srcset="../../img/folge-hund-i-360.webp 360w, ../../img/folge-hund-i-480.webp 480w, ../../img/folge-hund-i-700.webp 700w, ../../img/folge-hund-i-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">A dog walks on its toes; beneath them and in the middle of the paw sit soft pads.</p>
       <p class="fact__src"><span class="fl">Sources:</span> <a href="#q22" aria-label="Source 22">22</a><span class="sep">, </span><a href="#q23" aria-label="Source 23">23</a><span class="sep">, </span><a href="#q24" aria-label="Source 24">24</a></p></div>
@@ -462,7 +463,7 @@
     <div class="wrap">
       <div class="section-head"><h2 id="t-koerper-h">Where the dog comes from and how it is built</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Dogs have been around for many thousands of years and, as far as we know today, descend from wolves. They are built to walk on their toes, carrying their weight there, cushioned by soft pads. An adult dog usually has 42 teeth in its mouth.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q22" aria-label="Source 22">22</a><span class="sep">, </span><a href="#q23" aria-label="Source 23">23</a><span class="sep">, </span><a href="#q24" aria-label="Source 24">24</a><span class="sep">, </span><a href="#q25" aria-label="Source 25">25</a><span class="sep">, </span><a href="#q26" aria-label="Source 26">26</a><span class="sep">, </span><a href="#q27" aria-label="Source 27">27</a><span class="sep">, </span><a href="#q28" aria-label="Source 28">28</a></p></div><div class="span-6"><aside class="staunen"><span class="staunen__k">Amazing</span><p>Two very old dogs have been identified beyond doubt from their genes: one lived about 15,800 years ago in what is now Turkey, the other about 14,300 years ago in Britain.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q25" aria-label="Source 25">25</a><span class="sep">, </span><a href="#q26" aria-label="Source 26">26</a></p></aside></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-hund-f-1376.jpg" srcset="../../img/folge-hund-f-700.jpg 700w, ../../img/folge-hund-f-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="A beagle stands in a garden in front of a fence and a hedge" loading="lazy" data-source="client" data-subject="Szene Hund Hecke"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-hund-f-1376.webp" alt="A beagle stands on a paved path, showing its legs, paws and floppy ears" data-source="client" data-subject="Szene Hund 10" srcset="../../img/folge-hund-f-360.webp 360w, ../../img/folge-hund-f-480.webp 480w, ../../img/folge-hund-f-700.webp 700w, ../../img/folge-hund-f-1376.webp 1376w, ../../img/folge-hund-f-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="774" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Descended from wolves</span></summary><p>Dogs are thought to descend from a population of grey wolves that is now extinct. Dogs were already living in Europe and Anatolia more than 14,000 years ago. When and where wolves became dogs is not known.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q25" aria-label="Source 25">25</a><span class="sep">, </span><a href="#q26" aria-label="Source 26">26</a></p></details>
@@ -475,7 +476,7 @@
     </div>
   </section>
 
-  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:7px">
+  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:0px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head">
@@ -491,8 +492,10 @@
         <details><summary>Why do dogs pant?</summary><p>Mainly to cool down: as a dog pants, water evaporates from its tongue and mouth, since it can hardly sweat. But panting also occurs when a dog is excited or stressed.</p><p class="faq__fuss"><a class="mehr" href="#t-alltag">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q10" aria-label="Source 10">10</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a><span class="sep">, </span><a href="#q15" aria-label="Source 15">15</a></span></p></details>
         <details><summary>How long does a dog sleep each day?</summary><p>Adult dogs sleep about 10 hours a day on average. Depending on age, size and how they are kept, it can also be 8 or 14 hours.</p><p class="faq__fuss"><a class="mehr" href="#t-alltag">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q18" aria-label="Source 18">18</a><span class="sep">, </span><a href="#q19" aria-label="Source 19">19</a></span></p></details>
         <details><summary>Are dogs descended from wolves?</summary><p>Yes, from the grey wolf, and most likely from a wolf population that no longer exists. Dogs were living in Europe more than 14,000 years ago; when and where it all began is not known.</p><p class="faq__fuss"><a class="mehr" href="#t-koerper">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q25" aria-label="Source 25">25</a><span class="sep">, </span><a href="#q26" aria-label="Source 26">26</a></span></p></details>
+        <details><summary>Can dogs sweat?</summary><p>Hardly. A dog’s sweat glands are mainly in its paws. To cool down it pants, which lets water evaporate from the tongue and mouth.</p><p class="faq__fuss"><a class="mehr" href="#t-alltag">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q10" aria-label="Source 10">10</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a></span></p></details>
+        <details><summary>How many teeth does a dog have?</summary><p>Usually 42 once the dog is an adult. Individual dogs and some breeds can have more or fewer.</p><p class="faq__fuss"><a class="mehr" href="#t-koerper">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q27" aria-label="Source 27">27</a><span class="sep">, </span><a href="#q28" aria-label="Source 28">28</a></span></p></details>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-hund-g-1376.jpg" srcset="../../img/folge-hund-g-700.jpg 700w, ../../img/folge-hund-g-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="A beagle walks straight toward the camera on a paved path with its nose down" loading="lazy" data-source="client" data-subject="Szene Hund Nase"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-hund-g-1376.webp" alt="A beagle walks straight toward the camera on a paved path with its nose down" data-source="client" data-subject="Szene Hund 09" srcset="../../img/folge-hund-g-360.webp 360w, ../../img/folge-hund-g-480.webp 480w, ../../img/folge-hund-g-700.webp 700w, ../../img/folge-hund-g-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -500,7 +503,7 @@
     <div class="wrap">
       <div class="section-head"><h2 id="quellen-h">Sources for the dog facts</h2></div>
       <p class="t-lead">The numbers next to the statements lead to the sources in this list. Level A is specialist literature, level B is specialist institutions and conservation groups, level C is reference media that only add to the others. Where the sources support a statement only in part or differ from one another, we write “about”, “usually” or “up to”.</p>
-      <figure class="frame strip m-zoom" style="--arq:1296 / 366"><img class="frame__img" src="../../img/folge-hund-q-1376.jpg" srcset="../../img/folge-hund-q-700.jpg 700w, ../../img/folge-hund-q-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="A beagle stands in a garden in front of a gnarled tree and a hedge" loading="lazy" data-source="client" data-subject="Szene Hund Garten Baum"></figure>
+      <figure class="frame strip m-zoom" style="--arq:1296 / 366"><img class="frame__img" src="../../img/folge-hund-q-1376.webp" alt="A beagle stands in a garden in front of a gnarled tree and a hedge" data-source="client" data-subject="Szene Hund 26" srcset="../../img/folge-hund-q-360.webp 360w, ../../img/folge-hund-q-480.webp 480w, ../../img/folge-hund-q-700.webp 700w, ../../img/folge-hund-q-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <details class="fold" open><summary>Show all 30 sources</summary>
       <ol class="quellenliste grid qs" style="--qg:7px">
         <li class="span-6" id="q1"><b class="nr">1.</b> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2871809/" rel="noopener">Craven, Paterson, Settles 2010: The fluid dynamics of canine olfaction: unique nasal airflow patterns as an explanation of macrosmia. J R Soc Interface 7:933–943</a> (Level A)</li>
@@ -546,11 +549,11 @@
       <div class="grid">
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../mole/">Mole: How does it live underground?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-maulwurf-1200.jpg" srcset="../../img/tier-maulwurf-600.jpg 600w, ../../img/tier-maulwurf-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="A mole with black fur and pink digging hands" loading="lazy" data-source="client" data-subject="Figur maulwurf"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-maulwurf-1200.webp" alt="A mole with black fur and pink digging hands" data-source="client" data-subject="Figur maulwurf" srcset="../../img/tier-maulwurf-360.webp 360w, ../../img/tier-maulwurf-480.webp 480w, ../../img/tier-maulwurf-700.webp 700w, ../../img/tier-maulwurf-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../ant/">Ant: Why Is It So Strong?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-ameise-1200.jpg" srcset="../../img/tier-ameise-600.jpg 600w, ../../img/tier-ameise-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="An ant with a dark body, big eyes and long antennae" loading="lazy" data-source="client" data-subject="Figur ameise"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-ameise-1200.webp" alt="An ant with a dark body, big eyes and long antennae" data-source="client" data-subject="Figur ameise" srcset="../../img/tier-ameise-360.webp 360w, ../../img/tier-ameise-480.webp 480w, ../../img/tier-ameise-700.webp 700w, ../../img/tier-ameise-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
       </div>
     </div>

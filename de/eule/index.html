@@ -39,6 +39,8 @@
 <link rel="stylesheet" href="../../assets/motion/motion.css">
 <link rel="stylesheet" href="../../assets/layout/layout.css">
 <style>
+  :where(img[width][height]) { height: auto; }
+  @media (min-width: 768px) and (max-width: 1366px) { .nav__link, .nav__logo, footer a, a.rows__value { min-height: 44px; } .nav__link, .nav__logo, footer a, a.rows__value { display: inline-flex; align-items: center; } }
 /* Schrift selbst gehostet (kein Aufruf bei Google): Figtree für Text und Titel, Lizenz in fonts/LIZENZ.txt */
 @font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url(../../fonts/figtree-latin.woff2) format("woff2"); }
 :root {
@@ -59,7 +61,7 @@
 <link rel="modulepreload" href="../../assets/moments/moments.js">
 <link rel="modulepreload" href="../../assets/moments/lib.js">
 <link rel="modulepreload" href="../../assets/moments/word-highlight/moment.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/de/eule/","url":"https://eintagimlebendertiere.de/de/eule/","name":"Schleiereule: Warum ist sie so leise? Einfach erklärt","description":"Warum hört man die Eule nicht kommen? Geprüfte Fakten zur Schleiereule mit Quellen und Antworten, zur Folge „Ein Tag im Leben einer Eule“.","inLanguage":"de","isPartOf":{"@type":"WebSite","name":"Ein Tag im Leben der Tiere","url":"https://eintagimlebendertiere.de/de/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-eule.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://eintagimlebendertiere.de/de/"},{"@type":"ListItem","position":2,"name":"Folgen","item":"https://eintagimlebendertiere.de/de/#folgen"},{"@type":"ListItem","position":3,"name":"Ein Tag im Leben einer Eule","item":"https://eintagimlebendertiere.de/de/eule/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Warum fliegt die Schleiereule so leise?","acceptedAnswer":{"@type":"Answer","text":"Es liegt an den Federn. Sie sind weich und haben am hinteren Rand feine Fransen, die das Fluggeräusch senken; deshalb ist die Schleiereule fast lautlos unterwegs."}},{"@type":"Question","name":"Was hat die Eule davon, dass sie so leise fliegt?","acceptedAnswer":{"@type":"Answer","text":"Vermutlich hört sie ohne eigenes Fluggeräusch die leisen Laute ihrer Beute besser und kann sich nähern, ohne aufzufallen."}},{"@type":"Question","name":"Wie findet die Schleiereule eine Maus im Dunkeln?","acceptedAnswer":{"@type":"Answer","text":"Vor allem über das Gehör, unterstützt von den Augen. Im Versuch fing eine Schleiereule eine Maus sogar in einem völlig dunklen Raum, nur nach Gehör."}},{"@type":"Question","name":"Warum hat die Schleiereule ein herzförmiges Gesicht?","acceptedAnswer":{"@type":"Answer","text":"Der herzförmige Schleier dient dem Hören: Er fängt den Schall auf und leitet ihn zu den Ohren weiter, die unter seinen Federn verborgen sind."}},{"@type":"Question","name":"Macht die Schleiereule „Huhu“?","acceptedAnswer":{"@type":"Answer","text":"Nein. Schleiereulen kreischen und fauchen. Das nächtliche Huhu gehört wahrscheinlich zu einer anderen Eule, dem Waldkauz."}},{"@type":"Question","name":"Was frisst eine Schleiereule?","acceptedAnswer":{"@type":"Answer","text":"Fast nur kleine Säugetiere: vor allem Wühlmäuse, Mäuse und Spitzmäuse. Kleine Vögel oder Frösche stehen nur selten auf dem Speiseplan."}},{"@type":"Question","name":"Was ist ein Gewölle?","acceptedAnswer":{"@type":"Answer","text":"Ein Klumpen aus dem, was die Eule nicht verdauen kann, vor allem Fell und Knochen. Sie würgt ihn durch den Schnabel aus; mit Kot hat ein Gewölle nichts zu tun."}},{"@type":"Question","name":"Wo ist die Schleiereule am Tag?","acceptedAnswer":{"@type":"Answer","text":"Sie ruht in einem Versteck: in einer stillen Ecke eines alten Gebäudes, in einer Scheune, in einer Baumhöhle oder in einem dichten Laubbaum. Aktiv wird sie überwiegend in der Dämmerung und nachts."}},{"@type":"Question","name":"Fliegt die Schleiereule im Winter in den Süden?","acceptedAnswer":{"@type":"Answer","text":"Nein, sie zieht nicht weg. Auch im Winter halten sich Schleiereulen überwiegend in der Nähe ihres Brutgebiets auf."}},{"@type":"Question","name":"Wie groß und wie schwer ist eine Schleiereule?","acceptedAnswer":{"@type":"Answer","text":"Sie ist etwa 33–35 cm lang und wiegt ungefähr 300–350 g. Die Flügel spannen 85–93 cm weit."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/de/eule/","url":"https://eintagimlebendertiere.de/de/eule/","name":"Schleiereule: Warum ist sie so leise? Einfach erklärt","description":"Warum hört man die Eule nicht kommen? Geprüfte Fakten zur Schleiereule mit Quellen und Antworten, zur Folge „Ein Tag im Leben einer Eule“.","inLanguage":"de","isPartOf":{"@type":"WebSite","name":"Ein Tag im Leben der Tiere","url":"https://eintagimlebendertiere.de/de/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-eule.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://eintagimlebendertiere.de/de/"},{"@type":"ListItem","position":2,"name":"Folgen","item":"https://eintagimlebendertiere.de/de/#folgen"},{"@type":"ListItem","position":3,"name":"Ein Tag im Leben einer Eule","item":"https://eintagimlebendertiere.de/de/eule/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Warum fliegt die Schleiereule so leise?","acceptedAnswer":{"@type":"Answer","text":"Es liegt an den Federn. Sie sind weich und haben am hinteren Rand feine Fransen, die das Fluggeräusch senken; deshalb ist die Schleiereule fast lautlos unterwegs."}},{"@type":"Question","name":"Was hat die Eule davon, dass sie so leise fliegt?","acceptedAnswer":{"@type":"Answer","text":"Vermutlich hört sie ohne eigenes Fluggeräusch die leisen Laute ihrer Beute besser und kann sich nähern, ohne aufzufallen."}},{"@type":"Question","name":"Wie findet die Schleiereule eine Maus im Dunkeln?","acceptedAnswer":{"@type":"Answer","text":"Vor allem über das Gehör, unterstützt von den Augen. Im Versuch fing eine Schleiereule eine Maus sogar in einem völlig dunklen Raum, nur nach Gehör."}},{"@type":"Question","name":"Warum hat die Schleiereule ein herzförmiges Gesicht?","acceptedAnswer":{"@type":"Answer","text":"Der herzförmige Schleier dient dem Hören: Er fängt den Schall auf und leitet ihn zu den Ohren weiter, die unter seinen Federn verborgen sind."}},{"@type":"Question","name":"Macht die Schleiereule „Huhu“?","acceptedAnswer":{"@type":"Answer","text":"Nein. Schleiereulen kreischen und fauchen. Das nächtliche Huhu gehört wahrscheinlich zu einer anderen Eule, dem Waldkauz."}},{"@type":"Question","name":"Was frisst eine Schleiereule?","acceptedAnswer":{"@type":"Answer","text":"Fast nur kleine Säugetiere: vor allem Wühlmäuse, Mäuse und Spitzmäuse. Kleine Vögel oder Frösche stehen nur selten auf dem Speiseplan."}},{"@type":"Question","name":"Was ist ein Gewölle?","acceptedAnswer":{"@type":"Answer","text":"Ein Klumpen aus dem, was die Eule nicht verdauen kann, vor allem Fell und Knochen. Sie würgt ihn durch den Schnabel aus; mit Kot hat ein Gewölle nichts zu tun."}},{"@type":"Question","name":"Wo ist die Schleiereule am Tag?","acceptedAnswer":{"@type":"Answer","text":"Sie ruht in einem Versteck: in einer stillen Ecke eines alten Gebäudes, in einer Scheune, in einer Baumhöhle oder in einem dichten Laubbaum. Aktiv wird sie überwiegend in der Dämmerung und nachts."}},{"@type":"Question","name":"Fliegt die Schleiereule im Winter in den Süden?","acceptedAnswer":{"@type":"Answer","text":"Nein, sie zieht nicht weg. Auch im Winter halten sich Schleiereulen überwiegend in der Nähe ihres Brutgebiets auf."}},{"@type":"Question","name":"Wie groß und wie schwer ist eine Schleiereule?","acceptedAnswer":{"@type":"Answer","text":"Sie ist etwa 33–35 cm lang und wiegt ungefähr 300–350 g. Die Flügel spannen 85–93 cm weit."}},{"@type":"Question","name":"Wie alt wird eine Schleiereule?","acceptedAnswer":{"@type":"Answer","text":"Meist nur wenige Jahre. Der älteste beringte Vogel, den man in Großbritannien wiederfand, war 15 Jahre und 3 Monate alt."}},{"@type":"Question","name":"Wo brütet die Schleiereule?","acceptedAnswer":{"@type":"Answer","text":"Gern in alten Scheunen und Kirchtürmen, auch in Baumhöhlen und Nistkästen. Ein eigenes Nest baut sie nicht."}}]}]}</script>
 <style>
   .nav__logo img { display: block; height: 28px; width: auto; }
   @media (max-width: 420px) { .nav__logo img { height: 22px; } }
@@ -144,13 +146,15 @@
   .band--frei > picture.layer img { object-position: var(--ox, 50%) 50%; }
   html body main > section.band--frei.band--rechts:not(#q) > .wrap { display: flex; flex-direction: column; align-items: flex-end; }
   @media (min-width: 1024px) { html body main > section.band--frei.band--unten:not(#q) { align-items: flex-end; } html body main > section.band--frei.band--unten:not(#q) > .wrap { align-self: flex-end; margin-bottom: var(--s-6); } }
+  /* Maulwurf sitzt mittig: Karte links, Bild nach rechts vergroessert, damit sie Kopf und Koerper frei laesst */
+  @media (min-width: 1024px) { .hero__bg img[src*="folge-maulwurf-kopf"] { scale: 1.3; transform-origin: 0% 60%; } }
   .band--frei .band__karte { max-width: min(46%, 640px); padding: var(--s-5) var(--s-6); border-radius: var(--s-3); background: rgba(14,11,7,.8); margin-top: var(--s-7); }
   html body main > section.band--frei:not(#q) .mo-wh__text { font-size: clamp(26px, 3.1vw, 46px); max-width: none; }
   .band--frei .fact__src { margin-top: var(--s-3); }
   @media (min-width: 1024px) { html body main > section.band--frei.band--breit:not(#q) .band__karte { max-width: 74%; margin-top: var(--s-2); } }
   @media (max-width: 1023px) {
     html body main > section.band--frei:not(#q) { display: flex; flex-direction: column; align-items: stretch; background: #17130d; padding-block: 0; }
-    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: 62svh; }
+    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: var(--hh, 62svh); }
     .band--frei > picture.layer img { object-position: var(--oxh, 50%) 50%; }
     html body main > section.band--frei.band--rechts:not(#q) > .wrap { flex-direction: row; align-items: center; }
     html body main > section#antwort.band--frei:not(#q) > .wrap { margin-top: 0; }
@@ -196,9 +200,6 @@
     .tafel--bild .tafel__liste { margin-top: 88px; row-gap: 88px; }
     .tafel--bild .tafel__liste p:not(.fact__src) { font-size: clamp(22px, 2.35vw, 38px); }
   }
-  /* Fuchs: Streifenbild ganz zeigen, auf Schwarz (Nutzer 2026-12-12) */
-  .frame--schwarz { background: #000; }
-  .frame--schwarz .frame__img { object-fit: contain; }
   @media (min-width: 768px) { .tafel > .wrap { padding-top: 56px; } }
   .tafel :is(h2, p) { color: #fff; }
   .tafel__liste { list-style: none; margin: var(--s-5) 0 0; padding: 0; row-gap: var(--s-5); align-content: space-around; counter-reset: tafel; }
@@ -276,7 +277,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Zum Inhalt</a>
-    <a class="nav__logo" href="../"><img src="../../img/logo-de.png" alt="Ein Tag im Leben der Tiere" width="252" height="28"></a>
+    <a class="nav__logo" href="../"><img src="../../img/logo-de-500.webp" alt="Ein Tag im Leben der Tiere" srcset="../../img/logo-de-252.webp 252w, ../../img/logo-de-500.webp 500w" sizes="252px" width="252" height="28"></a>
     <nav class="nav__links" aria-label="Hauptmenü">
       <div class="nav__item"><a class="nav__link" href="../#eltern">Für Eltern</a></div>
       <div class="nav__item">
@@ -296,11 +297,11 @@
               <a href="../igel/">Der Igel<span>Wie schützen ihn die Stacheln?</span></a>
               <a href="../eichhoernchen/">Das Eichhörnchen<span>Wie überwintert es?</span></a>
               <a href="../eule/" aria-current="page">Die Schleiereule<span>Warum ist sie so leise?</span></a>
-              <a href="../fledermaus/">Die Fledermaus<span>Wie findet sie den Weg?</span></a>
+              <a href="../loewe/">Der Löwe<span>Warum hat er eine Mähne?</span></a>
               <a href="../pinguin/">Der Kaiserpinguin<span>Warum watschelt er?</span></a>
             </div>
             <a class="menu-card span-3 start-10" href="../#tag">
-              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-800.jpg" loading="lazy" alt="Eine Sommerwiese mit einem großen Baum" data-source="client" data-subject="Kanal-Landschaft Sommer"></div>
+              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-1376.webp" alt="Eine Sommerwiese mit einem großen Baum" data-source="client" data-subject="Kanal-Landschaft Sommer" srcset="../../img/landschaft-sommer-360.webp 360w, ../../img/landschaft-sommer-480.webp 480w, ../../img/landschaft-sommer-700.webp 700w, ../../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 400px" width="1376" height="768" loading="lazy" decoding="async"></div>
               <span class="t-card">Ein ganzer Tag</span>
               <span class="t-small muted">So läuft eine Folge ab</span>
             </a>
@@ -323,11 +324,11 @@
 
 <main id="top">
   <section class="hero hero--photo" data-enter data-calm="right" aria-labelledby="hero-h">
-    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-eule-kopf-1344.jpg" srcset="../../img/folge-eule-kopf-700.jpg 700w, ../../img/folge-eule-kopf-1344.jpg 1344w" sizes="(max-width: 639px) 1200px, 100vw" alt="Eine Schleiereule sitzt nachts auf einem verschneiten Zaunpfahl, hinter ihr ein weites Schneefeld" fetchpriority="high" data-source="client" data-subject="Szene Eule Zaunpfahl" style="--ly-pos: 50% 50%; --ly-pos-phone: 25% 50%"></picture>
+    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-eule-kopf-1376.webp" alt="Eine Schleiereule sitzt nachts auf einem verschneiten Zaunpfahl, hinter ihr ein weites Schneefeld" fetchpriority="high" data-source="client" data-subject="Szene Eule 30" style="--ly-pos: 50% 50%; --ly-pos-phone: 0% 50%" srcset="../../img/folge-eule-kopf-360.webp 360w, ../../img/folge-eule-kopf-480.webp 480w, ../../img/folge-eule-kopf-700.webp 700w, ../../img/folge-eule-kopf-1376.webp 1376w, ../../img/folge-eule-kopf-1920.webp 1920w" sizes="(max-width: 767px) 120vw, 100vw" width="1376" height="774"></picture>
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Schleiereule: Warum ist sie so leise?</h1>
-        <div class="folge"><div class="folge__bild"><img src="../../img/folge-eule-q-700.jpg" alt="Szene aus der Folge „Ein Tag im Leben einer Eule“" width="960" height="540"></div><div class="folge__bald"><strong>Folge kommt bald</strong><a class="btn btn--primary" href="https://www.youtube.com/@EinTagImLebenDerTiere?sub_confirmation=1">Kanal abonnieren</a></div></div>
+        <div class="folge"><div class="folge__bild"><img src="../../img/folge-eule-j-1376.webp" alt="Szene aus der Folge „Ein Tag im Leben einer Eule“" srcset="../../img/folge-eule-j-360.webp 360w, ../../img/folge-eule-j-480.webp 480w, ../../img/folge-eule-j-700.webp 700w, ../../img/folge-eule-j-1376.webp 1376w, ../../img/folge-eule-j-1920.webp 1920w" sizes="(max-width: 767px) 125vw, 640px" width="1376" height="774"></div><div class="folge__bald"><strong>Folge kommt bald</strong><a class="btn btn--primary" href="https://www.youtube.com/@EinTagImLebenDerTiere?sub_confirmation=1">Kanal abonnieren</a></div></div>
         <p class="hero__lead">Die Folge „Ein Tag im Leben einer Eule“ dauert etwa 3 Minuten. Hier können Eltern die Fakten dazu nachlesen, mit Quellen.</p>
       </div>
     </div></div>
@@ -346,21 +347,21 @@
           <li><span class="rows__name">Wie geprüft</span><p>Zu jeder Aussage gibt es eine Quelle. Was wir nicht belegen können, lassen wir weg.</p></li>
         </ul>
       </div>
-      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-eule-frage-1344.jpg" srcset="../../img/folge-eule-frage-700.jpg 700w, ../../img/folge-eule-frage-1344.jpg 1344w" sizes="(max-width: 1023px) 100vw, 640px" alt="Eine Schleiereule fliegt mit ausgebreiteten Flügeln im Dämmerlicht über ein verschneites Feld" loading="lazy" data-source="client" data-subject="Szene Eule Flug"></figure>
+      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-eule-frage-1376.webp" alt="Eine Schleiereule fliegt mit ausgebreiteten Flügeln im Dämmerlicht über ein verschneites Feld" data-source="client" data-subject="Szene Eule 17" srcset="../../img/folge-eule-frage-360.webp 360w, ../../img/folge-eule-frage-480.webp 480w, ../../img/folge-eule-frage-700.webp 700w, ../../img/folge-eule-frage-1376.webp 1376w, ../../img/folge-eule-frage-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="774" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section statement grow" id="antwort" data-moment="word-highlight" aria-label="Die Antwort in einem Satz">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-b-1344.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Eule Nachtflug"></picture>
-    <div class="wrap">
-      <p class="mo-wh__text" role="group">Die Schleiereule fliegt fast lautlos, weil ihre <strong>Federn</strong> weich sind und am Rand feine Fransen tragen. So kann sie vermutlich besser lauschen und sich leise nähern.</p>
+  <section class="section statement grow band--frei band--rechts" id="antwort" data-moment="word-highlight" style="--ox:30%;--oxh:21%" aria-label="Die Antwort in einem Satz">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-b-1376.webp" alt="" data-source="client" data-subject="Szene Eule 24" srcset="../../img/folge-eule-b-360.webp 360w, ../../img/folge-eule-b-480.webp 480w, ../../img/folge-eule-b-700.webp 700w, ../../img/folge-eule-b-1376.webp 1376w, ../../img/folge-eule-b-1920.webp 1920w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="774" loading="lazy" decoding="async"></picture>
+    <div class="wrap"><div class="band__karte">
+      <p class="mo-wh__text" role="group">Die Schleiereule fliegt fast lautlos, weil ihre <strong>Federn</strong> weich sind und am Rand feine Fransen tragen. So kann sie vermutlich besser lauschen und sich leise nähern.</p></div>
     </div>
   </section>
 
-  <section class="section grow tafel" id="tafel" aria-labelledby="tafel-h" style="--hm:2">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-faq-1344.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Eule Luke"></picture>
+  <section class="section grow tafel tafel--bild" id="tafel" aria-labelledby="tafel-h" style="--h:2;--hm:2;--ox:50%">
     <div class="wrap">
       <div class="section-head"><h2 id="tafel-h">Das Erstaunlichste über die Schleiereule</h2></div>
+      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-eule-faq-1376.webp" alt="Das weiße Herzgesicht einer Schleiereule mit dunklen Augen bei Nacht" data-source="client" data-subject="Szene Eule 23" srcset="../../img/folge-eule-faq-360.webp 360w, ../../img/folge-eule-faq-480.webp 480w, ../../img/folge-eule-faq-700.webp 700w, ../../img/folge-eule-faq-1376.webp 1376w, ../../img/folge-eule-faq-1920.webp 1920w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="774" loading="lazy" decoding="async"></figure>
       <ol class="tafel__liste grid fill">
         <li class="span-4"><p>Die Schleiereule fliegt fast lautlos: Ihre Federn sind weich und tragen am Rand feine Fransen.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Quelle 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a></p></li>
         <li class="span-4"><p>Ihre Ohren sitzen nicht gleich hoch, und das hilft ihr zu hören, woher ein Geräusch kommt.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a></p></li>
@@ -372,19 +373,19 @@
     </div>
   </section>
 
-  <section class="section statement grow band" id="kern-1" data-moment="word-highlight" style="--bz:7.0" aria-label="Niedrig und langsam fliegt die Schleiereule am Feldrand entlang, fast lautlos, und lauscht dabei auf Geräusche im Gras.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-h-1344.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Eule Morgenlicht"></picture>
-    <div class="wrap">
+  <section class="section statement grow band band--frei band--links" id="kern-1" data-moment="word-highlight" style="--bz:3.5;--ox:80%;--oxh:96%" aria-label="Niedrig und langsam fliegt die Schleiereule am Feldrand entlang, fast lautlos, und lauscht dabei auf Geräusche im Gras.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-h-1376.webp" alt="" data-source="client" data-subject="Szene Eule 33" srcset="../../img/folge-eule-h-360.webp 360w, ../../img/folge-eule-h-480.webp 480w, ../../img/folge-eule-h-700.webp 700w, ../../img/folge-eule-h-1376.webp 1376w, ../../img/folge-eule-h-1920.webp 1920w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="774" loading="lazy" decoding="async"></picture>
+    <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Niedrig und langsam fliegt die Schleiereule am Feldrand entlang, fast lautlos, und lauscht dabei auf Geräusche im Gras.</p>
-      <p class="fact__src"><span class="fl">Quellen:</span> <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Quelle 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q15" aria-label="Quelle 15">15</a></p>
+      <p class="fact__src"><span class="fl">Quellen:</span> <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Quelle 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q15" aria-label="Quelle 15">15</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme tint theme--wide" id="t-leise" aria-labelledby="t-leise-h" style="--h:2;--hm:2;--fz:1.25;--sp:2.85;--fp:52.0px;--ar:16 / 7;--arp:1.03 / 1;--band:#523B22;--band-ink:#FBF1E1">
+  <section class="section grow theme tint theme--wide" id="t-leise" aria-labelledby="t-leise-h" style="--h:2;--hm:2;--fz:1.25;--sp:2.85;--fp:50.5px;--ar:16 / 7;--arp:1.00 / 1;--band:#523B22;--band-ink:#FBF1E1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-leise-h">Warum man die Schleiereule kaum kommen hört</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Die Schleiereule fliegt fast lautlos. Das liegt an ihren Federn: Sie sind weich, und am hinteren Rand der Flügelfedern sitzen feine Fransen, die das Fluggeräusch dämpfen. Vermutlich kann sie dadurch im Flug besser lauschen und sich leise nähern.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Quelle 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-a-1344.jpg" srcset="../../img/folge-eule-a-700.jpg 700w, ../../img/folge-eule-a-1344.jpg 1344w" sizes="(max-width: 1023px) 220vw, 1296px" alt="Eine Schleiereule gleitet lautlos im Dunkeln über einen verschneiten Zaunpfahl" loading="lazy" data-source="client" data-subject="Szene Eule Gleitflug"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-a-1376.webp" alt="Nahaufnahme einer Flügelfeder mit feinen Fransen am Rand" data-source="client" data-subject="Szene Eule 31" srcset="../../img/folge-eule-a-360.webp 360w, ../../img/folge-eule-a-480.webp 480w, ../../img/folge-eule-a-700.webp 700w, ../../img/folge-eule-a-1376.webp 1376w, ../../img/folge-eule-a-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="774" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Fransen am Flügelrand</span></summary><p>Die Flügelfedern der Schleiereule haben hinten einen Saum aus feinen Fransen statt einer glatten Kante. Für diesen Saum ist nachgewiesen, dass er das Fluggeräusch senkt. Dazu kommt, dass die Federn weich sind.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q1" aria-label="Quelle 1">1</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Quelle 5">5</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a></p></details>
@@ -397,19 +398,19 @@
     </div>
   </section>
 
-  <section class="section statement grow band" id="kern-2" style="--bz:7.5" aria-label="Das helle Herzgesicht fängt Geräusche ein und leitet sie zu den Ohren, die unter den Federn verborgen liegen.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-i-1344.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Eule Sternenhimmel"></picture>
-    <div class="wrap">
+  <section class="section statement grow band band--frei band--links" id="kern-2" style="--bz:3.5;--ox:0%;--oxh:82%" aria-label="Das helle Herzgesicht fängt Geräusche ein und leitet sie zu den Ohren, die unter den Federn verborgen liegen.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-i-1376.webp" alt="" data-source="client" data-subject="Szene Eule 11" srcset="../../img/folge-eule-i-360.webp 360w, ../../img/folge-eule-i-480.webp 480w, ../../img/folge-eule-i-700.webp 700w, ../../img/folge-eule-i-1376.webp 1376w, ../../img/folge-eule-i-1920.webp 1920w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="774" loading="lazy" decoding="async"></picture>
+    <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Das helle Herzgesicht fängt Geräusche ein und leitet sie zu den Ohren, die unter den Federn verborgen liegen.</p>
-      <p class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Quelle 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a></p>
+      <p class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Quelle 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-gehoer" aria-labelledby="t-gehoer-h" style="--h:2;--hm:2;--fz:1.0;--sp:2.9;--fp:54.4px;--ar:1184 / 723;--arp:1.00 / 1">
+  <section class="section grow theme theme--wide" id="t-gehoer" aria-labelledby="t-gehoer-h" style="--h:2;--hm:2;--fz:1.0;--sp:2.9;--fp:59.1px;--ar:1184 / 723;--arp:1.00 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-gehoer-h">Wie die Schleiereule mit den Ohren jagt</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Die Schleiereule findet ihre Beute vor allem mit den Ohren. Ihr herzförmiger Gesichtsschleier hilft dabei: Er sammelt den Schall und lenkt ihn zu den Ohren, die verdeckt unter den Federn liegen. Die Augen nutzt sie zusätzlich.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q15" aria-label="Quelle 15">15</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-c-1344.jpg" srcset="../../img/folge-eule-c-700.jpg 700w, ../../img/folge-eule-c-1344.jpg 1344w" sizes="(max-width: 1023px) 220vw, 1296px" alt="Eine Schleiereule fliegt nachts mit ihrem weißen Herzgesicht direkt auf die Kamera zu" loading="lazy" data-source="client" data-subject="Szene Eule Anflug"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-c-1376.webp" alt="Eine Schleiereule fliegt nachts mit ihrem weißen Herzgesicht direkt auf die Kamera zu" data-source="client" data-subject="Szene Eule 25" srcset="../../img/folge-eule-c-360.webp 360w, ../../img/folge-eule-c-480.webp 480w, ../../img/folge-eule-c-700.webp 700w, ../../img/folge-eule-c-1376.webp 1376w, ../../img/folge-eule-c-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="774" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Ungleich hohe Ohren</span></summary><p>Die beiden Ohröffnungen sitzen nicht auf gleicher Höhe: Eine liegt höher als die andere. Dadurch kommt ein Geräusch an einem Ohr ein winziges bisschen früher an. Das hilft der Eule zu erkennen, woher es kommt.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Quelle 7">7</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a></p></details>
@@ -422,11 +423,11 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-jagd" aria-labelledby="t-jagd-h" style="--h:2;--hm:2;--fz:1.0;--sp:2.46;--fp:50.5px;--ar:1184 / 688;--arp:1.00 / 1">
+  <section class="section grow theme theme--wide" id="t-jagd" aria-labelledby="t-jagd-h" style="--h:2;--hm:2;--fz:1.0;--sp:2.46;--fp:55.2px;--ar:1184 / 688;--arp:1.00 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-jagd-h">Wo die Schleiereule jagt und was sie frisst</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">In der Dämmerung und nachts verlässt die Schleiereule ihren Schlafplatz und fliegt zu ihren Jagdgebieten. Sie lebt in offener Kulturlandschaft mit extensiver Landwirtschaft und jagt dort über Feldern, an unbewirtschafteten Feldrändern und über rauem Grasland.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Quelle 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q15" aria-label="Quelle 15">15</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-d-1344.jpg" srcset="../../img/folge-eule-d-700.jpg 700w, ../../img/folge-eule-d-1344.jpg 1344w" sizes="(max-width: 1023px) 220vw, 1296px" alt="Eine Schleiereule kreist nachts über einem Schneefeld, unten am Zaunpfahl versteckt sich eine Maus im Gras" loading="lazy" data-source="client" data-subject="Szene Eule Jagd"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-d-1376.webp" alt="Eine Schleiereule kreist nachts über einem Schneefeld, unten am Zaunpfahl versteckt sich eine Maus im Gras" data-source="client" data-subject="Szene Eule 26" srcset="../../img/folge-eule-d-360.webp 360w, ../../img/folge-eule-d-480.webp 480w, ../../img/folge-eule-d-700.webp 700w, ../../img/folge-eule-d-1376.webp 1376w, ../../img/folge-eule-d-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="774" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Zugriff aus dem Flug</span></summary><p>Hat die Eule ein Tier ausgemacht, stößt sie aus dem Flug zu ihm hinab. Manchmal bleibt sie vorher kurz rüttelnd in der Luft stehen, manchmal lässt sie sich einfach ins Gras fallen.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q3" aria-label="Quelle 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q15" aria-label="Quelle 15">15</a></p></details>
@@ -439,11 +440,11 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-winter" aria-labelledby="t-winter-h" style="--h:2;--hm:2;--fz:1.15;--sp:1.5;--fp:44.9px;--ar:16 / 7;--arp:1.28 / 1">
+  <section class="section grow theme theme--wide" id="t-winter" aria-labelledby="t-winter-h" style="--h:2;--hm:2;--fz:1.2;--sp:1.5;--fp:45.1px;--ar:16 / 7;--arp:1.03 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-winter-h">Die Schleiereule im Winter</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Die Schleiereule ist kein Zugvogel: Auch im Winter bleibt sie meist nahe ihrem Brutgebiet. Den Tag verbringt sie versteckt, etwa in einem alten Gebäude, auf einem Dachbalken in der Scheune, in einer Baumhöhle oder einem dichten Laubbaum.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q13" aria-label="Quelle 13">13</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-e-1344.jpg" srcset="../../img/folge-eule-e-700.jpg 700w, ../../img/folge-eule-e-1344.jpg 1344w" sizes="(max-width: 1023px) 220vw, 1296px" alt="Eine verschneite Scheune bei Sonnenuntergang, in der Luke sitzt eine Schleiereule" loading="lazy" data-source="client" data-subject="Szene Eule Scheunenhof"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-e-1376.webp" alt="Eine verschneite Scheune bei Sonnenuntergang, in der Luke sitzt eine Schleiereule" data-source="client" data-subject="Szene Eule 13" srcset="../../img/folge-eule-e-360.webp 360w, ../../img/folge-eule-e-480.webp 480w, ../../img/folge-eule-e-700.webp 700w, ../../img/folge-eule-e-1376.webp 1376w, ../../img/folge-eule-e-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="774" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Warm und zugfrei</span></summary><p>Britische Schleiereulen suchen sich im Winter warme, zugfreie Ruheplätze, etwa eine Lücke in einem Stapel Strohballen oder einen geschützten Platz in einem Gebäude. Das hilft ihnen, Energie zu sparen.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q13" aria-label="Quelle 13">13</a><span class="sep">, </span><a href="#q18" aria-label="Quelle 18">18</a></p></details>
@@ -457,11 +458,11 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-rufe" aria-labelledby="t-rufe-h" style="--h:2;--hm:2;--fz:1.02;--sp:3.2;--fp:60.6px;--ar:1184 / 694;--arp:1.00 / 1">
+  <section class="section grow theme theme--wide" id="t-rufe" aria-labelledby="t-rufe-h" style="--h:2;--hm:2;--fz:1.02;--sp:3.2;--fp:65.3px;--ar:1184 / 694;--arp:1.00 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-rufe-h">Wie die Schleiereule ruft und wo sie brütet</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Wer bei Eulen an „Huhu“ denkt, liegt bei der Schleiereule falsch. Sie kreischt und faucht; das Männchen ruft in der Balzzeit ein schrilles, lautes „shriii“. Wer nachts regelmäßig ein Huhu hört, hört wahrscheinlich einen Waldkauz.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q11" aria-label="Quelle 11">11</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-f-1344.jpg" srcset="../../img/folge-eule-f-700.jpg 700w, ../../img/folge-eule-f-1344.jpg 1344w" sizes="(max-width: 1023px) 220vw, 1296px" alt="Eine Schleiereule sitzt auf einem Holzbalken in der Scheune, dahinter die Luke und Strohballen" loading="lazy" data-source="client" data-subject="Szene Eule Balken"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-f-1344.webp" alt="Eine Schleiereule sitzt auf einem Balken in der Scheune und schaut nach vorn" data-source="client" data-subject="Szene Eule 03" style="object-position: 20% 50%" srcset="../../img/folge-eule-f-360.webp 360w, ../../img/folge-eule-f-480.webp 480w, ../../img/folge-eule-f-700.webp 700w, ../../img/folge-eule-f-1344.webp 1344w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1344" height="756" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Scheune und Kirchturm</span></summary><p>Zum Brüten nutzt die Schleiereule alte Scheunen, Kirchtürme und andere Gebäude auf Bauernhöfen, außerdem Baumhöhlen und manchmal Löcher in Felswänden oder Strohstapel. Auch spezielle Nistkästen nimmt sie an.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q13" aria-label="Quelle 13">13</a></p></details>
@@ -474,11 +475,11 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-aussehen" aria-labelledby="t-aussehen-h" style="--h:2;--hm:2;--fz:1.04;--sp:3.2;--fp:52.0px;--ar:1184 / 717;--arp:1.03 / 1">
+  <section class="section grow theme theme--wide" id="t-aussehen" aria-labelledby="t-aussehen-h" style="--h:2;--hm:2;--fz:1.04;--sp:3.2;--fp:55.2px;--ar:1184 / 717;--arp:1.00 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-aussehen-h">So sieht eine Schleiereule aus</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Die Schleiereule hat einen hellen, herzförmigen Gesichtsschleier mit dunklen Augen. Ihre Oberseite ist gelblich bis beige und fein grau gefleckt, die Unterseite hell, bei vielen Tieren fast reinweiß. Dabei ist jedes Tier ein wenig anders gefärbt.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Quelle 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q6" aria-label="Quelle 6">6</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q11" aria-label="Quelle 11">11</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-g-1344.jpg" srcset="../../img/folge-eule-g-700.jpg 700w, ../../img/folge-eule-g-1344.jpg 1344w" sizes="(max-width: 1023px) 220vw, 1296px" alt="Nahaufnahme des weißen Herzgesichts und der dunklen Augen einer Schleiereule" loading="lazy" data-source="client" data-subject="Szene Eule Porträt"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-g-1344.webp" alt="Eine Schleiereule mit goldbraunem Rücken und hellem Bauch auf einem Holzbalken" data-source="client" data-subject="Szene Eule 04" srcset="../../img/folge-eule-g-360.webp 360w, ../../img/folge-eule-g-480.webp 480w, ../../img/folge-eule-g-700.webp 700w, ../../img/folge-eule-g-1344.webp 1344w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1344" height="756" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Größe</span></summary><p>Eine Schleiereule ist etwa 33–35 cm lang. Breitet sie die Flügel aus, misst sie von Spitze zu Spitze 85–93 cm. Das ist etwas weniger als ein Meter.</p><p class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a></p></details>
@@ -491,7 +492,7 @@
     </div>
   </section>
 
-  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:5px">
+  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:0px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head">
@@ -507,8 +508,10 @@
         <details><summary>Wo ist die Schleiereule am Tag?</summary><p>Sie ruht in einem Versteck: in einer stillen Ecke eines alten Gebäudes, in einer Scheune, in einer Baumhöhle oder in einem dichten Laubbaum. Aktiv wird sie überwiegend in der Dämmerung und nachts.</p><p class="faq__fuss"><a class="mehr" href="#t-winter">Mehr dazu</a><span class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q13" aria-label="Quelle 13">13</a><span class="sep">, </span><a href="#q15" aria-label="Quelle 15">15</a></span></p></details>
         <details><summary>Fliegt die Schleiereule im Winter in den Süden?</summary><p>Nein, sie zieht nicht weg. Auch im Winter halten sich Schleiereulen überwiegend in der Nähe ihres Brutgebiets auf.</p><p class="faq__fuss"><a class="mehr" href="#t-winter">Mehr dazu</a><span class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a></span></p></details>
         <details><summary>Wie groß und wie schwer ist eine Schleiereule?</summary><p>Sie ist etwa 33–35 cm lang und wiegt ungefähr 300–350 g. Die Flügel spannen 85–93 cm weit.</p><p class="faq__fuss"><a class="mehr" href="#t-aussehen">Mehr dazu</a><span class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q11" aria-label="Quelle 11">11</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a></span></p></details>
+        <details><summary>Wie alt wird eine Schleiereule?</summary><p>Meist nur wenige Jahre. Der älteste beringte Vogel, den man in Großbritannien wiederfand, war 15 Jahre und 3 Monate alt.</p><p class="faq__fuss"><a class="mehr" href="#t-winter">Mehr dazu</a><span class="fact__src"><span class="fl">Quellen:</span> <a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q16" aria-label="Quelle 16">16</a></span></p></details>
+        <details><summary>Wo brütet die Schleiereule?</summary><p>Gern in alten Scheunen und Kirchtürmen, auch in Baumhöhlen und Nistkästen. Ein eigenes Nest baut sie nicht.</p><p class="faq__fuss"><a class="mehr" href="#t-rufe">Mehr dazu</a><span class="fact__src"><span class="fl">Quellen:</span> <a href="#q2" aria-label="Quelle 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Quelle 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Quelle 8">8</a><span class="sep">, </span><a href="#q12" aria-label="Quelle 12">12</a><span class="sep">, </span><a href="#q13" aria-label="Quelle 13">13</a><span class="sep">, </span><a href="#q14" aria-label="Quelle 14">14</a></span></p></details>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-eule-faq-1344.jpg" srcset="../../img/folge-eule-faq-700.jpg 700w, ../../img/folge-eule-faq-1344.jpg 1344w" sizes="(max-width: 1023px) 100vw, 640px" alt="Eine Schleiereule schaut aus einer offenen Luke in der Holzwand einer verschneiten Scheune" loading="lazy" data-source="client" data-subject="Szene Eule Luke"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-eule-j-1376.webp" alt="Eine Schleiereule sitzt in der Luke eines verschneiten Scheunengiebels" data-source="client" data-subject="Szene Eule 12" srcset="../../img/folge-eule-j-360.webp 360w, ../../img/folge-eule-j-480.webp 480w, ../../img/folge-eule-j-700.webp 700w, ../../img/folge-eule-j-1376.webp 1376w, ../../img/folge-eule-j-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="774" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -516,7 +519,7 @@
     <div class="wrap">
       <div class="section-head"><h2 id="quellen-h">Quellen und Prüfung der Fakten</h2></div>
       <p class="t-lead">Die Nummern bei den Aussagen führen zu den Quellen in dieser Liste. Stufe A ist Fachliteratur, Stufe B sind Fachinstitutionen und Naturschutzverbände, Stufe C sind Wissensmedien, die nur ergänzen. Wo die Quellen eine Aussage nur zum Teil stützen oder voneinander abweichen, schreiben wir „etwa“, „meist“ oder „bis zu“.</p>
-      <figure class="frame strip m-zoom" style="--arq:1296 / 758"><img class="frame__img" src="../../img/folge-eule-q-1344.jpg" srcset="../../img/folge-eule-q-700.jpg 700w, ../../img/folge-eule-q-1344.jpg 1344w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Eine Schleiereule ruht im warmen Morgenlicht auf einem Holzbalken in der Scheune" loading="lazy" data-source="client" data-subject="Szene Eule Ruhe"></figure>
+      <figure class="frame strip m-zoom" style="--arq:1296 / 758"><img class="frame__img" src="../../img/folge-eule-q-1344.webp" alt="Eine Schleiereule sitzt auf einem Balken in der Scheune, warmes Morgenlicht fällt durch die Luke" data-source="client" data-subject="Szene Eule 38" srcset="../../img/folge-eule-q-360.webp 360w, ../../img/folge-eule-q-480.webp 480w, ../../img/folge-eule-q-700.webp 700w, ../../img/folge-eule-q-1344.webp 1344w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1344" height="756" loading="lazy" decoding="async"></figure>
       <details class="fold" open><summary>Alle 18 Quellen anzeigen</summary>
       <ol class="quellenliste grid qs" style="--qg:20px">
         <li class="span-6" id="q1"><b class="nr">1.</b> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5206597" rel="noopener">Wagner, Weger, Klaas, Schröder (2017): Features of owl wings that promote silent flight. Interface Focus</a> (Stufe A)</li>
@@ -549,12 +552,12 @@
       </div>
       <div class="grid">
         <article class="card card--row card--open card--link span-6">
-          <h3><a href="../fledermaus/">Fledermaus: Wie findet sie den Weg?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-fledermaus-1200.jpg" srcset="../../img/tier-fledermaus-600.jpg 600w, ../../img/tier-fledermaus-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="Eine Fledermaus mit braunem Fell und gefalteten Flügeln" loading="lazy" data-source="client" data-subject="Figur fledermaus"></div>
+          <h3><a href="../loewe/">Löwe: Warum hat er eine Mähne?</a></h3>
+          <div class="panel"><img class="frame__img" src="../../img/tier-loewe-1200.webp" alt="Ein Löwe mit dichter, rotbrauner Mähne" data-source="client" data-subject="Figur loewe" srcset="../../img/tier-loewe-360.webp 360w, ../../img/tier-loewe-480.webp 480w, ../../img/tier-loewe-700.webp 700w, ../../img/tier-loewe-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="675" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../pinguin/">Kaiserpinguin: Warum watschelt er?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-pinguin-1200.jpg" srcset="../../img/tier-pinguin-600.jpg 600w, ../../img/tier-pinguin-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="Ein Kaiserpinguin mit schwarzem Kopf und gelben Flecken am Hals" loading="lazy" data-source="client" data-subject="Figur pinguin"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-pinguin-1200.webp" alt="Ein Kaiserpinguin mit schwarzem Kopf und gelben Flecken am Hals" data-source="client" data-subject="Figur pinguin" srcset="../../img/tier-pinguin-360.webp 360w, ../../img/tier-pinguin-480.webp 480w, ../../img/tier-pinguin-700.webp 700w, ../../img/tier-pinguin-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
       </div>
     </div>

@@ -37,6 +37,8 @@
 <link rel="stylesheet" href="../assets/motion/motion.css">
 <link rel="stylesheet" href="../assets/layout/layout.css">
 <style>
+  :where(img[width][height]) { height: auto; }
+  @media (min-width: 768px) and (max-width: 1366px) { .nav__link, .nav__logo, footer a, a.rows__value { min-height: 44px; } .nav__link, .nav__logo, footer a, a.rows__value { display: inline-flex; align-items: center; } }
 /* Schrift selbst gehostet (kein Aufruf bei Google): Figtree für Text und Titel, Lizenz in fonts/LIZENZ.txt */
 @font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url(../fonts/figtree-latin.woff2) format("woff2"); }
 :root {
@@ -72,7 +74,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#inhalt">Zum Inhalt</a>
-    <a class="nav__logo" href="index.html"><img src="../img/logo-de.png" alt="Ein Tag im Leben der Tiere" width="252" height="28"></a>
+    <a class="nav__logo" href="index.html"><img src="../img/logo-de-500.webp" alt="Ein Tag im Leben der Tiere" srcset="../img/logo-de-252.webp 252w, ../img/logo-de-500.webp 500w" sizes="252px" width="252" height="28"></a>
     <nav class="nav__links" aria-label="Hauptmenü">
       <div class="nav__item"><a class="nav__link" href="index.html#eltern">Für Eltern</a></div>
       <div class="nav__item">
@@ -91,7 +93,7 @@
               <a href="index.html#folgen">Der Igel<span>Wie schützen ihn die Stacheln?</span></a>
             </div>
             <a class="menu-card span-3 start-10" href="index.html#tag">
-              <div class="panel"><img class="frame__img" src="../img/landschaft-sommer-800.jpg" loading="lazy" alt="Eine Sommerwiese mit einem großen Baum" data-source="client" data-subject="Kanal-Landschaft Sommer"></div>
+              <div class="panel"><img class="frame__img" src="../img/landschaft-sommer-1376.webp" alt="Eine Sommerwiese mit einem großen Baum" data-source="client" data-subject="Kanal-Landschaft Sommer" srcset="../img/landschaft-sommer-360.webp 360w, ../img/landschaft-sommer-480.webp 480w, ../img/landschaft-sommer-700.webp 700w, ../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 400px" width="1376" height="768" loading="lazy" decoding="async"></div>
               <span class="t-card">Ein ganzer Tag</span>
               <span class="t-small muted">So läuft eine Folge ab</span>
             </a>

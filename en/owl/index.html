@@ -39,6 +39,8 @@
 <link rel="stylesheet" href="../../assets/motion/motion.css">
 <link rel="stylesheet" href="../../assets/layout/layout.css">
 <style>
+  :where(img[width][height]) { height: auto; }
+  @media (min-width: 768px) and (max-width: 1366px) { .nav__link, .nav__logo, footer a, a.rows__value { min-height: 44px; } .nav__link, .nav__logo, footer a, a.rows__value { display: inline-flex; align-items: center; } }
 /* Schrift selbst gehostet (kein Aufruf bei Google): Figtree für Text und Titel, Lizenz in fonts/LIZENZ.txt */
 @font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url(../../fonts/figtree-latin.woff2) format("woff2"); }
 :root {
@@ -59,7 +61,7 @@
 <link rel="modulepreload" href="../../assets/moments/moments.js">
 <link rel="modulepreload" href="../../assets/moments/lib.js">
 <link rel="modulepreload" href="../../assets/moments/word-highlight/moment.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/en/owl/","url":"https://eintagimlebendertiere.de/en/owl/","name":"Barn Owl: Why Can’t You Hear It Coming? Explained for Kids","description":"Why can’t you hear an owl coming? Checked barn owl facts with sources and answers to common questions, for the kids’ episode “A Day in an Owl’s Life”.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"A Day in an Animal's Life","url":"https://eintagimlebendertiere.de/en/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-eule.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://eintagimlebendertiere.de/en/"},{"@type":"ListItem","position":2,"name":"Episodes","item":"https://eintagimlebendertiere.de/en/#folgen"},{"@type":"ListItem","position":3,"name":"A Day in an Owl's Life","item":"https://eintagimlebendertiere.de/en/owl/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does the barn owl fly so quietly?","acceptedAnswer":{"@type":"Answer","text":"It comes down to the feathers. They are soft and have a fine fringe along the rear edge that reduces flight noise, which is why the barn owl is almost silent in the air."}},{"@type":"Question","name":"What does the owl gain from flying so quietly?","acceptedAnswer":{"@type":"Answer","text":"Without noise of its own it probably hears the faint sounds of its prey better and can approach without drawing attention."}},{"@type":"Question","name":"How does a barn owl find a mouse in the dark?","acceptedAnswer":{"@type":"Answer","text":"Mainly by hearing, backed up by its eyes. In an experiment a barn owl even caught a mouse in a completely dark room, by hearing alone."}},{"@type":"Question","name":"Why does the barn owl have a heart-shaped face?","acceptedAnswer":{"@type":"Answer","text":"The heart-shaped disc is there for hearing: it catches sound and passes it on to the ears, which are hidden beneath its feathers."}},{"@type":"Question","name":"Does the barn owl hoot?","acceptedAnswer":{"@type":"Answer","text":"No. Barn owls screech and hiss. Hooting heard at night probably belongs to another owl, the tawny owl."}},{"@type":"Question","name":"What does a barn owl eat?","acceptedAnswer":{"@type":"Answer","text":"Almost nothing but small mammals: chiefly voles, mice and shrews. Small birds or frogs are only rarely on the menu."}},{"@type":"Question","name":"What is an owl pellet?","acceptedAnswer":{"@type":"Answer","text":"A lump of whatever the owl cannot digest, mostly fur and bones. It is brought up through the beak; a pellet has nothing to do with droppings."}},{"@type":"Question","name":"Where is the barn owl during the day?","acceptedAnswer":{"@type":"Answer","text":"It rests in a hiding place: a quiet corner of an old building, a barn, a tree hole or a dense broadleaved tree. It becomes active mainly at dusk and at night."}},{"@type":"Question","name":"Does the barn owl fly south for the winter?","acceptedAnswer":{"@type":"Answer","text":"No, it does not migrate. Barn owls mostly stay near their breeding area in winter as well."}},{"@type":"Question","name":"How big and how heavy is a barn owl?","acceptedAnswer":{"@type":"Answer","text":"It is about 33–35 cm long and weighs roughly 300–350 g. The wings span 85–93 cm."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/en/owl/","url":"https://eintagimlebendertiere.de/en/owl/","name":"Barn Owl: Why Can’t You Hear It Coming? Explained for Kids","description":"Why can’t you hear an owl coming? Checked barn owl facts with sources and answers to common questions, for the kids’ episode “A Day in an Owl’s Life”.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"A Day in an Animal's Life","url":"https://eintagimlebendertiere.de/en/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-eule.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://eintagimlebendertiere.de/en/"},{"@type":"ListItem","position":2,"name":"Episodes","item":"https://eintagimlebendertiere.de/en/#folgen"},{"@type":"ListItem","position":3,"name":"A Day in an Owl's Life","item":"https://eintagimlebendertiere.de/en/owl/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does the barn owl fly so quietly?","acceptedAnswer":{"@type":"Answer","text":"It comes down to the feathers. They are soft and have a fine fringe along the rear edge that reduces flight noise, which is why the barn owl is almost silent in the air."}},{"@type":"Question","name":"What does the owl gain from flying so quietly?","acceptedAnswer":{"@type":"Answer","text":"Without noise of its own it probably hears the faint sounds of its prey better and can approach without drawing attention."}},{"@type":"Question","name":"How does a barn owl find a mouse in the dark?","acceptedAnswer":{"@type":"Answer","text":"Mainly by hearing, backed up by its eyes. In an experiment a barn owl even caught a mouse in a completely dark room, by hearing alone."}},{"@type":"Question","name":"Why does the barn owl have a heart-shaped face?","acceptedAnswer":{"@type":"Answer","text":"The heart-shaped disc is there for hearing: it catches sound and passes it on to the ears, which are hidden beneath its feathers."}},{"@type":"Question","name":"Does the barn owl hoot?","acceptedAnswer":{"@type":"Answer","text":"No. Barn owls screech and hiss. Hooting heard at night probably belongs to another owl, the tawny owl."}},{"@type":"Question","name":"What does a barn owl eat?","acceptedAnswer":{"@type":"Answer","text":"Almost nothing but small mammals: chiefly voles, mice and shrews. Small birds or frogs are only rarely on the menu."}},{"@type":"Question","name":"What is an owl pellet?","acceptedAnswer":{"@type":"Answer","text":"A lump of whatever the owl cannot digest, mostly fur and bones. It is brought up through the beak; a pellet has nothing to do with droppings."}},{"@type":"Question","name":"Where is the barn owl during the day?","acceptedAnswer":{"@type":"Answer","text":"It rests in a hiding place: a quiet corner of an old building, a barn, a tree hole or a dense broadleaved tree. It becomes active mainly at dusk and at night."}},{"@type":"Question","name":"Does the barn owl fly south for the winter?","acceptedAnswer":{"@type":"Answer","text":"No, it does not migrate. Barn owls mostly stay near their breeding area in winter as well."}},{"@type":"Question","name":"How big and how heavy is a barn owl?","acceptedAnswer":{"@type":"Answer","text":"It is about 33–35 cm long and weighs roughly 300–350 g. The wings span 85–93 cm."}},{"@type":"Question","name":"How long do barn owls live?","acceptedAnswer":{"@type":"Answer","text":"Mostly just a few years. The oldest ringed bird found again in Britain was 15 years and 3 months old."}},{"@type":"Question","name":"Where do barn owls nest?","acceptedAnswer":{"@type":"Answer","text":"Often in old barns and church towers, and also in tree holes and nest boxes. It does not build a nest of its own."}}]}]}</script>
 <style>
   .nav__logo img { display: block; height: 28px; width: auto; }
   @media (max-width: 420px) { .nav__logo img { height: 22px; } }
@@ -144,13 +146,15 @@
   .band--frei > picture.layer img { object-position: var(--ox, 50%) 50%; }
   html body main > section.band--frei.band--rechts:not(#q) > .wrap { display: flex; flex-direction: column; align-items: flex-end; }
   @media (min-width: 1024px) { html body main > section.band--frei.band--unten:not(#q) { align-items: flex-end; } html body main > section.band--frei.band--unten:not(#q) > .wrap { align-self: flex-end; margin-bottom: var(--s-6); } }
+  /* Maulwurf sitzt mittig: Karte links, Bild nach rechts vergroessert, damit sie Kopf und Koerper frei laesst */
+  @media (min-width: 1024px) { .hero__bg img[src*="folge-maulwurf-kopf"] { scale: 1.3; transform-origin: 0% 60%; } }
   .band--frei .band__karte { max-width: min(46%, 640px); padding: var(--s-5) var(--s-6); border-radius: var(--s-3); background: rgba(14,11,7,.8); margin-top: var(--s-7); }
   html body main > section.band--frei:not(#q) .mo-wh__text { font-size: clamp(26px, 3.1vw, 46px); max-width: none; }
   .band--frei .fact__src { margin-top: var(--s-3); }
   @media (min-width: 1024px) { html body main > section.band--frei.band--breit:not(#q) .band__karte { max-width: 74%; margin-top: var(--s-2); } }
   @media (max-width: 1023px) {
     html body main > section.band--frei:not(#q) { display: flex; flex-direction: column; align-items: stretch; background: #17130d; padding-block: 0; }
-    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: 62svh; }
+    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: var(--hh, 62svh); }
     .band--frei > picture.layer img { object-position: var(--oxh, 50%) 50%; }
     html body main > section.band--frei.band--rechts:not(#q) > .wrap { flex-direction: row; align-items: center; }
     html body main > section#antwort.band--frei:not(#q) > .wrap { margin-top: 0; }
@@ -196,9 +200,6 @@
     .tafel--bild .tafel__liste { margin-top: 88px; row-gap: 88px; }
     .tafel--bild .tafel__liste p:not(.fact__src) { font-size: clamp(22px, 2.35vw, 38px); }
   }
-  /* Fuchs: Streifenbild ganz zeigen, auf Schwarz (Nutzer 2026-12-12) */
-  .frame--schwarz { background: #000; }
-  .frame--schwarz .frame__img { object-fit: contain; }
   @media (min-width: 768px) { .tafel > .wrap { padding-top: 56px; } }
   .tafel :is(h2, p) { color: #fff; }
   .tafel__liste { list-style: none; margin: var(--s-5) 0 0; padding: 0; row-gap: var(--s-5); align-content: space-around; counter-reset: tafel; }
@@ -276,7 +277,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="../"><img src="../../img/logo-en.png" alt="A Day in an Animal's Life" width="237" height="28"></a>
+    <a class="nav__logo" href="../"><img src="../../img/logo-en-500.webp" alt="A Day in an Animal's Life" srcset="../../img/logo-en-252.webp 252w, ../../img/logo-en-500.webp 500w" sizes="252px" width="237" height="28"></a>
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="../#eltern">For parents</a></div>
       <div class="nav__item">
@@ -296,11 +297,11 @@
               <a href="../hedgehog/">The hedgehog<span>How Do Spines Protect It?</span></a>
               <a href="../squirrel/">The squirrel<span>How Does It Survive Winter?</span></a>
               <a href="../owl/" aria-current="page">The barn owl<span>Why Is It So Quiet?</span></a>
-              <a href="../bat/">The bat<span>How Does It Find Its Way?</span></a>
+              <a href="../lion/">The lion<span>Why Does It Have a Mane?</span></a>
               <a href="../penguin/">The emperor penguin<span>Why Does It Waddle?</span></a>
             </div>
             <a class="menu-card span-3 start-10" href="../#tag">
-              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-800.jpg" loading="lazy" alt="A summer meadow with a big tree" data-source="client" data-subject="Kanal-Landschaft Sommer"></div>
+              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-1376.webp" alt="A summer meadow with a big tree" data-source="client" data-subject="Kanal-Landschaft Sommer" srcset="../../img/landschaft-sommer-360.webp 360w, ../../img/landschaft-sommer-480.webp 480w, ../../img/landschaft-sommer-700.webp 700w, ../../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 400px" width="1376" height="768" loading="lazy" decoding="async"></div>
               <span class="t-card">A whole day</span>
               <span class="t-small muted">How an episode goes</span>
             </a>
@@ -323,11 +324,11 @@
 
 <main id="top">
   <section class="hero hero--photo" data-enter data-calm="right" aria-labelledby="hero-h">
-    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-eule-kopf-1344.jpg" srcset="../../img/folge-eule-kopf-700.jpg 700w, ../../img/folge-eule-kopf-1344.jpg 1344w" sizes="(max-width: 639px) 1200px, 100vw" alt="A barn owl sits on a snowy fence post at night, a wide snowy field behind it" fetchpriority="high" data-source="client" data-subject="Szene Eule Zaunpfahl" style="--ly-pos: 50% 50%; --ly-pos-phone: 25% 50%"></picture>
+    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-eule-kopf-1376.webp" alt="A barn owl sits on a snowy fence post at night, a wide snowy field behind it" fetchpriority="high" data-source="client" data-subject="Szene Eule 30" style="--ly-pos: 50% 50%; --ly-pos-phone: 0% 50%" srcset="../../img/folge-eule-kopf-360.webp 360w, ../../img/folge-eule-kopf-480.webp 480w, ../../img/folge-eule-kopf-700.webp 700w, ../../img/folge-eule-kopf-1376.webp 1376w, ../../img/folge-eule-kopf-1920.webp 1920w" sizes="(max-width: 767px) 120vw, 100vw" width="1376" height="774"></picture>
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Barn Owl: Why Is It So Quiet?</h1>
-        <div class="folge"><div class="folge__bild"><img src="../../img/folge-eule-q-700.jpg" alt="Scene from the episode “A Day in an Owl&#x27;s Life”" width="960" height="540"></div><div class="folge__bald"><strong>Episode coming soon</strong><a class="btn btn--primary" href="https://www.youtube.com/@ADayInAnAnimalsLife?sub_confirmation=1">Subscribe to the channel</a></div></div>
+        <div class="folge"><div class="folge__bild"><img src="../../img/folge-eule-j-1376.webp" alt="Scene from the episode “A Day in an Owl&#x27;s Life”" srcset="../../img/folge-eule-j-360.webp 360w, ../../img/folge-eule-j-480.webp 480w, ../../img/folge-eule-j-700.webp 700w, ../../img/folge-eule-j-1376.webp 1376w, ../../img/folge-eule-j-1920.webp 1920w" sizes="(max-width: 767px) 125vw, 640px" width="1376" height="774"></div><div class="folge__bald"><strong>Episode coming soon</strong><a class="btn btn--primary" href="https://www.youtube.com/@ADayInAnAnimalsLife?sub_confirmation=1">Subscribe to the channel</a></div></div>
         <p class="hero__lead">The 3-minute episode “A Day in an Owl&#x27;s Life”: checked facts with sources.</p>
       </div>
     </div></div>
@@ -346,21 +347,21 @@
           <li><span class="rows__name">How it is checked</span><p>There is a source for every statement. What we cannot back up, we leave out.</p></li>
         </ul>
       </div>
-      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-eule-frage-1344.jpg" srcset="../../img/folge-eule-frage-700.jpg 700w, ../../img/folge-eule-frage-1344.jpg 1344w" sizes="(max-width: 1023px) 100vw, 640px" alt="A barn owl flies with outstretched wings across a snowy field at dusk" loading="lazy" data-source="client" data-subject="Szene Eule Flug"></figure>
+      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-eule-frage-1376.webp" alt="A barn owl flies with outstretched wings across a snowy field at dusk" data-source="client" data-subject="Szene Eule 17" srcset="../../img/folge-eule-frage-360.webp 360w, ../../img/folge-eule-frage-480.webp 480w, ../../img/folge-eule-frage-700.webp 700w, ../../img/folge-eule-frage-1376.webp 1376w, ../../img/folge-eule-frage-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="774" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section statement grow" id="antwort" data-moment="word-highlight" aria-label="The answer in one sentence">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-b-1344.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Eule Nachtflug"></picture>
-    <div class="wrap">
-      <p class="mo-wh__text" role="group">The barn owl flies almost silently because its <strong>feathers</strong> are soft and edged with a fine fringe. That probably lets it listen better and approach quietly.</p>
+  <section class="section statement grow band--frei band--rechts" id="antwort" data-moment="word-highlight" style="--ox:30%;--oxh:21%" aria-label="The answer in one sentence">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-b-1376.webp" alt="" data-source="client" data-subject="Szene Eule 24" srcset="../../img/folge-eule-b-360.webp 360w, ../../img/folge-eule-b-480.webp 480w, ../../img/folge-eule-b-700.webp 700w, ../../img/folge-eule-b-1376.webp 1376w, ../../img/folge-eule-b-1920.webp 1920w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="774" loading="lazy" decoding="async"></picture>
+    <div class="wrap"><div class="band__karte">
+      <p class="mo-wh__text" role="group">The barn owl flies almost silently because its <strong>feathers</strong> are soft and edged with a fine fringe. That probably lets it listen better and approach quietly.</p></div>
     </div>
   </section>
 
-  <section class="section grow tafel" id="tafel" aria-labelledby="tafel-h" style="--hm:2">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-faq-1344.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Eule Luke"></picture>
+  <section class="section grow tafel tafel--bild" id="tafel" aria-labelledby="tafel-h" style="--h:2;--hm:2;--ox:50%">
     <div class="wrap">
       <div class="section-head"><h2 id="tafel-h">The most amazing things about the barn owl</h2></div>
+      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-eule-faq-1376.webp" alt="The white heart-shaped face of a barn owl with dark eyes at night" data-source="client" data-subject="Szene Eule 23" srcset="../../img/folge-eule-faq-360.webp 360w, ../../img/folge-eule-faq-480.webp 480w, ../../img/folge-eule-faq-700.webp 700w, ../../img/folge-eule-faq-1376.webp 1376w, ../../img/folge-eule-faq-1920.webp 1920w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="774" loading="lazy" decoding="async"></figure>
       <ol class="tafel__liste grid fill">
         <li class="span-4"><p>The barn owl flies almost silently: its feathers are soft and edged with a fine fringe.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Source 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Source 5">5</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a></p></li>
         <li class="span-4"><p>Its ears sit at different heights, which helps it hear where a sound is coming from.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Source 7">7</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a></p></li>
@@ -372,19 +373,19 @@
     </div>
   </section>
 
-  <section class="section statement grow band" id="kern-1" data-moment="word-highlight" style="--bz:7.5" aria-label="Low and slow, the barn owl flies along the edge of the field, almost silently, listening for sounds in the grass.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-h-1344.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Eule Morgenlicht"></picture>
-    <div class="wrap">
+  <section class="section statement grow band band--frei band--links" id="kern-1" data-moment="word-highlight" style="--bz:3.5;--ox:80%;--oxh:96%" aria-label="Low and slow, the barn owl flies along the edge of the field, almost silently, listening for sounds in the grass.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-h-1376.webp" alt="" data-source="client" data-subject="Szene Eule 33" srcset="../../img/folge-eule-h-360.webp 360w, ../../img/folge-eule-h-480.webp 480w, ../../img/folge-eule-h-700.webp 700w, ../../img/folge-eule-h-1376.webp 1376w, ../../img/folge-eule-h-1920.webp 1920w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="774" loading="lazy" decoding="async"></picture>
+    <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Low and slow, the barn owl flies along the edge of the field, almost silently, listening for sounds in the grass.</p>
-      <p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Source 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q15" aria-label="Source 15">15</a></p>
+      <p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Source 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q15" aria-label="Source 15">15</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme tint theme--wide" id="t-leise" aria-labelledby="t-leise-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:56.7px;--ar:16 / 7;--arp:1.03 / 1;--band:#523B22;--band-ink:#FBF1E1">
+  <section class="section grow theme tint theme--wide" id="t-leise" aria-labelledby="t-leise-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:59.1px;--ar:16 / 7;--arp:1.00 / 1;--band:#523B22;--band-ink:#FBF1E1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-leise-h">Why you hardly hear a barn owl coming</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">The barn owl flies almost silently. Its feathers are soft, and the rear edge of the wing feathers carries a fine fringe that dampens the sound of flight. This probably lets the owl listen better on the wing and approach quietly.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Source 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Source 5">5</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-a-1344.jpg" srcset="../../img/folge-eule-a-700.jpg 700w, ../../img/folge-eule-a-1344.jpg 1344w" sizes="(max-width: 1023px) 220vw, 1296px" alt="A barn owl glides silently in the dark above a snowy fence post" loading="lazy" data-source="client" data-subject="Szene Eule Gleitflug"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-a-1376.webp" alt="Close-up of a wing feather with a fine fringe along its edge" data-source="client" data-subject="Szene Eule 31" srcset="../../img/folge-eule-a-360.webp 360w, ../../img/folge-eule-a-480.webp 480w, ../../img/folge-eule-a-700.webp 700w, ../../img/folge-eule-a-1376.webp 1376w, ../../img/folge-eule-a-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="774" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>A fringe on the wing</span></summary><p>The barn owl’s wing feathers have a hem of fine fringes at the rear instead of a clean edge. This fringe has been shown to reduce flight noise. On top of that, the feathers are soft.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q5" aria-label="Source 5">5</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a></p></details>
@@ -397,19 +398,19 @@
     </div>
   </section>
 
-  <section class="section statement grow band" id="kern-2" style="--bz:7.5" aria-label="The pale, heart-shaped face catches sounds and passes them on to the ears hidden beneath the feathers.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-i-1344.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Eule Sternenhimmel"></picture>
-    <div class="wrap">
+  <section class="section statement grow band band--frei band--links" id="kern-2" style="--bz:3.5;--ox:0%;--oxh:82%" aria-label="The pale, heart-shaped face catches sounds and passes them on to the ears hidden beneath the feathers.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-eule-i-1376.webp" alt="" data-source="client" data-subject="Szene Eule 11" srcset="../../img/folge-eule-i-360.webp 360w, ../../img/folge-eule-i-480.webp 480w, ../../img/folge-eule-i-700.webp 700w, ../../img/folge-eule-i-1376.webp 1376w, ../../img/folge-eule-i-1920.webp 1920w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="774" loading="lazy" decoding="async"></picture>
+    <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">The pale, heart-shaped face catches sounds and passes them on to the ears hidden beneath the feathers.</p>
-      <p class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Source 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Source 7">7</a></p>
+      <p class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Source 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Source 7">7</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-gehoer" aria-labelledby="t-gehoer-h" style="--h:2;--hm:2;--fz:1.0;--sp:2.9;--fp:62.9px;--ar:1184 / 723;--arp:1.00 / 1">
+  <section class="section grow theme theme--wide" id="t-gehoer" aria-labelledby="t-gehoer-h" style="--h:2;--hm:2;--fz:1.07;--sp:2.9;--fp:62.9px;--ar:1184 / 723;--arp:1.00 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-gehoer-h">How the barn owl hunts by ear</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">The barn owl finds its prey mainly with its ears. Its heart-shaped facial disc helps: it gathers sound and steers it towards the ears, which lie hidden beneath the feathers. The owl uses its eyes as well.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Source 7">7</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q15" aria-label="Source 15">15</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-c-1344.jpg" srcset="../../img/folge-eule-c-700.jpg 700w, ../../img/folge-eule-c-1344.jpg 1344w" sizes="(max-width: 1023px) 220vw, 1296px" alt="A barn owl flies straight toward the camera at night with its white heart-shaped face" loading="lazy" data-source="client" data-subject="Szene Eule Anflug"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-c-1376.webp" alt="A barn owl flies straight toward the camera at night with its white heart-shaped face" data-source="client" data-subject="Szene Eule 25" srcset="../../img/folge-eule-c-360.webp 360w, ../../img/folge-eule-c-480.webp 480w, ../../img/folge-eule-c-700.webp 700w, ../../img/folge-eule-c-1376.webp 1376w, ../../img/folge-eule-c-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="774" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Ears at different heights</span></summary><p>The two ear openings are not level: one sits higher than the other. As a result, a sound reaches one ear a tiny bit sooner. That helps the owl work out where it is coming from.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q7" aria-label="Source 7">7</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a></p></details>
@@ -426,7 +427,7 @@
     <div class="wrap">
       <div class="section-head"><h2 id="t-jagd-h">Where the barn owl hunts and what it eats</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">At dusk and during the night the barn owl leaves its roost and flies to its hunting grounds. It lives in open, extensively farmed countryside and hunts there over fields, along uncultivated field margins and over rough grassland.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Source 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q15" aria-label="Source 15">15</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-d-1344.jpg" srcset="../../img/folge-eule-d-700.jpg 700w, ../../img/folge-eule-d-1344.jpg 1344w" sizes="(max-width: 1023px) 220vw, 1296px" alt="A barn owl circles over a snowy field at night while a mouse hides in the grass by a fence post" loading="lazy" data-source="client" data-subject="Szene Eule Jagd"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-d-1376.webp" alt="A barn owl circles over a snowy field at night while a mouse hides in the grass by a fence post" data-source="client" data-subject="Szene Eule 26" srcset="../../img/folge-eule-d-360.webp 360w, ../../img/folge-eule-d-480.webp 480w, ../../img/folge-eule-d-700.webp 700w, ../../img/folge-eule-d-1376.webp 1376w, ../../img/folge-eule-d-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="774" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Striking from the air</span></summary><p>Once the owl has pinpointed an animal, it drops down on it from the air. Sometimes it hovers briefly first; sometimes it just lets itself fall into the grass.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q3" aria-label="Source 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q15" aria-label="Source 15">15</a></p></details>
@@ -439,11 +440,11 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-winter" aria-labelledby="t-winter-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:51.6px;--ar:16 / 7;--arp:1.28 / 1">
+  <section class="section grow theme theme--wide" id="t-winter" aria-labelledby="t-winter-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:48.1px;--ar:16 / 7;--arp:1.03 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-winter-h">The barn owl in winter</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">The barn owl is not a migrant: in winter, too, it mostly stays close to where it breeds. It spends the day hidden away, perhaps in a deserted corner of an old building, on a roof beam in a barn, in a tree hole or in a dense broadleaved tree.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q13" aria-label="Source 13">13</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-e-1344.jpg" srcset="../../img/folge-eule-e-700.jpg 700w, ../../img/folge-eule-e-1344.jpg 1344w" sizes="(max-width: 1023px) 220vw, 1296px" alt="A snowy barn at sunset with a barn owl sitting in the hatch" loading="lazy" data-source="client" data-subject="Szene Eule Scheunenhof"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-e-1376.webp" alt="A snowy barn at sunset with a barn owl sitting in the hatch" data-source="client" data-subject="Szene Eule 13" srcset="../../img/folge-eule-e-360.webp 360w, ../../img/folge-eule-e-480.webp 480w, ../../img/folge-eule-e-700.webp 700w, ../../img/folge-eule-e-1376.webp 1376w, ../../img/folge-eule-e-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="774" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Warm and out of the draught</span></summary><p>British barn owls seek out warm, draught-free roosts in winter, such as a gap in a stack of straw bales or a sheltered spot inside a building. That helps them save energy.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q13" aria-label="Source 13">13</a><span class="sep">, </span><a href="#q18" aria-label="Source 18">18</a></p></details>
@@ -461,7 +462,7 @@
     <div class="wrap">
       <div class="section-head"><h2 id="t-rufe-h">How the barn owl calls and where it breeds</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">Anyone who thinks owls go “hoo-hoo” is wrong about the barn owl. It screeches and hisses; in the courtship season the male gives a shrill, loud “shreee”. If you regularly hear hooting at night, it is probably a tawny owl.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-f-1344.jpg" srcset="../../img/folge-eule-f-700.jpg 700w, ../../img/folge-eule-f-1344.jpg 1344w" sizes="(max-width: 1023px) 220vw, 1296px" alt="A barn owl sits on a wooden beam in the barn, hatch and straw bales behind it" loading="lazy" data-source="client" data-subject="Szene Eule Balken"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-f-1344.webp" alt="A barn owl sits on a beam in the barn and looks ahead" data-source="client" data-subject="Szene Eule 03" style="object-position: 20% 50%" srcset="../../img/folge-eule-f-360.webp 360w, ../../img/folge-eule-f-480.webp 480w, ../../img/folge-eule-f-700.webp 700w, ../../img/folge-eule-f-1344.webp 1344w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1344" height="756" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Barn and church tower</span></summary><p>For breeding the barn owl uses old barns, church towers and other farm buildings, as well as tree cavities and sometimes holes in rock faces or straw stacks. It also takes to special nest boxes.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q13" aria-label="Source 13">13</a></p></details>
@@ -474,11 +475,11 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-aussehen" aria-labelledby="t-aussehen-h" style="--h:2;--hm:2;--fz:1.04;--sp:3.2;--fp:55.8px;--ar:1184 / 717;--arp:1.03 / 1">
+  <section class="section grow theme theme--wide" id="t-aussehen" aria-labelledby="t-aussehen-h" style="--h:2;--hm:2;--fz:1.04;--sp:3.2;--fp:63.7px;--ar:1184 / 717;--arp:1.00 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-aussehen-h">What a barn owl looks like</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">The barn owl has a pale, heart-shaped facial disc with dark eyes. Its upperparts are yellowish to buff with fine grey mottling, the underside pale, in many birds almost pure white. Each bird is coloured a little differently.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Source 3">3</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-g-1344.jpg" srcset="../../img/folge-eule-g-700.jpg 700w, ../../img/folge-eule-g-1344.jpg 1344w" sizes="(max-width: 1023px) 220vw, 1296px" alt="Close-up of the white heart-shaped face and dark eyes of a barn owl" loading="lazy" data-source="client" data-subject="Szene Eule Porträt"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-eule-g-1344.webp" alt="A barn owl with a golden-brown back and pale belly on a wooden beam" data-source="client" data-subject="Szene Eule 04" srcset="../../img/folge-eule-g-360.webp 360w, ../../img/folge-eule-g-480.webp 480w, ../../img/folge-eule-g-700.webp 700w, ../../img/folge-eule-g-1344.webp 1344w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1344" height="756" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Size</span></summary><p>A barn owl is about 33–35 cm long. With its wings spread it measures 85–93 cm from tip to tip. That is a little less than a metre.</p><p class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a></p></details>
@@ -491,7 +492,7 @@
     </div>
   </section>
 
-  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:5px">
+  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:0px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head">
@@ -507,8 +508,10 @@
         <details><summary>Where is the barn owl during the day?</summary><p>It rests in a hiding place: a quiet corner of an old building, a barn, a tree hole or a dense broadleaved tree. It becomes active mainly at dusk and at night.</p><p class="faq__fuss"><a class="mehr" href="#t-winter">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q13" aria-label="Source 13">13</a><span class="sep">, </span><a href="#q15" aria-label="Source 15">15</a></span></p></details>
         <details><summary>Does the barn owl fly south for the winter?</summary><p>No, it does not migrate. Barn owls mostly stay near their breeding area in winter as well.</p><p class="faq__fuss"><a class="mehr" href="#t-winter">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a></span></p></details>
         <details><summary>How big and how heavy is a barn owl?</summary><p>It is about 33–35 cm long and weighs roughly 300–350 g. The wings span 85–93 cm.</p><p class="faq__fuss"><a class="mehr" href="#t-aussehen">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q11" aria-label="Source 11">11</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a></span></p></details>
+        <details><summary>How long do barn owls live?</summary><p>Mostly just a few years. The oldest ringed bird found again in Britain was 15 years and 3 months old.</p><p class="faq__fuss"><a class="mehr" href="#t-winter">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a></span></p></details>
+        <details><summary>Where do barn owls nest?</summary><p>Often in old barns and church towers, and also in tree holes and nest boxes. It does not build a nest of its own.</p><p class="faq__fuss"><a class="mehr" href="#t-rufe">Read more</a><span class="fact__src"><span class="fl">Sources:</span> <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q4" aria-label="Source 4">4</a><span class="sep">, </span><a href="#q8" aria-label="Source 8">8</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q13" aria-label="Source 13">13</a><span class="sep">, </span><a href="#q14" aria-label="Source 14">14</a></span></p></details>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-eule-faq-1344.jpg" srcset="../../img/folge-eule-faq-700.jpg 700w, ../../img/folge-eule-faq-1344.jpg 1344w" sizes="(max-width: 1023px) 100vw, 640px" alt="A barn owl looks out of an open hatch in the wooden wall of a snowy barn" loading="lazy" data-source="client" data-subject="Szene Eule Luke"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-eule-j-1376.webp" alt="A barn owl sits in the opening of a snowy barn gable" data-source="client" data-subject="Szene Eule 12" srcset="../../img/folge-eule-j-360.webp 360w, ../../img/folge-eule-j-480.webp 480w, ../../img/folge-eule-j-700.webp 700w, ../../img/folge-eule-j-1376.webp 1376w, ../../img/folge-eule-j-1920.webp 1920w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="774" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -516,7 +519,7 @@
     <div class="wrap">
       <div class="section-head"><h2 id="quellen-h">Sources for the barn owl facts</h2></div>
       <p class="t-lead">The numbers next to the statements lead to the sources in this list. Level A is specialist literature, level B is specialist institutions and conservation groups, level C is reference media that only add to the others. Where the sources support a statement only in part or differ from one another, we write “about”, “usually” or “up to”.</p>
-      <figure class="frame strip m-zoom" style="--arq:1296 / 758"><img class="frame__img" src="../../img/folge-eule-q-1344.jpg" srcset="../../img/folge-eule-q-700.jpg 700w, ../../img/folge-eule-q-1344.jpg 1344w" sizes="(max-width: 1023px) 100vw, 1296px" alt="A barn owl rests on a wooden beam in the barn in warm morning light" loading="lazy" data-source="client" data-subject="Szene Eule Ruhe"></figure>
+      <figure class="frame strip m-zoom" style="--arq:1296 / 758"><img class="frame__img" src="../../img/folge-eule-q-1344.webp" alt="A barn owl sits on a beam in the barn, warm morning light falling through the hatch" data-source="client" data-subject="Szene Eule 38" srcset="../../img/folge-eule-q-360.webp 360w, ../../img/folge-eule-q-480.webp 480w, ../../img/folge-eule-q-700.webp 700w, ../../img/folge-eule-q-1344.webp 1344w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1344" height="756" loading="lazy" decoding="async"></figure>
       <details class="fold" open><summary>Show all 18 sources</summary>
       <ol class="quellenliste grid qs" style="--qg:20px">
         <li class="span-6" id="q1"><b class="nr">1.</b> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5206597" rel="noopener">Wagner, Weger, Klaas, Schröder (2017): Features of owl wings that promote silent flight. Interface Focus</a> (Level A)</li>
@@ -549,12 +552,12 @@
       </div>
       <div class="grid">
         <article class="card card--row card--open card--link span-6">
-          <h3><a href="../bat/">Bat: How Does It Find Its Way?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-fledermaus-1200.jpg" srcset="../../img/tier-fledermaus-600.jpg 600w, ../../img/tier-fledermaus-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="A bat with brown fur and folded wings" loading="lazy" data-source="client" data-subject="Figur fledermaus"></div>
+          <h3><a href="../lion/">Lion: Why Does It Have a Mane?</a></h3>
+          <div class="panel"><img class="frame__img" src="../../img/tier-loewe-1200.webp" alt="A lion with a thick reddish-brown mane" data-source="client" data-subject="Figur loewe" srcset="../../img/tier-loewe-360.webp 360w, ../../img/tier-loewe-480.webp 480w, ../../img/tier-loewe-700.webp 700w, ../../img/tier-loewe-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="675" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../penguin/">Emperor Penguin: Why Does It Waddle?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-pinguin-1200.jpg" srcset="../../img/tier-pinguin-600.jpg 600w, ../../img/tier-pinguin-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="An emperor penguin with a black head and yellow patches on its neck" loading="lazy" data-source="client" data-subject="Figur pinguin"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-pinguin-1200.webp" alt="An emperor penguin with a black head and yellow patches on its neck" data-source="client" data-subject="Figur pinguin" srcset="../../img/tier-pinguin-360.webp 360w, ../../img/tier-pinguin-480.webp 480w, ../../img/tier-pinguin-700.webp 700w, ../../img/tier-pinguin-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
       </div>
     </div>

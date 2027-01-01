@@ -39,6 +39,8 @@
 <link rel="stylesheet" href="../../assets/motion/motion.css">
 <link rel="stylesheet" href="../../assets/layout/layout.css">
 <style>
+  :where(img[width][height]) { height: auto; }
+  @media (min-width: 768px) and (max-width: 1366px) { .nav__link, .nav__logo, footer a, a.rows__value { min-height: 44px; } .nav__link, .nav__logo, footer a, a.rows__value { display: inline-flex; align-items: center; } }
 /* Schrift selbst gehostet (kein Aufruf bei Google): Figtree für Text und Titel, Lizenz in fonts/LIZENZ.txt */
 @font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url(../../fonts/figtree-latin.woff2) format("woff2"); }
 :root {
@@ -59,7 +61,7 @@
 <link rel="modulepreload" href="../../assets/moments/moments.js">
 <link rel="modulepreload" href="../../assets/moments/lib.js">
 <link rel="modulepreload" href="../../assets/moments/word-highlight/moment.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/en/bee/","url":"https://eintagimlebendertiere.de/en/bee/","name":"Honeybee: How Is Honey Made? Explained Simply","description":"How is honey made? Checked honeybee facts with sources and answers to common questions, for the kids’ episode “A Day in a Honeybee’s Life”.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"A Day in an Animal's Life","url":"https://eintagimlebendertiere.de/en/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-biene-v2-en.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://eintagimlebendertiere.de/en/"},{"@type":"ListItem","position":2,"name":"Episodes","item":"https://eintagimlebendertiere.de/en/#folgen"},{"@type":"ListItem","position":3,"name":"A Day in a Honeybee's Life","item":"https://eintagimlebendertiere.de/en/bee/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is honey made?","acceptedAnswer":{"@type":"Answer","text":"Foragers carry nectar or honeydew to the hive in their honey stomach, where house bees add enzymes. Moving it between cells and fanning make the water evaporate, and only then do the bees seal the cell with wax."}},{"@type":"Question","name":"What do bees need honey for?","acceptedAnswer":{"@type":"Answer","text":"As a store: honey keeps and feeds the colony when there is no nectar and no honeydew."}},{"@type":"Question","name":"How many flowers does a jar of honey take?","acceptedAnswer":{"@type":"Answer","text":"About two million. That is the average for a 500-gram jar of blossom honey, spread over roughly 40,000 outings of the whole colony, not over a single bee."}},{"@type":"Question","name":"How do bees tell each other where food is?","acceptedAnswer":{"@type":"Answer","text":"With a dance on the comb. The direction of the waggle run shows the flight direction relative to the sun, its length the distance. That way more foragers can fly straight to the food source."}},{"@type":"Question","name":"How far do bees fly?","acceptedAnswer":{"@type":"Answer","text":"They mostly forage one to two kilometres from the hive, up to ten kilometres is possible. For fruit blossom it is only about 500 metres. How far exactly depends on the crop, the weather and the size of the colony."}},{"@type":"Question","name":"In what weather do bees fly out?","acceptedAnswer":{"@type":"Answer","text":"Preferably in sunshine and warmth. On sunny days they fly from 8 degrees, otherwise from about 10 degrees."}},{"@type":"Question","name":"How long does a bee live?","acceptedAnswer":{"@type":"Answer","text":"It depends on the season: summer bees live for roughly five to six weeks, winter bees for several months. She only goes out as a forager in the second half of her life."}},{"@type":"Question","name":"Do bees hibernate?","acceptedAnswer":{"@type":"Answer","text":"No, they stay active in winter. The colony lives on its honey stores and makes its own heat in the cluster."}},{"@type":"Question","name":"How many bees live in a colony?","acceptedAnswer":{"@type":"Answer","text":"Many thousands of workers, tens of thousands in summer, plus one queen and, in the summer half of the year, drones. The exact number depends on the season."}},{"@type":"Question","name":"How long does it take from egg to finished bee?","acceptedAnswer":{"@type":"Answer","text":"For a worker it takes 21 days, three weeks. For a queen it is 16 days and for a drone 24 days."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eintagimlebendertiere.de/en/bee/","url":"https://eintagimlebendertiere.de/en/bee/","name":"Honeybee: How Is Honey Made? Explained Simply","description":"How is honey made? Checked honeybee facts with sources and answers to common questions, for the kids’ episode “A Day in a Honeybee’s Life”.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"A Day in an Animal's Life","url":"https://eintagimlebendertiere.de/en/"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://eintagimlebendertiere.de/img/share-biene-v2-en.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://eintagimlebendertiere.de/en/"},{"@type":"ListItem","position":2,"name":"Episodes","item":"https://eintagimlebendertiere.de/en/#folgen"},{"@type":"ListItem","position":3,"name":"A Day in a Honeybee's Life","item":"https://eintagimlebendertiere.de/en/bee/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is honey made?","acceptedAnswer":{"@type":"Answer","text":"Foragers carry nectar or honeydew to the hive in their honey stomach, where house bees add enzymes. Moving it between cells and fanning make the water evaporate, and only then do the bees seal the cell with wax."}},{"@type":"Question","name":"What do bees need honey for?","acceptedAnswer":{"@type":"Answer","text":"As a store: honey keeps and feeds the colony when there is no nectar and no honeydew."}},{"@type":"Question","name":"How many flowers does a jar of honey take?","acceptedAnswer":{"@type":"Answer","text":"About two million. That is the average for a 500-gram jar of blossom honey, spread over roughly 40,000 outings of the whole colony, not over a single bee."}},{"@type":"Question","name":"How do bees tell each other where food is?","acceptedAnswer":{"@type":"Answer","text":"With a dance on the comb. The direction of the waggle run shows the flight direction relative to the sun, its length the distance. That way more foragers can fly straight to the food source."}},{"@type":"Question","name":"How far do bees fly?","acceptedAnswer":{"@type":"Answer","text":"They mostly forage one to two kilometres from the hive, up to ten kilometres is possible. For fruit blossom it is only about 500 metres. How far exactly depends on the crop, the weather and the size of the colony."}},{"@type":"Question","name":"In what weather do bees fly out?","acceptedAnswer":{"@type":"Answer","text":"Preferably in sunshine and warmth. On sunny days they fly from 8 degrees, otherwise from about 10 degrees."}},{"@type":"Question","name":"How long does a bee live?","acceptedAnswer":{"@type":"Answer","text":"It depends on the season: summer bees live for roughly five to six weeks, winter bees for several months. She only goes out as a forager in the second half of her life."}},{"@type":"Question","name":"Do bees hibernate?","acceptedAnswer":{"@type":"Answer","text":"No, they stay active in winter. The colony lives on its honey stores and makes its own heat in the cluster."}},{"@type":"Question","name":"How many bees live in a colony?","acceptedAnswer":{"@type":"Answer","text":"Many thousands of workers, tens of thousands in summer, plus one queen and, in the summer half of the year, drones. The exact number depends on the season."}},{"@type":"Question","name":"How long does it take from egg to finished bee?","acceptedAnswer":{"@type":"Answer","text":"For a worker it takes 21 days, three weeks. For a queen it is 16 days and for a drone 24 days."}},{"@type":"Question","name":"What do bees do in winter?","acceptedAnswer":{"@type":"Answer","text":"The colony huddles into a cluster inside the hive with the queen in the middle. It then lives on its honey stores or on the beekeeper’s sugar water."}},{"@type":"Question","name":"What are the yellow lumps on a bee’s legs?","acceptedAnswer":{"@type":"Answer","text":"They are packets of pollen. A worker bee carries the pollen home in little baskets on her hind legs."}}]}]}</script>
 <style>
   .nav__logo img { display: block; height: 28px; width: auto; }
   @media (max-width: 420px) { .nav__logo img { height: 22px; } }
@@ -144,13 +146,15 @@
   .band--frei > picture.layer img { object-position: var(--ox, 50%) 50%; }
   html body main > section.band--frei.band--rechts:not(#q) > .wrap { display: flex; flex-direction: column; align-items: flex-end; }
   @media (min-width: 1024px) { html body main > section.band--frei.band--unten:not(#q) { align-items: flex-end; } html body main > section.band--frei.band--unten:not(#q) > .wrap { align-self: flex-end; margin-bottom: var(--s-6); } }
+  /* Maulwurf sitzt mittig: Karte links, Bild nach rechts vergroessert, damit sie Kopf und Koerper frei laesst */
+  @media (min-width: 1024px) { .hero__bg img[src*="folge-maulwurf-kopf"] { scale: 1.3; transform-origin: 0% 60%; } }
   .band--frei .band__karte { max-width: min(46%, 640px); padding: var(--s-5) var(--s-6); border-radius: var(--s-3); background: rgba(14,11,7,.8); margin-top: var(--s-7); }
   html body main > section.band--frei:not(#q) .mo-wh__text { font-size: clamp(26px, 3.1vw, 46px); max-width: none; }
   .band--frei .fact__src { margin-top: var(--s-3); }
   @media (min-width: 1024px) { html body main > section.band--frei.band--breit:not(#q) .band__karte { max-width: 74%; margin-top: var(--s-2); } }
   @media (max-width: 1023px) {
     html body main > section.band--frei:not(#q) { display: flex; flex-direction: column; align-items: stretch; background: #17130d; padding-block: 0; }
-    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: 62svh; }
+    html body main > section.band--frei:not(#q) > picture.layer { position: static; display: block; flex: none; height: var(--hh, 62svh); }
     .band--frei > picture.layer img { object-position: var(--oxh, 50%) 50%; }
     html body main > section.band--frei.band--rechts:not(#q) > .wrap { flex-direction: row; align-items: center; }
     html body main > section#antwort.band--frei:not(#q) > .wrap { margin-top: 0; }
@@ -196,9 +200,6 @@
     .tafel--bild .tafel__liste { margin-top: 88px; row-gap: 88px; }
     .tafel--bild .tafel__liste p:not(.fact__src) { font-size: clamp(22px, 2.35vw, 38px); }
   }
-  /* Fuchs: Streifenbild ganz zeigen, auf Schwarz (Nutzer 2026-12-12) */
-  .frame--schwarz { background: #000; }
-  .frame--schwarz .frame__img { object-fit: contain; }
   @media (min-width: 768px) { .tafel > .wrap { padding-top: 56px; } }
   .tafel :is(h2, p) { color: #fff; }
   .tafel__liste { list-style: none; margin: var(--s-5) 0 0; padding: 0; row-gap: var(--s-5); align-content: space-around; counter-reset: tafel; }
@@ -276,7 +277,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="../"><img src="../../img/logo-en.png" alt="A Day in an Animal's Life" width="237" height="28"></a>
+    <a class="nav__logo" href="../"><img src="../../img/logo-en-500.webp" alt="A Day in an Animal's Life" srcset="../../img/logo-en-252.webp 252w, ../../img/logo-en-500.webp 500w" sizes="252px" width="237" height="28"></a>
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="../#eltern">For parents</a></div>
       <div class="nav__item">
@@ -296,11 +297,11 @@
               <a href="../hedgehog/">The hedgehog<span>How Do Spines Protect It?</span></a>
               <a href="../squirrel/">The squirrel<span>How Does It Survive Winter?</span></a>
               <a href="../owl/">The barn owl<span>Why Is It So Quiet?</span></a>
-              <a href="../bat/">The bat<span>How Does It Find Its Way?</span></a>
+              <a href="../lion/">The lion<span>Why Does It Have a Mane?</span></a>
               <a href="../penguin/">The emperor penguin<span>Why Does It Waddle?</span></a>
             </div>
             <a class="menu-card span-3 start-10" href="../#tag">
-              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-800.jpg" loading="lazy" alt="A summer meadow with a big tree" data-source="client" data-subject="Kanal-Landschaft Sommer"></div>
+              <div class="panel"><img class="frame__img" src="../../img/landschaft-sommer-1376.webp" alt="A summer meadow with a big tree" data-source="client" data-subject="Kanal-Landschaft Sommer" srcset="../../img/landschaft-sommer-360.webp 360w, ../../img/landschaft-sommer-480.webp 480w, ../../img/landschaft-sommer-700.webp 700w, ../../img/landschaft-sommer-1376.webp 1376w" sizes="(max-width: 767px) 125vw, 400px" width="1376" height="768" loading="lazy" decoding="async"></div>
               <span class="t-card">A whole day</span>
               <span class="t-small muted">How an episode goes</span>
             </a>
@@ -323,11 +324,11 @@
 
 <main id="top">
   <section class="hero hero--photo" data-enter data-calm="right" aria-labelledby="hero-h">
-    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-biene-kopf-1376.jpg" srcset="../../img/folge-biene-kopf-700.jpg 700w, ../../img/folge-biene-kopf-1376.jpg 1376w" sizes="(max-width: 639px) 1200px, 100vw" alt="A honeybee sits on an apple blossom on a branch, a blossoming orchard behind it" fetchpriority="high" data-source="client" data-subject="Szene Biene Apfelgarten" style="--ly-pos: 50% 50%; --ly-pos-phone: 30% 50%"></picture>
+    <picture class="hero__bg"><img class="frame__img" src="../../img/folge-biene-kopf-1376.webp" alt="A honeybee sits on an apple blossom on a branch, a blossoming orchard behind it" fetchpriority="high" data-source="client" data-subject="Szene Biene 13" style="--ly-pos: 50% 50%; --ly-pos-phone: 50% 50%" srcset="../../img/folge-biene-kopf-360.webp 360w, ../../img/folge-biene-kopf-480.webp 480w, ../../img/folge-biene-kopf-700.webp 700w, ../../img/folge-biene-kopf-1376.webp 1376w" sizes="(max-width: 767px) 120vw, 100vw" width="1376" height="768"></picture>
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Honeybee: How Is Honey Made?</h1>
-        <div class="folge"><div class="folge__bild"><img src="../../img/titel-biene-en-v2.jpg" alt="Cover of the episode “A Day in a Honeybee&#x27;s Life”" width="960" height="540"></div><div class="folge__bald"><strong>Episode coming soon</strong><a class="btn btn--primary" href="https://www.youtube.com/@ADayInAnAnimalsLife?sub_confirmation=1">Subscribe to the channel</a></div></div>
+        <div class="folge"><div class="folge__bild"><img src="../../img/titel-biene-en-v2.jpg" alt="Cover of the episode “A Day in a Honeybee&#x27;s Life”" srcset="../../img/titel-biene-en-v2-480.jpg 480w, ../../img/titel-biene-en-v2.jpg 960w" sizes="(max-width: 767px) 88vw, 480px" width="960" height="540"></div><div class="folge__bald"><strong>Episode coming soon</strong><a class="btn btn--primary" href="https://www.youtube.com/@ADayInAnAnimalsLife?sub_confirmation=1">Subscribe to the channel</a></div></div>
         <p class="hero__lead">The 3-minute episode “A Day in a Honeybee&#x27;s Life”: checked facts with sources.</p>
       </div>
     </div></div>
@@ -346,12 +347,12 @@
           <li><span class="rows__name">How it is checked</span><p>There is a source for every statement. What we cannot back up, we leave out.</p></li>
         </ul>
       </div>
-      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-biene-frage-1376.jpg" srcset="../../img/folge-biene-frage-700.jpg 700w, ../../img/folge-biene-frage-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="A jar of honey on a wooden board, next to a beehive under a tree" loading="lazy" data-source="client" data-subject="Szene Biene Honig"></figure>
+      <figure class="span-6 frame frame--photo m-zoom"><img class="frame__img" src="../../img/folge-biene-frage-1376.webp" alt="A jar of honey on a wooden board, next to a beehive under a tree" data-source="client" data-subject="Szene Biene 31" srcset="../../img/folge-biene-frage-360.webp 360w, ../../img/folge-biene-frage-480.webp 480w, ../../img/folge-biene-frage-700.webp 700w, ../../img/folge-biene-frage-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
   <section class="section statement grow band--frei band--rechts" id="antwort" data-moment="word-highlight" style="--ox:50%;--oxh:30%" aria-label="The answer in one sentence">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-biene-b-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Biene Wabe"></picture>
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-biene-b-1376.webp" alt="" data-source="client" data-subject="Szene Biene 16" srcset="../../img/folge-biene-b-360.webp 360w, ../../img/folge-biene-b-480.webp 480w, ../../img/folge-biene-b-700.webp 700w, ../../img/folge-biene-b-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">Forager bees bring the nectar into the hive, and hive bees turn it into <strong>honey</strong>. It takes a great many bees working together.</p></div>
     </div>
@@ -360,7 +361,7 @@
   <section class="section grow tafel tafel--bild" id="tafel" aria-labelledby="tafel-h" style="--h:2;--hm:2;--ox:50%">
     <div class="wrap">
       <div class="section-head"><h2 id="tafel-h">The most amazing things about the honeybee</h2></div>
-      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-biene-faq-1376.jpg" srcset="../../img/folge-biene-faq-700.jpg 700w, ../../img/folge-biene-faq-1376.jpg 1376w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" alt="Two bees touch each other on the honeycomb, honey gleaming below" loading="lazy" data-source="client" data-subject="Szene Biene Wabe nah"></figure>
+      <figure class="frame tafel__bild m-zoom"><img class="frame__img" src="../../img/folge-biene-faq-1376.webp" alt="Two honeybees face each other on a comb, touching antennae" data-source="client" data-subject="Szene Biene 23" srcset="../../img/folge-biene-faq-360.webp 360w, ../../img/folge-biene-faq-480.webp 480w, ../../img/folge-biene-faq-700.webp 700w, ../../img/folge-biene-faq-1376.webp 1376w" sizes="(max-width: 767px) 215vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <ol class="tafel__liste grid fill">
         <li class="span-4"><p>For one 500-gram jar of honey, the bees of a colony visit about two million flowers.</p><p class="fact__src">Sources: <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Source 3">3</a></p></li>
         <li class="span-4"><p>Bees use a dance to show each other which way the food lies.</p><p class="fact__src">Sources: <a href="#q4" aria-label="Source 4">4</a></p></li>
@@ -372,7 +373,7 @@
     </div>
   </section>
 
-  <section class="section grow theme tint theme--pic" id="t-honig" aria-labelledby="t-honig-h" style="--h:2;--hm:2;--fz:1.21;--sp:3.16;--fp:50.5px;--band:#F4C542;--band-ink:#221A06">
+  <section class="section grow theme tint theme--pic" id="t-honig" aria-labelledby="t-honig-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:52.5px;--band:#F4C542;--band-ink:#221A06">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head"><h2 id="t-honig-h">How honey is made in the hive</h2></div>
@@ -385,11 +386,11 @@
           <details class="fact" open><summary><span>Food store</span></summary><p>Sugar, enzymes and other ingredients make honey keep. That makes it the colony&#x27;s store for times without nectar or honeydew, above all for winter.</p><p class="fact__src">Sources: <a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q9" aria-label="Source 9">9</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-a-1376.jpg" srcset="../../img/folge-biene-a-700.jpg 700w, ../../img/folge-biene-a-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Bees walk at the hive entrance, some with yellow pollen on their legs" loading="lazy" data-source="client" data-subject="Szene Biene Stockeingang"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-a-1376.webp" alt="Honeybees pass on a drop of nectar on the comb" data-source="client" data-subject="Szene Biene 22" srcset="../../img/folge-biene-a-360.webp 360w, ../../img/folge-biene-a-480.webp 480w, ../../img/folge-biene-a-700.webp 700w, ../../img/folge-biene-a-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section grow theme theme--pic" id="t-verstaendigung" aria-labelledby="t-verstaendigung-h" style="--h:2;--hm:2;--fz:1.22;--sp:2.04;--fp:27.6px">
+  <section class="section grow theme theme--pic" id="t-verstaendigung" aria-labelledby="t-verstaendigung-h" style="--h:2;--hm:2;--fz:1.25;--sp:2.28;--fp:29.4px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head"><h2 id="t-verstaendigung-h">The waggle dance: how honeybees point the way to food</h2></div>
@@ -402,19 +403,19 @@
           <details class="fact" open><summary><span>Round dance</span></summary><p>If the food is very close, less than about a hundred metres from the hive, bees dance a round dance instead of a directional one.</p><p class="fact__src">Sources: <a href="#q5" aria-label="Source 5">5</a><span class="sep">, </span><a href="#q17" aria-label="Source 17">17</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-c-1376.jpg" srcset="../../img/folge-biene-c-700.jpg 700w, ../../img/folge-biene-c-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="A bee in a colourful flower meadow under a big tree" loading="lazy" data-source="client" data-subject="Szene Biene Wiese"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-c-1376.webp" alt="A highlighted honeybee dances on the comb with other bees around her" data-source="client" data-subject="Szene Biene 19" srcset="../../img/folge-biene-c-360.webp 360w, ../../img/folge-biene-c-480.webp 480w, ../../img/folge-biene-c-700.webp 700w, ../../img/folge-biene-c-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section statement grow band band--frei band--links" id="kern-1" data-moment="word-highlight" style="--bz:8.0;--ox:50%;--oxh:72%" aria-label="For a 500-gram jar of honey, the bees of a colony visit about two million flowers on average.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-biene-i-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Biene Stock Wiese"></picture>
+  <section class="section statement grow band band--frei band--links" id="kern-1" data-moment="word-highlight" style="--bz:3.5;--ox:50%;--oxh:71%" aria-label="For a 500-gram jar of honey, the bees of a colony visit about two million flowers on average.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-biene-i-1376.webp" alt="" data-source="client" data-subject="Szene Biene 15" srcset="../../img/folge-biene-i-360.webp 360w, ../../img/folge-biene-i-480.webp 480w, ../../img/folge-biene-i-700.webp 700w, ../../img/folge-biene-i-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
     <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">For a 500-gram jar of honey, the bees of a colony visit about two million flowers on average.</p>
       <p class="fact__src">Sources: <a href="#q1" aria-label="Source 1">1</a><span class="sep">, </span><a href="#q2" aria-label="Source 2">2</a><span class="sep">, </span><a href="#q3" aria-label="Source 3">3</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme theme--pic" id="t-sammeln" aria-labelledby="t-sammeln-h" style="--h:2;--hm:2;--fz:1.2;--sp:3.2;--fp:24.4px">
+  <section class="section grow theme theme--pic" id="t-sammeln" aria-labelledby="t-sammeln-h" style="--h:2;--hm:2;--fz:1.2;--sp:3.2;--fp:26.2px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head"><h2 id="t-sammeln-h">How far honeybees fly and which flowers they visit</h2></div>
@@ -427,15 +428,15 @@
           <details class="fact" open><summary><span>Flying weather</span></summary><p>Bees start flying from about 10 degrees Celsius, and best from about 20 degrees. Sunshine draws them out, dull weather slows them, and strong wind and rain keep them in the hive.</p><p class="fact__src">Sources: <a href="#q22" aria-label="Source 22">22</a><span class="sep">, </span><a href="#q26" aria-label="Source 26">26</a></p></details>
         </div>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-d-1376.jpg" srcset="../../img/folge-biene-d-700.jpg 700w, ../../img/folge-biene-d-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Bees crawl on a honeycomb" loading="lazy" data-source="client" data-subject="Szene Biene Honigwabe"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-d-1376.webp" alt="A honeybee flies over a colourful flower meadow" data-source="client" data-subject="Szene Biene 09" srcset="../../img/folge-biene-d-360.webp 360w, ../../img/folge-biene-d-480.webp 480w, ../../img/folge-biene-d-700.webp 700w, ../../img/folge-biene-d-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-lebenslauf" aria-labelledby="t-lebenslauf-h" style="--h:2;--hm:2;--fz:1.21;--sp:3.2;--fp:54.7px;--ar:1184 / 628">
+  <section class="section grow theme theme--wide" id="t-lebenslauf" aria-labelledby="t-lebenslauf-h" style="--h:2;--hm:2;--fz:1.21;--sp:3.2;--fp:53.2px;--ar:1184 / 628;--arp:1.53 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-lebenslauf-h">From egg to forager: a worker bee&#x27;s life</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">It takes 21 days from egg to finished worker. She first works inside the hive and only flies out as a forager in the second half of her life. So foraging is a job, and foragers are not a separate kind of bee.</p><p class="fact__src">Sources: <a href="#q7" aria-label="Source 7">7</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a><span class="sep">, </span><a href="#q17" aria-label="Source 17">17</a><span class="sep">, </span><a href="#q18" aria-label="Source 18">18</a><span class="sep">, </span><a href="#q27" aria-label="Source 27">27</a></p></div><div class="span-6"><aside class="staunen"><span class="staunen__k">Amazing</span><p>Bees sleep too: the older workers, the foragers, sleep more and more deeply at night than by day.</p><p class="fact__src">Sources: <a href="#q8" aria-label="Source 8">8</a></p></aside></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-e-1376.jpg" srcset="../../img/folge-biene-e-700.jpg 700w, ../../img/folge-biene-e-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="A honeybee with yellow pollen on its legs sits on a large apple blossom" loading="lazy" data-source="client" data-subject="Szene Biene Blüte nah"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-e-1376.webp" alt="A worker bee sits at the cells of a comb" data-source="client" data-subject="Szene Biene 27" srcset="../../img/folge-biene-e-360.webp 360w, ../../img/folge-biene-e-480.webp 480w, ../../img/folge-biene-e-700.webp 700w, ../../img/folge-biene-e-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Indoor jobs first</span></summary><p>First the young worker cleans cells, then as a nurse bee she feeds the larvae and the queen. Later she builds comb, moves food around, guards the entrance and takes in nectar.</p><p class="fact__src">Sources: <a href="#q16" aria-label="Source 16">16</a><span class="sep">, </span><a href="#q17" aria-label="Source 17">17</a><span class="sep">, </span><a href="#q18" aria-label="Source 18">18</a></p></details>
@@ -448,19 +449,19 @@
     </div>
   </section>
 
-  <section class="section statement grow band" id="kern-2" style="--bz:6.5" aria-label="In the winter cluster, the bees make heat with their muscles and take turns at the edge. The outside of the cluster is about 13 degrees Celsius.">
-    <picture class="layer" aria-hidden="true"><img src="../../img/folge-biene-q-1376.jpg" alt="" loading="lazy" data-source="client" data-subject="Szene Biene Wabe warm"></picture>
-    <div class="wrap">
+  <section class="section statement grow band band--frei band--links" id="kern-2" style="--bz:3.5;--ox:0%;--oxh:33%" aria-label="In the winter cluster, the bees make heat with their muscles and take turns at the edge. The outside of the cluster is about 13 degrees Celsius.">
+    <picture class="layer" aria-hidden="true"><img src="../../img/folge-biene-q-1376.webp" alt="" data-source="client" data-subject="Szene Biene 28" srcset="../../img/folge-biene-q-360.webp 360w, ../../img/folge-biene-q-480.webp 480w, ../../img/folge-biene-q-700.webp 700w, ../../img/folge-biene-q-1376.webp 1376w" sizes="(max-width: 767px) 240vw, (max-width: 1440px) 1376px, 100vw" width="1376" height="768" loading="lazy" decoding="async"></picture>
+    <div class="wrap"><div class="band__karte">
       <p class="mo-wh__text" role="group">In the winter cluster, the bees make heat with their muscles and take turns at the edge. The outside of the cluster is about 13 degrees Celsius.</p>
-      <p class="fact__src">Sources: <a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q10" aria-label="Source 10">10</a></p>
+      <p class="fact__src">Sources: <a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q10" aria-label="Source 10">10</a></p></div>
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-volk" aria-labelledby="t-volk-h" style="--h:2;--hm:2;--fz:1.25;--sp:2.99;--fp:54.4px;--ar:16 / 7">
+  <section class="section grow theme theme--wide" id="t-volk" aria-labelledby="t-volk-h" style="--h:2;--hm:2;--fz:1.25;--sp:3.2;--fp:53.4px;--ar:1184 / 566;--arp:1.53 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-volk-h">How a honeybee colony lives</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">A bee colony consists of many thousands of workers, tens of thousands in summer, plus one queen and, in the summer half of the year, drones, the males. In the wild it lives in a sheltered hollow, such as a hollow tree, where the combs hang straight down.</p><p class="fact__src">Sources: <a href="#q7" aria-label="Source 7">7</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a><span class="sep">, </span><a href="#q17" aria-label="Source 17">17</a><span class="sep">, </span><a href="#q25" aria-label="Source 25">25</a><span class="sep">, </span><a href="#q28" aria-label="Source 28">28</a><span class="sep">, </span><a href="#q29" aria-label="Source 29">29</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-f-1376.jpg" srcset="../../img/folge-biene-f-700.jpg 700w, ../../img/folge-biene-f-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="A bee sits on a honeycomb, surrounded by other bees" loading="lazy" data-source="client" data-subject="Szene Biene Wabe Nahaufnahme"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-f-1376.webp" alt="Many honeybees at the entrance of their hive" data-source="client" data-subject="Szene Biene 05" srcset="../../img/folge-biene-f-360.webp 360w, ../../img/folge-biene-f-480.webp 480w, ../../img/folge-biene-f-700.webp 700w, ../../img/folge-biene-f-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>The home</span></summary><p>In Germany most colonies now live in hives kept by beekeepers; in 2022 there were 996,000 of them. A swarm looks for a sheltered cavity, sometimes even a roller-shutter box.</p><p class="fact__src">Sources: <a href="#q19" aria-label="Source 19">19</a><span class="sep">, </span><a href="#q23" aria-label="Source 23">23</a><span class="sep">, </span><a href="#q28" aria-label="Source 28">28</a><span class="sep">, </span><a href="#q29" aria-label="Source 29">29</a></p></details>
@@ -474,11 +475,11 @@
     </div>
   </section>
 
-  <section class="section grow theme theme--wide" id="t-koerper" aria-labelledby="t-koerper-h" style="--h:2;--hm:2;--fz:1.25;--sp:1.75;--fp:60.4px;--ar:16 / 7">
+  <section class="section grow theme theme--wide" id="t-koerper" aria-labelledby="t-koerper-h" style="--h:2;--hm:2;--fz:1.25;--sp:1.75;--fp:54.6px;--ar:16 / 7;--arp:1.28 / 1">
     <div class="wrap">
       <div class="section-head"><h2 id="t-koerper-h">What a honeybee looks like</h2></div>
       <div class="grid"><div class="span-6"><p class="einstieg">The honeybee (Apis mellifera) is an insect. Its body is divided into head, thorax and abdomen, joined by a narrow &#x27;wasp waist&#x27;. Six legs and four membranous wings sit on the thorax.</p><p class="fact__src">Sources: <a href="#q7" aria-label="Source 7">7</a><span class="sep">, </span><a href="#q17" aria-label="Source 17">17</a><span class="sep">, </span><a href="#q23" aria-label="Source 23">23</a><span class="sep">, </span><a href="#q24" aria-label="Source 24">24</a><span class="sep">, </span><a href="#q27" aria-label="Source 27">27</a><span class="sep">, </span><a href="#q29" aria-label="Source 29">29</a></p></div><div class="span-6"></div></div>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-g-1376.jpg" srcset="../../img/folge-biene-g-700.jpg 700w, ../../img/folge-biene-g-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Many bees walk in the half-light at the hive entrance" loading="lazy" data-source="client" data-subject="Szene Biene Eingang dunkel"></figure>
+      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-g-1376.webp" alt="Close-up of a honeybee with wings, legs and a striped abdomen on an apple blossom" data-source="client" data-subject="Szene Biene 11" srcset="../../img/folge-biene-g-360.webp 360w, ../../img/folge-biene-g-480.webp 480w, ../../img/folge-biene-g-700.webp 700w, ../../img/folge-biene-g-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <div class="grid facts">
         <div class="span-6">
           <details class="fact" open><summary><span>Eyes</span></summary><p>On the head are two large compound eyes made of several thousand single eyes, and on the forehead three small simple eyes that measure brightness. Drones have much bigger eyes than workers.</p><p class="fact__src">Sources: <a href="#q20" aria-label="Source 20">20</a><span class="sep">, </span><a href="#q24" aria-label="Source 24">24</a><span class="sep">, </span><a href="#q27" aria-label="Source 27">27</a></p></details>
@@ -492,7 +493,7 @@
     </div>
   </section>
 
-  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:7px">
+  <section class="section grow" id="faq" aria-labelledby="faq-h" style="--h:2;--hm:2;--fx:0px">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
         <div class="section-head">
@@ -508,8 +509,10 @@
         <details><summary>Do bees hibernate?</summary><p>No, they stay active in winter. The colony lives on its honey stores and makes its own heat in the cluster.</p><p class="faq__fuss"><a class="mehr" href="#t-volk">Read more</a><span class="fact__src">Sources: <a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q9" aria-label="Source 9">9</a><span class="sep">, </span><a href="#q10" aria-label="Source 10">10</a></span></p></details>
         <details><summary>How many bees live in a colony?</summary><p>Many thousands of workers, tens of thousands in summer, plus one queen and, in the summer half of the year, drones. The exact number depends on the season.</p><p class="faq__fuss"><a class="mehr" href="#t-volk">Read more</a><span class="fact__src">Sources: <a href="#q7" aria-label="Source 7">7</a><span class="sep">, </span><a href="#q12" aria-label="Source 12">12</a><span class="sep">, </span><a href="#q16" aria-label="Source 16">16</a><span class="sep">, </span><a href="#q17" aria-label="Source 17">17</a><span class="sep">, </span><a href="#q25" aria-label="Source 25">25</a><span class="sep">, </span><a href="#q28" aria-label="Source 28">28</a></span></p></details>
         <details><summary>How long does it take from egg to finished bee?</summary><p>For a worker it takes 21 days, three weeks. For a queen it is 16 days and for a drone 24 days.</p><p class="faq__fuss"><a class="mehr" href="#t-lebenslauf">Read more</a><span class="fact__src">Sources: <a href="#q7" aria-label="Source 7">7</a><span class="sep">, </span><a href="#q17" aria-label="Source 17">17</a><span class="sep">, </span><a href="#q27" aria-label="Source 27">27</a></span></p></details>
+        <details><summary>What do bees do in winter?</summary><p>The colony huddles into a cluster inside the hive with the queen in the middle. It then lives on its honey stores or on the beekeeper’s sugar water.</p><p class="faq__fuss"><a class="mehr" href="#t-volk">Read more</a><span class="fact__src">Sources: <a href="#q6" aria-label="Source 6">6</a><span class="sep">, </span><a href="#q9" aria-label="Source 9">9</a><span class="sep">, </span><a href="#q10" aria-label="Source 10">10</a><span class="sep">, </span><a href="#q26" aria-label="Source 26">26</a></span></p></details>
+        <details><summary>What are the yellow lumps on a bee’s legs?</summary><p>They are packets of pollen. A worker bee carries the pollen home in little baskets on her hind legs.</p><p class="faq__fuss"><a class="mehr" href="#t-sammeln">Read more</a><span class="fact__src">Sources: <a href="#q16" aria-label="Source 16">16</a><span class="sep">, </span><a href="#q23" aria-label="Source 23">23</a><span class="sep">, </span><a href="#q24" aria-label="Source 24">24</a><span class="sep">, </span><a href="#q25" aria-label="Source 25">25</a></span></p></details>
       </div>
-      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-a-1376.jpg" srcset="../../img/folge-biene-a-700.jpg 700w, ../../img/folge-biene-a-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 640px" alt="Bees walk at the hive entrance, some with yellow pollen on their legs" loading="lazy" data-source="client" data-subject="Szene Biene Stockeingang"></figure>
+      <figure class="span-6 frame m-zoom"><img class="frame__img" src="../../img/folge-biene-j-1376.webp" alt="A honeybee flies past a poppy and a dandelion against the sun" data-source="client" data-subject="Szene Biene 08" srcset="../../img/folge-biene-j-360.webp 360w, ../../img/folge-biene-j-480.webp 480w, ../../img/folge-biene-j-700.webp 700w, ../../img/folge-biene-j-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 640px" width="1376" height="768" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -517,9 +520,9 @@
     <div class="wrap">
       <div class="section-head"><h2 id="quellen-h">Sources for the honeybee facts</h2></div>
       <p class="t-lead">The numbers next to the statements lead to the sources in this list. Level A is specialist literature, level B is specialist institutions and conservation groups, level C is reference media that only add to the others. Where the sources support a statement only in part or differ from one another, we write “about”, “usually” or “up to”.</p>
-      <figure class="frame strip m-zoom"><img class="frame__img" src="../../img/folge-biene-h-1376.jpg" srcset="../../img/folge-biene-h-700.jpg 700w, ../../img/folge-biene-h-1376.jpg 1376w" sizes="(max-width: 1023px) 100vw, 1296px" alt="Bees at the wooden entrance of a hive" loading="lazy" data-source="client" data-subject="Szene Biene Holzeingang"></figure>
+      <figure class="frame strip m-zoom" style="--arq:1296 / 359"><img class="frame__img" src="../../img/folge-biene-h-1376.webp" alt="Honeybees walk and fly at the entrance of an old hive" data-source="client" data-subject="Szene Biene 02" srcset="../../img/folge-biene-h-360.webp 360w, ../../img/folge-biene-h-480.webp 480w, ../../img/folge-biene-h-700.webp 700w, ../../img/folge-biene-h-1376.webp 1376w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 1296px" width="1376" height="768" loading="lazy" decoding="async"></figure>
       <details class="fold" open><summary>Show all 29 sources</summary>
-      <ol class="quellenliste grid qs">
+      <ol class="quellenliste grid qs" style="--qg:6px">
         <li class="span-6" id="q1"><b class="nr">1.</b> <a href="https://www.landwirtschaft.de/landwirtschaftliche-produkte/wie-werden-unsere-lebensmittel-erzeugt/tierische-produkte/honig" rel="noopener">Honig (Erzeugung)</a>, BZL – Bundesanstalt für Landwirtschaft und Ernährung, landwirtschaft.de (Level B)</li>
         <li class="span-6" id="q2"><b class="nr">2.</b> <a href="https://www.landwirtschaft.de/einkauf/lebensmittel/tierische-lebensmittel/honig" rel="noopener">Honig (Verbraucherseite)</a>, BZL – Bundesanstalt für Landwirtschaft und Ernährung, landwirtschaft.de (Level B)</li>
         <li class="span-6" id="q3"><b class="nr">3.</b> <a href="https://deutscherimkerbund.de/honig/" rel="noopener">Honig (Abschnitt Honiggewinnung)</a>, Deutscher Imkerbund e. V. (Level B)</li>
@@ -562,11 +565,11 @@
       <div class="grid">
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../mole/">Mole: How does it live underground?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-maulwurf-1200.jpg" srcset="../../img/tier-maulwurf-600.jpg 600w, ../../img/tier-maulwurf-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="A mole with black fur and pink digging hands" loading="lazy" data-source="client" data-subject="Figur maulwurf"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-maulwurf-1200.webp" alt="A mole with black fur and pink digging hands" data-source="client" data-subject="Figur maulwurf" srcset="../../img/tier-maulwurf-360.webp 360w, ../../img/tier-maulwurf-480.webp 480w, ../../img/tier-maulwurf-700.webp 700w, ../../img/tier-maulwurf-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
         <article class="card card--row card--open card--link span-6">
           <h3><a href="../fox/">Fox: How does it find food?</a></h3>
-          <div class="panel"><img class="frame__img" src="../../img/tier-fuchs-1200.jpg" srcset="../../img/tier-fuchs-600.jpg 600w, ../../img/tier-fuchs-1200.jpg 1200w" sizes="(max-width: 1023px) 100vw, 620px" alt="A fox with russet fur and big ears" loading="lazy" data-source="client" data-subject="Figur fuchs"></div>
+          <div class="panel"><img class="frame__img" src="../../img/tier-fuchs-1200.webp" alt="A fox with russet fur and big ears" data-source="client" data-subject="Figur fuchs" srcset="../../img/tier-fuchs-360.webp 360w, ../../img/tier-fuchs-480.webp 480w, ../../img/tier-fuchs-700.webp 700w, ../../img/tier-fuchs-1200.webp 1200w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 52vw, 750px" width="1200" height="670" loading="lazy" decoding="async"></div>
         </article>
       </div>
     </div>
