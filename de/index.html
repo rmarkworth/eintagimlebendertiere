@@ -151,7 +151,7 @@
   #trailer > .wrap { display: flex; flex-direction: column; justify-content: center; gap: var(--s-4); }
   #trailer .trailer__kopf { align-items: end; row-gap: var(--s-3); }
   #trailer :is(.section-head, p) { margin: 0; }
-  #trailer .video { position: relative; width: 100%; aspect-ratio: 16 / 9; flex: 0 0 auto; border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 8px 28px rgb(0 0 0 / .22); }
+  #trailer .video { position: relative; width: 100%; aspect-ratio: 16 / 9; flex: 0 0 auto; align-self: center; max-width: max(560px, calc((100svh - 260px) * 16 / 9)); border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 8px 28px rgb(0 0 0 / .22); }
   #trailer .video :is(img, iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
   #trailer .video__go { position: absolute; inset: 0; z-index: 1; display: flex; align-items: flex-end; justify-content: flex-start; padding: 12px; background: none; border: 0; cursor: pointer; font: inherit; }
   #trailer .video__go span { background: rgb(0 0 0 / .84); color: #fff; border-radius: 999px; padding: 10px 20px; font-weight: 700; font-size: 17px; line-height: 1.4; }
@@ -161,7 +161,7 @@
   #trailer .trailer__hinweis { font-size: var(--t-small); color: var(--ink); }
   #trailer p > a.link { display: inline-block; padding-block: 10px; }
   #trailer .trailer__hinweis a { display: inline-block; padding-block: 12px; margin-block: -12px; color: inherit; text-decoration: underline; text-underline-offset: 3px; background: none; }
-  @media (min-width: 768px) { main > #trailer { height: auto; min-height: 100vh; min-height: 100svh; padding-block: var(--s-5); } main > #trailer > .wrap { height: auto; min-height: 0; padding-block: 0; max-width: max(560px, calc((100svh - 300px) * 16 / 9)); } }
+  @media (min-width: 768px) { main > #trailer { height: auto; min-height: 100vh; min-height: 100svh; padding-block: var(--s-5); } main > #trailer > .wrap { height: auto; min-height: 0; padding-block: 0; } }
   @media (max-width: 767px) { #trailer .trailer__kopf > * { grid-column: 1 / -1; } }
   .folge { width: 100%; max-width: 54svh; }
   .folge__bild { display: block; position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; box-shadow: 0 8px 28px rgb(0 0 0 / .28); }
