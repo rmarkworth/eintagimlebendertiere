@@ -147,6 +147,22 @@
     #tag { min-height: calc(2 * 100vh); min-height: calc(2 * 100lvh); }
   }
   #tag .mo-pc__step p a { display: inline-block; margin-top: var(--s-2); }
+  /* Trailer: Kopfzeile, darunter das Standbild ueber die volle Breite; Abspielknopf unten links, damit er kein Gesicht verdeckt */
+  #trailer > .wrap { display: flex; flex-direction: column; justify-content: center; gap: var(--s-4); }
+  #trailer .trailer__kopf { align-items: end; row-gap: var(--s-3); }
+  #trailer :is(.section-head, p) { margin: 0; }
+  #trailer .video { position: relative; width: 100%; aspect-ratio: 16 / 9; flex: 0 0 auto; border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 8px 28px rgb(0 0 0 / .22); }
+  #trailer .video :is(img, iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+  #trailer .video__go { position: absolute; inset: 0; z-index: 1; display: flex; align-items: flex-end; justify-content: flex-start; padding: 12px; background: none; border: 0; cursor: pointer; font: inherit; }
+  #trailer .video__go span { background: rgb(0 0 0 / .84); color: #fff; border-radius: 999px; padding: 10px 20px; font-weight: 700; font-size: 17px; line-height: 1.4; }
+  #trailer .video__go:hover span { background: #000; }
+  #trailer .video__go:focus-visible { outline: 3px solid #fff; outline-offset: -6px; }
+  #trailer .trailer__fuss { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s-2) var(--s-4); }
+  #trailer .trailer__hinweis { font-size: var(--t-small); color: var(--ink); }
+  #trailer p > a.link { display: inline-block; padding-block: 10px; }
+  #trailer .trailer__hinweis a { display: inline-block; padding-block: 12px; margin-block: -12px; color: inherit; text-decoration: underline; text-underline-offset: 3px; background: none; }
+  @media (min-width: 768px) { main > #trailer { height: auto; min-height: 100vh; min-height: 100svh; padding-block: var(--s-5); } main > #trailer > .wrap { height: auto; min-height: 0; padding-block: 0; max-width: max(560px, calc((100svh - 300px) * 16 / 9)); } }
+  @media (max-width: 767px) { #trailer .trailer__kopf > * { grid-column: 1 / -1; } }
   .folge { width: 100%; max-width: 54svh; }
   .folge__bild { display: block; position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; box-shadow: 0 8px 28px rgb(0 0 0 / .28); }
   .folge__bild img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -171,7 +187,7 @@
   @media (min-width: 1024px) and (max-width: 1279px) { body .hero.hero--photo h1 { font-size: 36px; max-width: none; } }
 /* /inhalt-v2 */
 </style>
-<script type="application/ld+json" id="ld-kanal">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://eintagimlebendertiere.de/#kanal", "name": "A Day in an Animal's Life", "url": "https://eintagimlebendertiere.de/en/", "logo": {"@type": "ImageObject", "url": "https://eintagimlebendertiere.de/img/icon-512.png", "width": 512, "height": 512}, "founder": {"@type": "Person", "name": "Ronald Markworth", "url": "https://roncartoons.de/"}, "sameAs": ["https://www.youtube.com/@EinTagImLebenDerTiere", "https://www.youtube.com/@ADayInAnAnimalsLife"]}, {"@type": "WebSite", "name": "Animal Videos for Kids: A Day in an Animal's Life", "url": "https://eintagimlebendertiere.de/en/", "inLanguage": "en", "publisher": {"@id": "https://eintagimlebendertiere.de/#kanal"}}]}</script>
+<script type="application/ld+json" id="ld-kanal">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://eintagimlebendertiere.de/#kanal", "name": "A Day in an Animal's Life", "url": "https://eintagimlebendertiere.de/en/", "logo": {"@type": "ImageObject", "url": "https://eintagimlebendertiere.de/img/icon-512.png", "width": 512, "height": 512}, "founder": {"@type": "Person", "name": "Ronald Markworth", "url": "https://roncartoons.de/"}, "sameAs": ["https://www.youtube.com/@EinTagImLebenDerTiere", "https://www.youtube.com/@ADayInAnAnimalsLife"]}, {"@type": "WebSite", "name": "Animal Videos for Kids: A Day in an Animal's Life", "url": "https://eintagimlebendertiere.de/en/", "inLanguage": "en", "publisher": {"@id": "https://eintagimlebendertiere.de/#kanal"}}, {"@type": "VideoObject", "name": "A Day in an Animal's Life: Trailer", "description": "One minute of scenes from the episodes, so you can see what the animal videos look like before your child watches one.", "inLanguage": "en", "duration": "PT1M1S", "uploadDate": "2027-01-02T07:00:00+01:00", "thumbnailUrl": "https://eintagimlebendertiere.de/img/trailer-en.jpg", "embedUrl": "https://www.youtube-nocookie.com/embed/W1vt3BIbkXI", "publisher": {"@id": "https://eintagimlebendertiere.de/#kanal"}}]}</script>
 </head>
 <body>
 <!-- type: product (Kanalseite einer Kinder-Tiervideo-Reihe; Bilder = eigene Kanalkunst)
@@ -237,6 +253,28 @@
     </div></div>
   </section>
 
+  <section class="section" id="trailer" aria-labelledby="trailer-h">
+    <div class="wrap">
+      <div class="grid trailer__kopf">
+        <div class="span-6 split-col">
+          <div class="section-head">
+            <h2 id="trailer-h">The animal video trailer</h2>
+          </div>
+        </div>
+        <div class="span-6 split-col">
+          <p class="t-lead">One minute of scenes from the episodes, so you can see what the animal videos look like before your child watches one.</p>
+        </div>
+      </div>
+      <div class="video" data-id="W1vt3BIbkXI">
+        <img src="../img/trailer-en-1280.webp" alt="A lion roars while a fox, dog, hedgehog, owl, squirrel and penguin look startled. Lettering: Who&#x27;s roaring?" srcset="../img/trailer-en-360.webp 360w, ../img/trailer-en-480.webp 480w, ../img/trailer-en-700.webp 700w, ../img/trailer-en-1280.webp 1280w" sizes="(max-width: 767px) 125vw, 1136px" width="1280" height="720" loading="lazy" decoding="async">
+        <button type="button" class="video__go" data-titel="A Day in an Animal&#x27;s Life: Trailer" aria-label="Play trailer"><span aria-hidden="true">▶ 1:01</span></button>
+      </div>
+      <div class="trailer__fuss">
+        <p class="trailer__hinweis">Clicking the picture makes your browser load the video from YouTube. <a href="../de/datenschutz.html">Privacy (in German)</a></p>
+        <p><a class="link" href="https://www.youtube.com/watch?v=W1vt3BIbkXI">Watch the trailer on YouTube</a></p>
+      </div>
+    </div>
+  </section>
   <section class="section" id="eltern" aria-labelledby="eltern-h">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
@@ -513,5 +551,14 @@ if (kopf && toggle) {
 })();
 </script>
 <!--folge-js--><script>document.querySelectorAll("[data-ab]").forEach(function(e){var t=Date.parse(e.dataset.ab)-Date.now(),g=function(){var v=e.querySelector("template");if(v)e.innerHTML=v.innerHTML;e.removeAttribute("data-ab")};if(t<=0)g();else if(t<2147483647)setTimeout(g,t)})</script><!--/folge-js-->
+<!--trailer-js--><script type="module">
+/* Trailer: erst mit dem Klick wird YouTube geladen */
+document.querySelectorAll('#trailer .video__go').forEach(b => b.addEventListener('click', () => {
+  const v = b.closest('.video'), f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + v.dataset.id + '?autoplay=1&rel=0';
+  f.title = b.dataset.titel; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+  v.replaceChildren(f); f.focus();
+}));
+</script><!--/trailer-js-->
 </body>
 </html>
