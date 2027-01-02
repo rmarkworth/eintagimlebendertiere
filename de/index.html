@@ -186,6 +186,12 @@
   @media (max-width: 639px) { body .hero.hero--photo:has(.trailer-karte) { --photo: 20svh; } body .hero.hero--photo:has(.trailer-karte) h1 { font-size: 34px; } }
   /* niedrige Laptops: die Karte muss ganz zwischen Menue und Bildschirmrand passen */
   @media (min-width: 1024px) and (max-height: 820px) { .hero__text > .trailer-karte { max-width: 38svh; margin-top: var(--s-3); } .hero__text > .hero__lead { margin-top: var(--s-2); font-size: var(--t-body); } .hero__text > .btn-row { margin-top: var(--s-3); } .hero__text > .neueste { margin-top: 0; } }
+  /* Kanalband (02.01.2027): Satz, Abo-Knopf, neueste Folge, anderer Kanal */
+  #kanal .kanal__text { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-4); }
+  #kanal .kanal__text > * { margin: 0; }
+  #kanal .kanal__text .btn--primary { --action: var(--p-accent-ink); --action-ink: #3a2a1e; }
+  #kanal .kanal__folge { width: 100%; max-width: min(100%, 72svh); }
+  #kanal .kanal__folge:not(:has(> a)) { display: none; }
   html:has(.trailer-dialog[open]) { overflow: hidden; }
   .trailer-dialog { width: min(1100px, 100vw - 48px, (100svh - 120px) * 16 / 9); max-width: none; max-height: none; padding: 0; border: 0; border-radius: 12px; overflow: hidden; background: #000; color: #fff; }
   .trailer-dialog::backdrop { background: rgb(0 0 0 / .82); }
@@ -433,14 +439,14 @@
 
   <section class="section ground-brand" id="kanal" aria-labelledby="kanal-h">
     <div class="wrap grid grid--middle">
-      <div class="span-6">
+      <div class="span-6 kanal__text">
         <div class="section-head">
-          <h2 id="kanal-h">Die Folgen gibt es auf Deutsch und auf Englisch</h2>
+          <h2 id="kanal-h">Tiervideos auf YouTube</h2>
         </div>
-        <ul class="rows">
-          <li><span class="rows__name">Deutsch</span><a class="rows__value link" href="https://www.youtube.com/@EinTagImLebenDerTiere">Ein Tag im Leben der Tiere</a></li>
-          <li><span class="rows__name">Englisch</span><a class="rows__value link" href="https://www.youtube.com/@ADayInAnAnimalsLife" lang="en">A Day in an Animal's Life</a></li>
-        </ul>
+        <p class="t-lead">Jeden Montag eine neue Folge. Kostenlos auf YouTube.</p>
+        <p><a class="btn btn--primary" href="https://www.youtube.com/@EinTagImLebenDerTiere?sub_confirmation=1">Kanal abonnieren<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></p>
+        <div class="kanal__folge" data-ab="2027-01-04T15:00:00+01:00"><a class="folge__bild" href="https://www.youtube.com/watch?v=t7RxGMwClAs" aria-label="Neueste Folge: Ein Tag im Leben eines Maulwurfs (3:49)"><img src="../img/titel-maulwurf-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben eines Maulwurfs“" srcset="../img/titel-maulwurf-de-v2-480.jpg 480w, ../img/titel-maulwurf-de-v2.jpg 960w" sizes="(max-width: 767px) 88vw, 480px" width="960" height="540" loading="lazy" decoding="async"><span class="folge__badge" aria-hidden="true">▶ 3:49</span></a><p class="folge__zeile"><a href="https://www.youtube.com/watch?v=t7RxGMwClAs">Neueste Folge: Ein Tag im Leben eines Maulwurfs</a></p><template><a class="folge__bild" href="https://www.youtube.com/watch?v=SM2WSKcTzKs" aria-label="Neueste Folge: Ein Tag im Leben einer Ameise (3:39)"><img src="../img/titel-ameise-de-v2.jpg" alt="Titelbild der Folge „Ein Tag im Leben einer Ameise“" srcset="../img/titel-ameise-de-v2-480.jpg 480w, ../img/titel-ameise-de-v2.jpg 960w" sizes="(max-width: 767px) 88vw, 480px" width="960" height="540" loading="lazy" decoding="async"><span class="folge__badge" aria-hidden="true">▶ 3:39</span></a><p class="folge__zeile"><a href="https://www.youtube.com/watch?v=SM2WSKcTzKs">Neueste Folge: Ein Tag im Leben einer Ameise</a></p></template></div>
+        <p><a class="link" href="https://www.youtube.com/@ADayInAnAnimalsLife">Auch auf Englisch: A Day in an Animal&#x27;s Life</a></p>
       </div>
       <div class="span-6 start-7">
         <figure class="kanal__bild"><img src="../img/fuchs-800.webp" alt="Ein Fuchs schaut freundlich in die Kamera" data-source="client" data-subject="Kanalmaskottchen Fuchs" srcset="../img/fuchs-360.webp 360w, ../img/fuchs-480.webp 480w, ../img/fuchs-700.webp 700w, ../img/fuchs-800.webp 800w" sizes="(max-width: 767px) 125vw, (max-width: 1023px) 100vw, 628px" width="800" height="800" loading="lazy" decoding="async"></figure>
