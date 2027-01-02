@@ -147,22 +147,6 @@
     #tag { min-height: calc(2 * 100vh); min-height: calc(2 * 100lvh); }
   }
   #tag .mo-pc__step p a { display: inline-block; margin-top: var(--s-2); }
-  /* Trailer: Kopfzeile, darunter das Standbild ueber die volle Breite; Abspielknopf unten links, damit er kein Gesicht verdeckt */
-  #trailer > .wrap { display: flex; flex-direction: column; justify-content: center; gap: var(--s-4); }
-  #trailer .trailer__kopf { align-items: end; row-gap: var(--s-3); }
-  #trailer :is(.section-head, p) { margin: 0; }
-  #trailer .video { position: relative; width: 100%; aspect-ratio: 16 / 9; flex: 0 0 auto; align-self: center; max-width: max(560px, calc((100svh - 260px) * 16 / 9)); border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 8px 28px rgb(0 0 0 / .22); }
-  #trailer .video :is(img, iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
-  #trailer .video__go { position: absolute; inset: 0; z-index: 1; display: flex; align-items: flex-end; justify-content: flex-start; padding: 12px; background: none; border: 0; cursor: pointer; font: inherit; }
-  #trailer .video__go span { background: rgb(0 0 0 / .84); color: #fff; border-radius: 999px; padding: 10px 20px; font-weight: 700; font-size: 17px; line-height: 1.4; }
-  #trailer .video__go:hover span { background: #000; }
-  #trailer .video__go:focus-visible { outline: 3px solid #fff; outline-offset: -6px; }
-  #trailer .trailer__fuss { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s-2) var(--s-4); }
-  #trailer .trailer__hinweis { font-size: var(--t-small); color: var(--ink); }
-  #trailer p > a.link { display: inline-block; padding-block: 10px; }
-  #trailer .trailer__hinweis a { display: inline-block; padding-block: 12px; margin-block: -12px; color: inherit; text-decoration: underline; text-underline-offset: 3px; background: none; }
-  @media (min-width: 768px) { main > #trailer { height: auto; min-height: 100vh; min-height: 100svh; padding-block: var(--s-5); } main > #trailer > .wrap { height: auto; min-height: 0; padding-block: 0; } }
-  @media (max-width: 767px) { #trailer .trailer__kopf > * { grid-column: 1 / -1; } }
   .folge { width: 100%; max-width: 54svh; }
   .folge__bild { display: block; position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; box-shadow: 0 8px 28px rgb(0 0 0 / .28); }
   .folge__bild img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -185,9 +169,33 @@
   @media (min-width: 1024px) and (max-height: 740px) { .hero:has(.folge) .hero__lead { display: none; } }
   /* halbe Breite neben dem Foto: die Ueberschrift darf nicht im Wort umbrechen und das Feld muss unter dem Menue bleiben */
   @media (min-width: 1024px) and (max-width: 1279px) { body .hero.hero--photo h1 { font-size: 36px; max-width: none; } }
+  /* Trailer in der Karte oben rechts (02.01.2027); ueberschreibt die Regeln fuer das Folgen-Titelbild: Text und roter Knopf bleiben sichtbar */
+  .trailer-karte button { position: absolute; inset: 0; z-index: 1; padding: 0; background: none; border: 0; cursor: pointer; font: inherit; }
+  .trailer-karte button:hover .folge__badge { background: #000; }
+  .trailer-karte button:focus-visible { outline: 3px solid #fff; outline-offset: -6px; }
+  .trailer-karte iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .hero__text > .trailer-hinweis { margin-top: var(--s-2); font-size: var(--t-small); line-height: 1.4; }
+  .trailer-hinweis a { display: inline-block; padding-block: 12px; margin-block: -12px; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .hero__text > .hero__lead { margin-top: var(--s-4); }
+  .hero__text > .btn-row { margin-top: var(--s-4); }
+  .hero__text > .neueste { margin-top: var(--s-2); }
+  .hero__text .neueste .folge__zeile { margin: 0; }
+  .hero:has(.trailer-karte) .hero__lead { display: block; }
+  .hero__text > .trailer-karte ~ .btn-row .btn--primary { display: inline-flex; }
+  /* Handy: Foto niedriger und Ueberschrift kleiner, damit Trailer, Text und Knopf hoch ruecken */
+  @media (max-width: 639px) { body .hero.hero--photo:has(.trailer-karte) { --photo: 20svh; } body .hero.hero--photo:has(.trailer-karte) h1 { font-size: 34px; } }
+  /* niedrige Laptops: die Karte muss ganz zwischen Menue und Bildschirmrand passen */
+  @media (min-width: 1024px) and (max-height: 820px) { .hero__text > .trailer-karte { max-width: 38svh; margin-top: var(--s-3); } .hero__text > .hero__lead { margin-top: var(--s-2); font-size: var(--t-body); } .hero__text > .btn-row { margin-top: var(--s-3); } .hero__text > .neueste { margin-top: 0; } }
+  html:has(.trailer-dialog[open]) { overflow: hidden; }
+  .trailer-dialog { width: min(1100px, 100vw - 48px, (100svh - 120px) * 16 / 9); max-width: none; max-height: none; padding: 0; border: 0; border-radius: 12px; overflow: hidden; background: #000; color: #fff; }
+  .trailer-dialog::backdrop { background: rgb(0 0 0 / .82); }
+  .trailer-dialog__kopf { display: flex; justify-content: flex-end; }
+  .trailer-dialog__kopf button { min-width: 44px; min-height: 44px; padding: 0 16px; background: none; border: 0; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+  .trailer-dialog__kopf button:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
+  .trailer-dialog iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
 /* /inhalt-v2 */
 </style>
-<script type="application/ld+json" id="ld-kanal">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://eintagimlebendertiere.de/#kanal", "name": "A Day in an Animal's Life", "url": "https://eintagimlebendertiere.de/en/", "logo": {"@type": "ImageObject", "url": "https://eintagimlebendertiere.de/img/icon-512.png", "width": 512, "height": 512}, "founder": {"@type": "Person", "name": "Ronald Markworth", "url": "https://roncartoons.de/"}, "sameAs": ["https://www.youtube.com/@EinTagImLebenDerTiere", "https://www.youtube.com/@ADayInAnAnimalsLife"]}, {"@type": "WebSite", "name": "Animal Videos for Kids: A Day in an Animal's Life", "url": "https://eintagimlebendertiere.de/en/", "inLanguage": "en", "publisher": {"@id": "https://eintagimlebendertiere.de/#kanal"}}, {"@type": "VideoObject", "name": "A Day in an Animal's Life: Trailer", "description": "One minute of scenes from the episodes, so you can see what the animal videos look like before your child watches one.", "inLanguage": "en", "duration": "PT1M1S", "uploadDate": "2027-01-02T07:00:00+01:00", "thumbnailUrl": "https://eintagimlebendertiere.de/img/trailer-en.jpg", "embedUrl": "https://www.youtube-nocookie.com/embed/W1vt3BIbkXI", "publisher": {"@id": "https://eintagimlebendertiere.de/#kanal"}}]}</script>
+<script type="application/ld+json" id="ld-kanal">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://eintagimlebendertiere.de/#kanal", "name": "A Day in an Animal's Life", "url": "https://eintagimlebendertiere.de/en/", "logo": {"@type": "ImageObject", "url": "https://eintagimlebendertiere.de/img/icon-512.png", "width": 512, "height": 512}, "founder": {"@type": "Person", "name": "Ronald Markworth", "url": "https://roncartoons.de/"}, "sameAs": ["https://www.youtube.com/@EinTagImLebenDerTiere", "https://www.youtube.com/@ADayInAnAnimalsLife"]}, {"@type": "WebSite", "name": "Animal Videos for Kids: A Day in an Animal's Life", "url": "https://eintagimlebendertiere.de/en/", "inLanguage": "en", "publisher": {"@id": "https://eintagimlebendertiere.de/#kanal"}}, {"@type": "VideoObject", "name": "A Day in an Animal's Life: Trailer", "description": "Trailer for A Day in an Animal's Life: short animal videos for kids aged 5 to 8.", "inLanguage": "en", "duration": "PT1M1S", "uploadDate": "2027-01-02T07:00:00+01:00", "thumbnailUrl": "https://eintagimlebendertiere.de/img/trailer-en.jpg", "embedUrl": "https://www.youtube-nocookie.com/embed/W1vt3BIbkXI", "publisher": {"@id": "https://eintagimlebendertiere.de/#kanal"}}]}</script>
 </head>
 <body>
 <!-- type: product (Kanalseite einer Kinder-Tiervideo-Reihe; Bilder = eigene Kanalkunst)
@@ -247,34 +255,14 @@
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Animal videos for kids</h1>
-        <p class="hero__lead">Each episode answers one kids’ question, about 3 minutes, for ages 5 to 8.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="https://www.youtube.com/@ADayInAnAnimalsLife">Watch the channel on YouTube<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#folgen">Go to the episodes</a></div>
+        <!--folge--><div class="folge trailer-karte"><div class="folge__bild" data-id="W1vt3BIbkXI"><img src="../img/trailer-en-1280.webp" alt="A lion roars while a fox, dog, hedgehog, owl, squirrel and penguin look startled. Lettering: Who&#x27;s roaring?" srcset="../img/trailer-en-360.webp 360w, ../img/trailer-en-480.webp 480w, ../img/trailer-en-700.webp 700w, ../img/trailer-en-1280.webp 1280w" sizes="(max-width: 767px) 125vw, 480px" width="1280" height="720"><button type="button" data-titel="A Day in an Animal&#x27;s Life: Trailer" data-zu="Close" aria-label="Play trailer, 1 minute"><span class="folge__badge" aria-hidden="true">▶ Trailer 1:01</span></button></div></div>
+        <p class="trailer-hinweis">Playing the video loads it from YouTube. <a href="../de/datenschutz.html">Privacy (in German)</a></p><!--/folge-->
+        <p class="hero__lead">What does a mole do all day? And why can&#x27;t you hear an owl coming? Each episode follows one animal and answers one question kids ask. For ages 5 to 8, 3 to 4 minutes long.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#folgen">See the episodes<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
       </div>
     </div></div>
   </section>
 
-  <section class="section" id="trailer" aria-labelledby="trailer-h">
-    <div class="wrap">
-      <div class="grid trailer__kopf">
-        <div class="span-6 split-col">
-          <div class="section-head">
-            <h2 id="trailer-h">The animal video trailer</h2>
-          </div>
-        </div>
-        <div class="span-6 split-col">
-          <p class="t-lead">One minute of scenes from the episodes, so you can see what the animal videos look like before your child watches one.</p>
-        </div>
-      </div>
-      <div class="video" data-id="W1vt3BIbkXI">
-        <img src="../img/trailer-en-1280.webp" alt="A lion roars while a fox, dog, hedgehog, owl, squirrel and penguin look startled. Lettering: Who&#x27;s roaring?" srcset="../img/trailer-en-360.webp 360w, ../img/trailer-en-480.webp 480w, ../img/trailer-en-700.webp 700w, ../img/trailer-en-1280.webp 1280w" sizes="(max-width: 767px) 125vw, 1136px" width="1280" height="720" loading="lazy" decoding="async">
-        <button type="button" class="video__go" data-titel="A Day in an Animal&#x27;s Life: Trailer" aria-label="Play trailer"><span aria-hidden="true">▶ 1:01</span></button>
-      </div>
-      <div class="trailer__fuss">
-        <p class="trailer__hinweis">Clicking the picture makes your browser load the video from YouTube. <a href="../de/datenschutz.html">Privacy (in German)</a></p>
-        <p><a class="link" href="https://www.youtube.com/watch?v=W1vt3BIbkXI">Watch the trailer on YouTube</a></p>
-      </div>
-    </div>
-  </section>
   <section class="section" id="eltern" aria-labelledby="eltern-h">
     <div class="wrap grid fill">
       <div class="span-6 split-col">
@@ -552,12 +540,18 @@ if (kopf && toggle) {
 </script>
 <!--folge-js--><script>document.querySelectorAll("[data-ab]").forEach(function(e){var t=Date.parse(e.dataset.ab)-Date.now(),g=function(){var v=e.querySelector("template");if(v)e.innerHTML=v.innerHTML;e.removeAttribute("data-ab")};if(t<=0)g();else if(t<2147483647)setTimeout(g,t)})</script><!--/folge-js-->
 <!--trailer-js--><script type="module">
-/* Trailer: erst mit dem Klick wird YouTube geladen */
-document.querySelectorAll('#trailer .video__go').forEach(b => b.addEventListener('click', () => {
-  const v = b.closest('.video'), f = document.createElement('iframe');
+/* Trailer: erst mit dem Klick wird YouTube geladen. Ab 768 px gross in einem Fenster ueber der Seite, am Handy an Ort und Stelle. */
+document.querySelectorAll('.trailer-karte button').forEach(b => b.addEventListener('click', () => {
+  const v = b.closest('.folge__bild'), f = document.createElement('iframe');
   f.src = 'https://www.youtube-nocookie.com/embed/' + v.dataset.id + '?autoplay=1&rel=0';
   f.title = b.dataset.titel; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
-  v.replaceChildren(f); f.focus();
+  if (!matchMedia('(min-width: 768px)').matches) { v.replaceChildren(f); f.focus(); return; }
+  const d = document.createElement('dialog'), k = document.createElement('div'), z = document.createElement('button');
+  d.className = 'trailer-dialog'; d.setAttribute('aria-label', b.dataset.titel); k.className = 'trailer-dialog__kopf';
+  z.type = 'button'; z.textContent = b.dataset.zu + ' ✕'; z.autofocus = true; z.addEventListener('click', () => d.close());
+  d.addEventListener('click', e => { if (e.target === d) d.close(); });
+  d.addEventListener('close', () => { d.remove(); b.focus(); });
+  k.append(z); d.append(k, f); document.body.append(d); d.showModal();
 }));
 </script><!--/trailer-js-->
 </body>
